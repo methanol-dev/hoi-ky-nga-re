@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Bỏ Phố Về Quê: Hồi Ký Ngã Rẽ — Visual Novel</title>
+  <link rel="stylesheet" href="css/story.css"/>
+</head>
+<body>
+  <header id="vn-header">
+    <div class="vn-hdr-top">
+      <div class="vn-brand">
+        <h1>Bỏ Phố Về Quê <span class="vn-sub-title">· Hồi Ký Ngã Rẽ</span></h1>
+        <span id="vn-chap-pill" class="vn-pill">Chương 1</span>
+      </div>
+      <div class="vn-tools">
+        <button type="button" class="vn-btn" data-act="openHistory" title="Nhật ký lời thoại">📜 Thoại</button>
+        <button type="button" class="vn-btn" data-act="openButterfly" id="btn-butterfly" title="Hiệu ứng cánh bướm">🦋 Dấu ấn (0)</button>
+        <button type="button" class="vn-btn accent" data-act="openTree" id="btn-tree" title="Cây 12 Kết thúc">🌳 Kết cục (0/12)</button>
+        <button type="button" class="vn-btn" data-act="openSaves" title="Lưu / Tải & Chơi lại">💾 Lưu</button>
+        <button type="button" class="vn-btn icon-only" data-act="toggleBgm" id="btn-bgm" aria-pressed="false" title="Nhạc nền êm dịu">🎵</button>
+        <button type="button" class="vn-btn icon-only" data-act="toggleMute" id="btn-mute" aria-pressed="false" title="Bật/tắt âm thanh">🔊</button>
+      </div>
+    </div>
+    <div id="vn-stats-bar" class="vn-stats-bar" aria-label="Chỉ số tâm lý và đời sống"></div>
+  </header>
+
+  <main id="vn-main">
+    <div id="vn-stage" class="vn-stage">
+      <div id="vn-bg-layer" class="vn-bg-layer"></div>
+      <div id="vn-toasts" class="vn-toasts" aria-live="polite"></div>
+
+      <div class="vn-loc-banner">
+        <span id="vn-loc-title" class="vn-loc-name"></span>
+        <small id="vn-loc-sub" class="vn-loc-atmo"></small>
+      </div>
+
+      <div id="vn-cast" class="vn-cast"></div>
+
+      <section id="vn-dialogue-dock" class="vn-dialogue-dock" aria-live="polite">
+        <div id="vn-speaker-row" class="vn-speaker-row"></div>
+        <div id="vn-stage-note" class="vn-stage-note hidden"></div>
+        <p id="vn-beat-text" class="vn-beat-text"></p>
+
+        <div id="vn-ending-card" class="vn-ending-card hidden"></div>
+        <div id="vn-choices" class="vn-choices hidden" role="group" aria-label="Các lựa chọn ngã rẽ"></div>
+
+        <div class="vn-dock-foot">
+          <span id="vn-beat-prog" class="vn-beat-prog">1 / 1</span>
+          <div class="vn-foot-actions">
+            <button type="button" class="vn-btn ghost sm" id="btn-skip" data-act="skipRead" disabled>⏭️ Tua đã đọc</button>
+            <button type="button" class="vn-btn primary sm" id="btn-next" data-act="advanceBeat">Tiếp tục ▸</button>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <div id="vn-modal" role="dialog" aria-modal="true" aria-labelledby="vn-modal-title">
+    <div class="vn-dialog" tabindex="-1">
+      <div id="vn-modal-body"></div>
+    </div>
+  </div>
+
+  <script src="js/story-data.js"></script>
+  <script src="js/vn-engine.js"></script>
+  <script src="js/vn-art.js"></script>
+  <script src="js/vn-audio.js"></script>
+  <script src="js/vn-ui.js"></script>
+</body>
+</html>

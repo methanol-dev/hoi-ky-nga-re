@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Bỏ Phố Về Quê: Hồi Ký Ngã Rẽ">
+  <defs>
+    <radialGradient id="bgGlow" cx="50%" cy="32%" r="62%">
+      <stop offset="0%" stop-color="#28352a" />
+      <stop offset="65%" stop-color="#141c24" />
+      <stop offset="100%" stop-color="#0d1218" />
+    </radialGradient>
+    <radialGradient id="lampHalo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fef08a" stop-opacity="0.9" />
+      <stop offset="45%" stop-color="#f5b942" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#f5b942" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="leafGreen" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#86efac" />
+      <stop offset="55%" stop-color="#2f6b47" />
+      <stop offset="100%" stop-color="#1e462f" />
+    </linearGradient>
+    <linearGradient id="leafGold" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fef08a" />
+      <stop offset="55%" stop-color="#f5b942" />
+      <stop offset="100%" stop-color="#b45309" />
+    </linearGradient>
+  </defs>
+
+  <!-- Rounded deep-slate frame -->
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="url(#bgGlow)" stroke="#f5b942" stroke-opacity="0.4" stroke-width="2" />
+
+  <!-- Warm hanging porch lamp glow -->
+  <circle cx="32" cy="24" r="18" fill="url(#lampHalo)" />
+
+  <!-- Lamp cord & cap -->
+  <line x1="32" y1="4" x2="32" y2="13" stroke="#d6d3d1" stroke-width="2" stroke-linecap="round" />
+  <path d="M27 13 h10 l-1.5 4 h-7 z" fill="#92400e" stroke="#f5b942" stroke-width="1" />
+
+  <!-- Glowing bulb -->
+  <circle cx="32" cy="23" r="6.2" fill="#fef08a" stroke="#f5b942" stroke-width="1.4" />
+  <circle cx="30.5" cy="21.5" r="2" fill="#ffffff" fill-opacity="0.85" />
+
+  <!-- Left emerald tea leaf -->
+  <path d="M31 53 C18 50, 12 40, 15 28 C25 31, 32 40, 31 53 Z" fill="url(#leafGreen)" stroke="#a7f3d0" stroke-opacity="0.55" stroke-width="1.1" />
+  <path d="M30 51 Q22 41 18 32" fill="none" stroke="#dcfce7" stroke-opacity="0.7" stroke-width="1.2" stroke-linecap="round" />
+
+  <!-- Right golden tea leaf -->
+  <path d="M32 53 C45 50, 52 39, 49 27 C39 30, 32 39, 32 53 Z" fill="url(#leafGold)" stroke="#fef08a" stroke-opacity="0.65" stroke-width="1.1" />
+  <path d="M33 51 Q41 41 46 31" fill="none" stroke="#fffbeb" stroke-opacity="0.75" stroke-width="1.2" stroke-linecap="round" />
+
+  <!-- Base stem -->
+  <path d="M31.5 53 L31.5 57" stroke="#fde68a" stroke-width="2" stroke-linecap="round" />
+</svg>

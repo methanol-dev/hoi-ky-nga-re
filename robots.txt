@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://bophoveque.methanol.io.vn/sitemap.xml

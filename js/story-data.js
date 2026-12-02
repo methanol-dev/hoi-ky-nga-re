@@ -4,7 +4,7 @@
   root.StoryData = {
   "meta": {
     "title": "Bỏ Phố Về Quê: Hồi Ký Ngã Rẽ",
-    "subtitle": "Interactive Visual Novel · 5 Chương · 22 Cờ Hiệu Ứng Cánh Bướm · 12 Kết Thúc"
+    "subtitle": "Interactive Visual Novel · 5 Chương · 52 Cảnh · 30 Cờ Hiệu Ứng Cánh Bướm · 18 Kết Thúc"
   },
   "initialState": {
     "stats": {
@@ -36,7 +36,15 @@
       "accepted_city_return": false,
       "rural_escapism_loop": false,
       "chu_bay_hostile": false,
-      "frost_harvest_survived": false
+      "frost_harvest_survived": false,
+      "checked_district_registry": false,
+      "backed_mom_tea_batch": false,
+      "patrolled_frost_fences": false,
+      "crowdfunded_city_preorder": false,
+      "bank_restructured_clean": false,
+      "witnessed_provincial_hearing": false,
+      "trusted_co_hai_secret_deed": false,
+      "passed_torch_to_vy": false
     }
   },
   "characters": {
@@ -144,7 +152,15 @@
     "accepted_city_return": "Chấp nhận quay lại thành phố sau Tết",
     "rural_escapism_loop": "Rơi vào vòng xoáy trốn chạy khóa cửa",
     "chu_bay_hostile": "Chú Bảy cắt xe thu mua & đối đầu trực diện",
-    "frost_harvest_survived": "Cứu trọn vụ thu hoạch đêm sương muối"
+    "frost_harvest_survived": "Cứu trọn vụ thu hoạch đêm sương muối",
+    "checked_district_registry": "Tra cứu hồ sơ quy hoạch Đồi Thông Xanh tại huyện",
+    "backed_mom_tea_batch": "Cùng Mẹ Lan thức đêm sao mẻ trà cổ thụ thủ công",
+    "patrolled_frost_fences": "Tuần đêm phát hiện dấu vết phá hoại hàng rào vườn",
+    "crowdfunded_city_preorder": "Mở phiên livestream gọi đặt trước nông sản sạch từ phố",
+    "bank_restructured_clean": "Đàm phán giãn nợ trực tiếp với Ngân hàng Chính sách huyện",
+    "witnessed_provincial_hearing": "Dự phiên điều trần thanh tra liên ngành cấp tỉnh",
+    "trusted_co_hai_secret_deed": "Giữ bộ hồ sơ công chứng năm 1998 và đơn tập thể Xóm Đồi",
+    "passed_torch_to_vy": "Trao lại vị trí dẫn dắt Tổ hợp tác cho Thảo Vy"
   },
   "nodes": {
     "ch1_01_night_bus_arrival": {
@@ -242,6 +258,47 @@
               "expression": "anxious",
               "stage": "Ngón tay lướt nhanh trên màn hình lạnh buốt; ba bài bóc phốt nặc danh đã có hàng trăm bình luận suy đoán về đội kỹ thuật ký duyệt luồng dữ liệu.",
               "text": "Không chạy được đâu. Phải biết tụi nó đang đẩy hết sang đầu ai trước khi về gặp mẹ.",
+              "condition": null,
+              "group": null
+            }
+          ]
+        },
+        {
+          "id": "ch1_01_c",
+          "label": "Mở ứng dụng ghi chú điện thoại gạch ba việc thực tế cần làm trong tuần đầu để lấy lại cảm giác kiểm soát.",
+          "condition": null,
+          "statsDelta": {
+            "doc_lap": 5,
+            "tinh_than": 5
+          },
+          "setFlags": {},
+          "next": "ch1_02_laptop_and_nda",
+          "reactions": [
+            {
+              "type": "dialogue",
+              "speaker": "minh",
+              "expression": "neutral",
+              "stage": "Gõ ba dòng ngắn gọn vào màn hình điện thoại rồi khóa máy cất túi",
+              "text": "Không hoảng loạn nữa. Chia nhỏ vấn đề ra xử lý từng ngày như hồi sửa lỗi hệ thống thôi.",
+              "condition": null,
+              "group": null
+            }
+          ]
+        },
+        {
+          "id": "ch1_01_d",
+          "label": "Bấm thử số điện thoại nhà cũ định báo mẹ một tiếng rồi lại vội ngắt máy trước hồi chuông thứ hai.",
+          "condition": null,
+          "statsDelta": {
+            "gia_dinh": 5,
+            "tinh_than": -5
+          },
+          "setFlags": {},
+          "next": "ch1_02_laptop_and_nda",
+          "reactions": [
+            {
+              "type": "narration",
+              "text": "Minh đứng lặng vài giây dưới bóng đèn vàng ngã ba, sợ giọng khàn đặc lúc bốn giờ sáng sẽ làm mẹ giật mình mất ngủ.",
               "condition": null,
               "group": null
             }
@@ -566,6 +623,46 @@
               "group": null
             }
           ]
+        },
+        {
+          "id": "ch1_03_d",
+          "label": "Nhìn khớp tay sưng của mẹ, nhẹ nhàng chuyển chuyện sang hỏi thăm vườn chè vụ đông và sức khỏe mấy tháng nay của mẹ.",
+          "condition": null,
+          "statsDelta": {
+            "gia_dinh": 10
+          },
+          "setFlags": {},
+          "next": "ch1_04_slope_grocery_rumors",
+          "reactions": [
+            {
+              "type": "dialogue",
+              "speaker": "me_lan",
+              "expression": "warm",
+              "stage": "Ánh mắt dịu lại bất ngờ khi con trai hỏi đúng chuyện nhà nông thay vì cắm mặt vào điện thoại",
+              "text": "Chè mùa này sắp ra lứa búp cuối rồi đấy. Ăn nhanh đi chiều mẹ con mình ra thăm gốc bưởi một vòng.",
+              "condition": null,
+              "group": null
+            }
+          ]
+        },
+        {
+          "id": "ch1_03_e",
+          "label": "Hứa khéo sẽ ở lại sửa lại phần mái hiên dột và đường ống nước sau bếp giúp mẹ trước khi rét đậm về.",
+          "condition": null,
+          "statsDelta": {
+            "gia_dinh": 5,
+            "doc_lap": 5
+          },
+          "setFlags": {},
+          "next": "ch1_04_slope_grocery_rumors",
+          "reactions": [
+            {
+              "type": "narration",
+              "text": "Bà Lan cười xòa bảo con trai chỉ quen bấm bàn phím sao biết trèo thang lợp tôn, nhưng rõ ràng đôi vai gầy của bà đã thả lỏng hơn hẳn.",
+              "condition": null,
+              "group": null
+            }
+          ]
         }
       ],
       "endingRoutes": null
@@ -689,6 +786,50 @@
               "expression": "tired",
               "stage": null,
               "text": "(Cầm túi đồ bước vội ra ngoài nắng chiều, cảm giác ánh mắt cô Hai vẫn nhìn theo sau lưng mình.)",
+              "condition": null,
+              "group": null
+            }
+          ]
+        },
+        {
+          "id": "ch1_04_c_archive",
+          "label": "Hỏi Cô Hai số thửa đất đầu dốc rồi mượn xe máy chạy thẳng ra Phòng Địa chính huyện tra cứu quy hoạch trước giờ đóng cửa.",
+          "condition": null,
+          "statsDelta": {
+            "doc_lap": 10,
+            "cong_dong": 5,
+            "tai_chinh": -5
+          },
+          "setFlags": {
+            "checked_district_registry": true
+          },
+          "next": "ch1_09_district_land_archive",
+          "reactions": [
+            {
+              "type": "dialogue",
+              "speaker": "co_hai",
+              "expression": "guarded",
+              "stage": "Gật đầu đưa chiếc chìa khóa xe cũ treo sau quầy gỗ cho Minh",
+              "text": "Chìa khóa đây, chạy cẩn thận dốc trơn. Coi giùm cô xem cái sạp gỗ này có bị vẽ vào đường mới thật không nhé.",
+              "condition": null,
+              "group": null
+            }
+          ]
+        },
+        {
+          "id": "ch1_04_d",
+          "label": "Mua thêm túi kẹo gừng ủng hộ quán và ngồi lắng nghe mấy bác hàng xóm kể chuyện đội đo đạc lạ mặt vừa qua xóm.",
+          "condition": null,
+          "statsDelta": {
+            "cong_dong": 5,
+            "gia_dinh": 5
+          },
+          "setFlags": {},
+          "next": "ch1_05_old_road_encounter_vy",
+          "reactions": [
+            {
+              "type": "narration",
+              "text": "Mấy bác hàng xóm ban đầu còn dè dặt, nhưng thấy Minh ngồi lắng nghe tử tế bèn kể tuột chuyện giá đất đầu xóm đang bị thổi lên từng ngày.",
               "condition": null,
               "group": null
             }
@@ -959,6 +1100,47 @@
               "group": null
             }
           ]
+        },
+        {
+          "id": "ch1_06_c_patrol",
+          "label": "Gật gù nghe Chú Bảy nói cho qua chuyện, đợi sập tối ra đi tuần dọc bờ rào sau vườn kiểm tra thực địa mốc giới.",
+          "condition": null,
+          "statsDelta": {
+            "doc_lap": 5,
+            "cong_dong": 5
+          },
+          "setFlags": {},
+          "next": "ch1_10_midnight_yard_patrol",
+          "reactions": [
+            {
+              "type": "narration",
+              "text": "Minh giấu vẻ nghi ngại sau chén trà đặc, ghi nhớ từng địa danh Chú Bảy vô tình nhắc tới rồi đợi bóng tối buông xuống mới xách đèn pin ra sau vườn.",
+              "condition": null,
+              "group": null
+            }
+          ]
+        },
+        {
+          "id": "ch1_06_d",
+          "label": "Hỏi thẳng Chú Bảy năm ngoái lúc mẹ Lan mổ khớp gối đã phải vay mượn những đâu để thăm dò thái độ.",
+          "condition": null,
+          "statsDelta": {
+            "gia_dinh": 5,
+            "tinh_than": -5
+          },
+          "setFlags": {},
+          "next": "ch1_07_porch_dusk_dog",
+          "reactions": [
+            {
+              "type": "dialogue",
+              "speaker": "chu_bay",
+              "expression": "guarded",
+              "stage": "Khựng tay rót nước nửa giây rồi cười khà khà lảng sang chuyện khác",
+              "text": "Ối giời, chị Lan nhà mày tự trọng lắm, chú có đứng ra bảo lãnh cho chỗ quen tí thôi chứ có đáng bao nhiêu đâu!",
+              "condition": null,
+              "group": null
+            }
+          ]
         }
       ],
       "endingRoutes": null
@@ -1168,6 +1350,267 @@
       ],
       "endingRoutes": null
     },
+    "ch1_09_district_land_archive": {
+      "id": "ch1_09_district_land_archive",
+      "act": 1,
+      "chapter": "1 — Khởi Điểm Trong Sương Mù",
+      "title": "Ngăn Tủ Địa Chính Trên Huyện",
+      "location": "Bộ phận Một cửa và Phòng Lưu trữ Địa chính huyện — 15:45 chiều. Dãy ghế chờ bằng nhựa xanh nhạt kê dọc hành lang ốp gạch men cũ còn ẩm hơi mưa.",
+      "atmosphere": "Tiếng máy in kim kêu cành cạch trong phòng văn thư, tiếng quạt thông gió ù đều, mùi giấy hồ sơ lưu trữ ngả vàng quyện với mùi mực dấu đỏ.",
+      "bg": "town_hall",
+      "mood": "tense_day",
+      "characters": [
+        "minh"
+      ],
+      "nextType": "choice",
+      "beats": [
+        {
+          "type": "narration",
+          "text": "Mượn chiếc xe máy cọc cạch dựng bên hông tiệm Cô Hai, Minh chạy một mạch bốn cây số ra trung tâm huyện trước giờ hành chính đóng cửa. Trên bàn tiếp dân, tấm bảng niêm yết bản đồ điều chỉnh quy hoạch khu vực xã Tân Lâm được treo khá khuất sau cột bê tông.",
+          "condition": null,
+          "group": null
+        },
+        {
+          "type": "narration",
+          "text": "Sau khi điền phiếu yêu cầu trích lục thông tin công khai theo đúng quy định, anh nhận được tập bản đồ phô-tô khổ A3 có đánh dấu ranh giới dự án Đồi Thông Xanh. Đường chỉ giới đỏ không chỉ quét qua sạp gỗ đầu dốc của Cô Hai mà còn khoanh trọn hành lang suối và dải vườn dốc cuối xóm.",
+          "condition": null,
+          "group": null
+        },
+        {
+          "type": "dialogue",
+          "speaker": "minh",
+          "expression": "guarded",
+          "stage": "Khẽ miết đầu ngón tay dọc theo đường nét đứt in trên bản sao quy hoạch mới đóng dấu treo tháng trước",
+          "text": "Chỉ giới mở rộng đường nội bộ mà vẽ rộng mười bốn mét đè thẳng lên mương thủy lợi chung của xóm... Cái này không phải làm đường sinh thái, đây là vẽ mặt bằng chia lô.",
+          "condition": null,
+          "group": null
+        },
+        {
+          "type": "inner_voice",
+          "voice": "Lý Trí Sản Phẩm",
+          "text": "Nhìn kỹ phần chú thích góc dưới bên phải đi. Đơn vị tư vấn lập bản vẽ hiện trạng là một công ty con mới thành lập sáu tháng trước ở Thành phố Hồ Chí Minh — cùng mã số người đại diện đứng tên trong nhóm tăng trưởng của Khánh.",
+          "condition": null,
+          "group": null
+        },
+        {
+          "type": "narration",
+          "text": "Cô nhân viên văn thư nhìn đồng hồ treo tường rồi nhắc khéo sắp tới giờ khóa kho lưu trữ. Ngoài cửa sổ hành lang, nắng chiều tắt hẳn sau dãy núi đá vôi, gió lạnh thổi rát qua kẽ cửa kính.",
+          "condition": null,
+          "group": null
+        },
+        {
+          "type": "inner_voice",
+          "voice": "Hoài Nghi Đô Thị",
+          "text": "Cậu vừa chạm tay vào đuôi một con cá mập đấy. Giờ chụp lại để làm bằng chứng đối chất hay gấp gọn nhét vào túi rồi coi như chưa từng thấy gì?",
+          "condition": null,
+          "group": null
+        }
+      ],
+      "choices": [
+        {
+          "id": "ch1_09_a",
+          "label": "Đóng lệ phí sao lục có xác nhận mộc đỏ, chụp rõ từng góc tọa độ vào máy để lưu trữ lâu dài.",
+          "condition": null,
+          "statsDelta": {
+            "doc_lap": 10,
+            "cong_dong": 5,
+            "tai_chinh": -5
+          },
+          "setFlags": {
+            "checked_district_registry": true
+          },
+          "next": "ch1_05_old_road_encounter_vy",
+          "reactions": [
+            {
+              "type": "dialogue",
+              "speaker": "minh",
+              "expression": "determined",
+              "stage": "Cuộn tròn tờ trích lục bản đồ có dấu xác nhận nhét vào túi trong áo khoác gió",
+              "text": "Giấy trắng mực đen rõ ràng thế này thì không ai nói suông được nữa. Về ngang Trạm Khuyến nông xem tình hình ngoài xóm ra sao.",
+              "condition": null,
+              "group": null
+            }
+          ]
+        },
+        {
+          "id": "ch1_09_b",
+          "label": "Tải thêm phụ lục chuyển đổi mục đích sử dụng đất công khai trên cổng thông tin huyện về đối chiếu chéo.",
+          "condition": null,
+          "statsDelta": {
+            "doc_lap": 5,
+            "tinh_than": -5
+          },
+          "setFlags": {
+            "checked_district_registry": true
+          },
+          "next": "ch1_05_old_road_encounter_vy",
+          "reactions": [
+            {
+              "type": "narration",
+              "text": "Minh ngồi thêm mười lăm phút trên hàng ghế đá hành lang để tải trọn bộ tệp dữ liệu tọa độ về máy. Đôi mắt anh cay xè vì màn hình sáng lạnh, nhưng bức tranh thực địa đã dần hiện rõ.",
+              "condition": null,
+              "group": null
+            }
+          ]
+        },
+        {
+          "id": "ch1_09_c",
+          "label": "Trả lại bản sao tham khảo lên quầy vì thấy ánh mắt dò xét của người xung quanh, không muốn sớm gây chú ý.",
+          "condition": null,
+          "statsDelta": {
+            "tinh_than": 5,
+            "doc_lap": -5
+          },
+          "setFlags": {
+            "checked_district_registry": false
+          },
+          "next": "ch1_05_old_road_encounter_vy",
+          "reactions": [
+            {
+              "type": "dialogue",
+              "speaker": "minh",
+              "expression": "tired",
+              "stage": "Dắt xe ra khỏi cổng cơ quan huyện với hai bàn tay trống không",
+              "text": "Mới về ngày đầu, chưa đâu vào đâu đã đi rước rắc rối vào thân làm gì.",
+              "condition": null,
+              "group": null
+            }
+          ]
+        }
+      ],
+      "endingRoutes": null
+    },
+    "ch1_10_midnight_yard_patrol": {
+      "id": "ch1_10_midnight_yard_patrol",
+      "act": 1,
+      "chapter": "1 — Khởi Điểm Trong Sương Mù",
+      "title": "Ánh Đèn Pin Ngoài Bờ Rào Râm Bụt",
+      "location": "Đường mòn rìa vườn chè và hàng rào thép ngăn lô đất bỏ hoang nhà ông Tư cũ — 19:20 tối. Sương đêm bắt đầu sà xuống thấp ngang tầm ngực.",
+      "atmosphere": "Tiếng lá keo xào xạc trong gió lạnh, tiếng côn trùng rả rích, xen lẫn tiếng cành khô gãy khẽ phía bên kia bờ mương.",
+      "bg": "misty_road",
+      "mood": "night",
+      "characters": [
+        "minh",
+        "cun_muc"
+      ],
+      "nextType": "choice",
+      "beats": [
+        {
+          "type": "narration",
+          "text": "Rời sân nhà Chú Bảy khi trời vừa sập tối, Minh không về thẳng bếp mà men theo con mương đất đi vòng ra phía sau vườn nhà mình. Những câu nói úp mở của ông trưởng thôn ban chiều về ranh giới đất khiến trực giác nghề nghiệp của anh không tài nào yên được.",
+          "condition": null,
+          "group": null
+        },
+        {
+          "type": "narration",
+          "text": "Gần góc rào râm bụt giáp mảnh đất hoang nhà ông Tư, mũi giày thể thao của Minh vấp phải một đoạn dây kẽm gai mới bị cắt đứt nham nhở. Sát mép bờ mương dẫn nước vào luống chè nhà bà Lan, một chiếc cọc gỗ sơn đầu đỏ vừa được đóng lấn vào bên trong gần hai thước.",
+          "condition": null,
+          "group": null
+        },
+        {
+          "type": "dialogue",
+          "speaker": "cun_muc",
+          "expression": "guarded",
+          "stage": "Bước chậm ra từ bóng bụi râm bụt, gầm khẽ trong cổ họng rồi đứng chắn mắt nhìn về phía con dốc tối",
+          "text": "(Nó không sủa lớn, chỉ dựng thẳng đôi tai và hếch mũi về hướng dấu bánh xe máy vừa lăn qua bùn ướt.)",
+          "condition": null,
+          "group": null
+        },
+        {
+          "type": "dialogue",
+          "speaker": "minh",
+          "expression": "anxious",
+          "stage": "Hạ thấp ánh đèn pin xuống sát mặt đất, nhìn rõ vết đế giày đinh công trường in hằn bên cạnh chiếc cọc sơn đỏ",
+          "text": "Đo đạc gì mà lén lút đóng cọc lấn mương lúc chập tối thế này...",
+          "condition": null,
+          "group": null
+        },
+        {
+          "type": "inner_voice",
+          "voice": "Lý Trí Sản Phẩm",
+          "text": "Chiêu dời mốc từng chút một trước khi đo vẽ chính thức. Nếu không để ý sớm, chỉ hai tuần nữa toàn bộ rãnh thoát nước mặt tây của sáu sào vườn sẽ bị tính sang đất dự án.",
+          "condition": null,
+          "group": null
+        },
+        {
+          "type": "inner_voice",
+          "voice": "Ký Ức Hiên Nhà",
+          "text": "Cũng đúng đoạn hàng rào này hồi nhỏ bố mày vẫn hay dắt tay đi phát cỏ mỗi cuối tuần. Con chó mực kia cũng đang canh giữ mảnh đất chủ cũ bỏ lại đấy.",
+          "condition": null,
+          "group": null
+        }
+      ],
+      "choices": [
+        {
+          "id": "ch1_10_a",
+          "label": "Chụp ảnh rõ vị trí cọc lấn ranh, dấu giày bùn và vết kìm cắt dây thép rồi gửi lưu vào thư mục bảo vệ riêng.",
+          "condition": null,
+          "statsDelta": {
+            "doc_lap": 10,
+            "cong_dong": 5,
+            "tinh_than": -5
+          },
+          "setFlags": {
+            "patrolled_frost_fences": true
+          },
+          "next": "ch1_07_porch_dusk_dog",
+          "reactions": [
+            {
+              "type": "narration",
+              "text": "Ánh đèn flash lóe lên ngắn ngủi giữa màn sương tối. Cún Mực giật mình lùi lại nửa bước nhưng vẫn đứng nhìn Minh cất điện thoại rồi đi về phía hiên nhà.",
+              "condition": null,
+              "group": null
+            }
+          ]
+        },
+        {
+          "id": "ch1_10_b",
+          "label": "Tìm đoạn dây kẽm dự phòng buộc tạm lại hàng rào cho chắc chắn, đánh dấu viên đá tại đúng mốc giới cũ.",
+          "condition": null,
+          "statsDelta": {
+            "gia_dinh": 10,
+            "tinh_than": 5
+          },
+          "setFlags": {
+            "patrolled_frost_fences": true
+          },
+          "next": "ch1_07_porch_dusk_dog",
+          "reactions": [
+            {
+              "type": "dialogue",
+              "speaker": "minh",
+              "expression": "determined",
+              "stage": "Siết chặt vòng dây thép dù đầu ngón tay trầy xước rớm máu nhẹ",
+              "text": "Đất nhà mình thì tự mình giữ lấy từng tấc một, không thể để người ta lấn dần trong đêm được.",
+              "condition": null,
+              "group": null
+            }
+          ]
+        },
+        {
+          "id": "ch1_10_c",
+          "label": "Thấy tiếng động lạ sau đồi keo nên lùi nhanh về sân đóng cổng lại, tránh va chạm giữa đêm hôm.",
+          "condition": null,
+          "statsDelta": {
+            "tinh_than": 5,
+            "doc_lap": -5
+          },
+          "setFlags": {
+            "patrolled_frost_fences": false
+          },
+          "next": "ch1_07_porch_dusk_dog",
+          "reactions": [
+            {
+              "type": "narration",
+              "text": "Minh bước vội qua khoảng sân gạch ẩm về tới bậc hiên, tiếng chốt cổng sắt khép lại vang khô khốc trong đêm yên tĩnh.",
+              "condition": null,
+              "group": null
+            }
+          ]
+        }
+      ],
+      "endingRoutes": null
+    },
     "ch2_01_cold_dawn_orchard": {
       "id": "ch2_01_cold_dawn_orchard",
       "act": 2,
@@ -1279,6 +1722,47 @@
               "expression": "tired",
               "stage": null,
               "text": "(Cúi nhìn vết phồng đỏ rát trong lòng bàn tay, bỗng thấy khoảng cách giữa tư duy \"mua dịch vụ bằng tiền\" và thực tế nông thôn mênh mông đến lạ.)",
+              "condition": null,
+              "group": null
+            }
+          ]
+        },
+        {
+          "id": "ch2_01_c",
+          "label": "Ngồi ngay xuống gốc chè già nhờ mẹ chỉ kỹ từng bước bấm ngọn và cách nhận biết dấu hiệu sương muối đầu mùa.",
+          "condition": null,
+          "statsDelta": {
+            "gia_dinh": 10,
+            "cong_dong": 5
+          },
+          "setFlags": {},
+          "next": "ch2_02_hidden_loan_papers",
+          "reactions": [
+            {
+              "type": "dialogue",
+              "speaker": "me_lan",
+              "expression": "warm",
+              "stage": "Cầm lấy bàn tay trầy xước của con trai đặt lên cành chè đẫm sương",
+              "text": "Búp nào non quá sương đánh là thâm ngay. Học chậm mà chắc thế này mới gọi là biết mặt đất con ạ.",
+              "condition": null,
+              "group": null
+            }
+          ]
+        },
+        {
+          "id": "ch2_01_d",
+          "label": "Lấy bộ cảm biến đo độ ẩm mini mang từ phố ra cắm thử bên luống bưởi để theo dõi chênh lệch nhiệt độ ban đêm.",
+          "condition": null,
+          "statsDelta": {
+            "doc_lap": 10,
+            "gia_dinh": 5
+          },
+          "setFlags": {},
+          "next": "ch2_02_hidden_loan_papers",
+          "reactions": [
+            {
+              "type": "narration",
+              "text": "Chiếc cảm biến nhỏ nằm lọt thỏm dưới tán bưởi xanh sẫm, lần đầu tiên tri thức kỹ thuật của Minh chạm vào lớp đất đỏ vườn nhà.",
               "condition": null,
               "group": null
             }
@@ -1428,6 +1912,52 @@
               "expression": "tired",
               "stage": "Không khí giữa hai người bỗng chùng xuống nặng nề suốt cả buổi trưa",
               "text": "Mẹ cứ giấu con mãi thế thì làm sao con giúp được..."
+            }
+          ]
+        },
+        {
+          "id": "ch2_02_c_tea_roast",
+          "label": "Đợi khách lạ đi khuất, bàn với mẹ lên hái ngay lứa chè cổ thụ góc vườn cao và cùng thức đêm sao mẻ trà thủ công bán bù lãi.",
+          "condition": null,
+          "statsDelta": {
+            "gia_dinh": 10,
+            "doc_lap": 5
+          },
+          "setFlags": {
+            "mom_debt_discovered": true,
+            "backed_mom_tea_batch": true
+          },
+          "next": "ch2_09_ancient_tea_roast",
+          "reactions": [
+            {
+              "type": "dialogue",
+              "speaker": "me_lan",
+              "expression": "anxious",
+              "stage": "Quệt vội giọt mồ hôi trên trán khi thấy Minh đã biết hết chuyện nợ nần nhưng không hề trách móc",
+              "text": "Con ơi... đêm nay củi nhãn còn đầy góc bếp, hai mẹ con mình thử sao kỹ lứa trà cổ xem sao nhé.",
+              "condition": null,
+              "group": null
+            }
+          ]
+        },
+        {
+          "id": "ch2_02_d",
+          "label": "Kín đáo ghi lại biển số xe của gã đi cùng Chú Bảy và lưu âm thanh đoạn đe dọa tất toán sớm làm bằng chứng phòng thân.",
+          "condition": null,
+          "statsDelta": {
+            "doc_lap": 10,
+            "tinh_than": -5
+          },
+          "setFlags": {
+            "mom_debt_discovered": true
+          },
+          "next": "ch2_03_middleman_price_cut",
+          "reactions": [
+            {
+              "type": "narration",
+              "text": "Đoạn ghi âm được lưu cẩn thận vào thư mục khóa mật khẩu. Nếu có chuyện ép bức xảy ra, Minh sẽ không chịu tay không.",
+              "condition": null,
+              "group": null
             }
           ]
         }
@@ -1938,6 +2468,50 @@
               "group": null
             }
           ]
+        },
+        {
+          "id": "ch2_05_d_quarry",
+          "label": "Đề nghị đi theo Vy lên kiểm tra mạch nước ngầm ở mỏ đá cũ và nói thật hết biến cố sai phạm ở Sài Gòn trên đường đi.",
+          "condition": null,
+          "statsDelta": {
+            "cong_dong": 10,
+            "doc_lap": 10,
+            "tinh_than": 5
+          },
+          "setFlags": {
+            "past_truth_told_vy": true
+          },
+          "next": "ch2_10_abandoned_quarry_rumor",
+          "reactions": [
+            {
+              "type": "dialogue",
+              "speaker": "thao_vy",
+              "expression": "guarded",
+              "stage": "Khựng lại một nhịp khi nghe Minh thú nhận không quanh co chuyện công ty cũ",
+              "text": "Ít ra lần này anh không lấp liếm nữa. Lên xe đi, tôi chở qua xem chỗ nguồn nước đang bị người ta nhòm ngó.",
+              "condition": null,
+              "group": null
+            }
+          ]
+        },
+        {
+          "id": "ch2_05_e",
+          "label": "Ngồi nán lại trạm lập nhanh giúp Vy biểu mẫu tính sản lượng và độ ngọt tự động thay cho sổ giấy.",
+          "condition": null,
+          "statsDelta": {
+            "cong_dong": 5,
+            "doc_lap": 5
+          },
+          "setFlags": {},
+          "next": "ch2_06_co_hai_veranda",
+          "reactions": [
+            {
+              "type": "narration",
+              "text": "Chiếc máy tính cũ chạy chậm nhưng biểu mẫu gọn gàng giúp Vy tiết kiệm hẳn hai tiếng cộng sổ mỗi chiều.",
+              "condition": null,
+              "group": null
+            }
+          ]
         }
       ],
       "endingRoutes": null
@@ -2104,6 +2678,49 @@
               "expression": "tired",
               "stage": null,
               "text": "(Bước ra dưới mưa phùn mà lòng hụt hẫng — biết rõ mình vừa đóng sầm một cánh cửa trước mặt.)",
+              "condition": null,
+              "group": null
+            }
+          ]
+        },
+        {
+          "id": "ch2_06_c_walk",
+          "label": "Ở lại phụ Cô Hai dọn hàng lúc trời sập tối rồi đi bộ cùng ngọn đèn pin nghe bà kể trọn câu chuyện của cha mười năm trước.",
+          "condition": null,
+          "statsDelta": {
+            "cong_dong": 10,
+            "gia_dinh": 5
+          },
+          "setFlags": {},
+          "next": "ch2_11_lantern_memory_walk",
+          "reactions": [
+            {
+              "type": "dialogue",
+              "speaker": "co_hai",
+              "expression": "warm",
+              "stage": "Bật công tắc chiếc đèn pin nhựa cũ, khoác thêm chiếc áo bông mỏng",
+              "text": "Đi chậm thôi đường trơn lắm. Tiện bước ra cầu suối cô kể nốt đoạn năm xưa cho cháu nghe.",
+              "condition": null,
+              "group": null
+            }
+          ]
+        },
+        {
+          "id": "ch2_06_d",
+          "label": "Chụp lưu cẩn thận từng trang công thức ủ gốc chè chống rét trong sổ tay cha để gửi đối chiếu kỹ thuật với Thảo Vy.",
+          "condition": "cong_dong >= 25",
+          "statsDelta": {
+            "doc_lap": 5,
+            "gia_dinh": 10
+          },
+          "setFlags": {
+            "father_journal_read": true
+          },
+          "next": "ch2_07_rainy_night_kitchen",
+          "reactions": [
+            {
+              "type": "narration",
+              "text": "Những dòng chữ mực xanh phai màu của cha hiện rõ trên màn hình, trở thành cầu nối kỳ lạ giữa hai thế hệ làm nông.",
               "condition": null,
               "group": null
             }
@@ -2412,6 +3029,405 @@
               "expression": "angry",
               "stage": "Tiếng cười lạnh khẽ qua loa điện thoại",
               "text": "Thanh cao thế thì đừng trách sao tuần sau ra ngõ gặp mặt nhau hơi ngượng đấy Minh ạ. Cứ giữ lấy mấy sào đất dốc của mày cho chặt vào!",
+              "condition": null,
+              "group": null
+            }
+          ]
+        }
+      ],
+      "endingRoutes": null
+    },
+    "ch2_09_ancient_tea_roast": {
+      "id": "ch2_09_ancient_tea_roast",
+      "act": 2,
+      "chapter": "2 — Những Vết Nứt Dưới Mái Nhà",
+      "title": "Đêm Sao Mẻ Trà Cổ Thụ",
+      "location": "Gian bếp củi nhà bà Lan — 22:30 đêm cho tới 03:30 rạng sáng. Chiếc chảo gang dày đặt trên bếp kiềng tỏa hơi nóng hầm hập xua tan cái lạnh đầu đông.",
+      "atmosphere": "Tiếng lá chè xào xạc va vào thành chảo gang, mùi nhựa trà tươi chuyển dần sang hương cốm non thơm ngát cả góc sân sau.",
+      "bg": "country_kitchen",
+      "mood": "night_hearth",
+      "characters": [
+        "minh",
+        "me_lan"
+      ],
+      "nextType": "choice",
+      "beats": [
+        {
+          "type": "narration",
+          "text": "Sau buổi sáng căng thẳng với Chú Bảy và gã đòi nợ áo da ngoài cổng, hai mẹ con lặng lẽ lên góc vườn cao hái bằng sạch lứa búp chè shan cổ thụ cuối thu. Bà Lan bảo mẻ trà này sao tay kỹ thì sáng mai mang ra chợ hoặc gửi mối quen bán được giá gấp ba lần chè xô.",
+          "condition": null,
+          "group": null
+        },
+        {
+          "type": "dialogue",
+          "speaker": "me_lan",
+          "expression": "warm",
+          "stage": "Cầm đôi đũa cả đảo đều tay trong chảo gang nóng rực, chỉ cằm về phía rổ búp chè đang trải héo trên nong tre",
+          "text": "Đừng đảo mạnh tay quá kẻo dập cánh trà con ạ. Ngày xưa bố con ngồi đây sao một mẻ mất trọn bốn tiếng, lửa chỉ giữ vừa bằng thanh củi nhãn khô chứ không đốt bùng lên bao giờ.",
+          "condition": null,
+          "group": null
+        },
+        {
+          "type": "dialogue",
+          "speaker": "minh",
+          "expression": "tired",
+          "stage": "Chụm thêm hai thanh củi nhỏ vào cửa bếp, hơi nóng táp lên đôi gò má hốc hác thiếu ngủ",
+          "text": "Sao mẹ không bán bớt mấy gốc già đi trồng giống cao sản cho đỡ cực như nhà chú Bảy nói?",
+          "condition": null,
+          "group": null
+        },
+        {
+          "type": "dialogue",
+          "speaker": "me_lan",
+          "expression": "hurt",
+          "stage": "Dừng tay một nhịp, ánh lửa hồng hắt lên nếp nhăn sâu quanh khóe mắt bà",
+          "text": "Mấy gốc trà ấy mọc từ đời ông nội con, rễ ăn sâu vào đá sỏi nên qua mùa sương muối không chết được. Với lại... có những thứ mình giữ không phải vì nó ra tiền nhanh, mà vì mất nó rồi thì cái vườn này thành đất lạ mất con ạ.",
+          "condition": null,
+          "group": null
+        },
+        {
+          "type": "narration",
+          "text": "Nửa đêm, khớp đầu gối bà Lan nhức buốt khiến bà phải tựa lưng vào cột bếp xoa dầu gió. Mẻ trà thứ hai vừa vào độ vò hương, bàn tay Minh đã quen dần với sức nóng của thành chảo gang.",
+          "condition": null,
+          "group": null
+        },
+        {
+          "type": "inner_voice",
+          "voice": "Ký Ức Hiên Nhà",
+          "text": "Bảy năm viết hàng vạn dòng lệnh trên máy tính, chưa bao giờ hai bàn tay cậu nóng rực và tỉnh táo đến thế. Hương trà cốm đang bốc lên từ chiếc chảo cũ này có giá trị thật hơn mọi bản trình bày gọi vốn cậu từng làm ở Sài Gòn.",
+          "condition": null,
+          "group": null
+        }
+      ],
+      "choices": [
+        {
+          "id": "ch2_09_a",
+          "label": "Thay mẹ đứng bếp trọn năm tiếng tới rạng sáng, ghi chép lại nhịp lửa và thời gian sao từng mẻ để chuẩn hóa chất lượng.",
+          "condition": null,
+          "statsDelta": {
+            "gia_dinh": 10,
+            "doc_lap": 5,
+            "tinh_than": 5,
+            "tai_chinh": 10
+          },
+          "setFlags": {
+            "backed_mom_tea_batch": true
+          },
+          "next": "ch2_03_middleman_price_cut",
+          "reactions": [
+            {
+              "type": "dialogue",
+              "speaker": "me_lan",
+              "expression": "warm",
+              "stage": "Ngồi trên chiếc ghế đẩu cạnh cửa bếp nhìn con trai miệt mài vò trà giữa đêm khuya",
+              "text": "Con làm khéo tay y như bố con ngày trẻ vậy... Mẹ thấy nhẹ nhõm quá rồi Minh ơi.",
+              "condition": null,
+              "group": null
+            }
+          ]
+        },
+        {
+          "id": "ch2_09_b",
+          "label": "Ép mẹ vào buồng chợp mắt trước rồi một mình cân đo, gói kỹ từng lạng trà vào giấy báo sạch giữ hương thơm.",
+          "condition": null,
+          "statsDelta": {
+            "gia_dinh": 15,
+            "tinh_than": 5,
+            "tai_chinh": 10
+          },
+          "setFlags": {
+            "backed_mom_tea_batch": true
+          },
+          "next": "ch2_03_middleman_price_cut",
+          "reactions": [
+            {
+              "type": "narration",
+              "text": "Khi trời tờ mờ sáng, mười hai túi trà cổ thụ thủ công được xếp ngay ngắn cạnh rổ bưởi. Mùi thơm thanh dịu còn vương khắp gian bếp nhỏ ấm áp.",
+              "condition": null,
+              "group": null
+            }
+          ]
+        },
+        {
+          "id": "ch2_09_c",
+          "label": "Thấy tay rát bỏng và mắt díp lại vì khói bếp, xin phép đi ngủ trước và dặn mẹ tắt lửa sớm kẻo ốm.",
+          "condition": null,
+          "statsDelta": {
+            "gia_dinh": -5,
+            "tinh_than": -5
+          },
+          "setFlags": {
+            "backed_mom_tea_batch": false
+          },
+          "next": "ch2_03_middleman_price_cut",
+          "reactions": [
+            {
+              "type": "narration",
+              "text": "Bà Lan gật đầu bảo Minh cứ vào buồng ngủ trước, rồi một mình lặng lẽ ngồi lại bên ánh than hồng đến gần hai giờ sáng.",
+              "condition": null,
+              "group": null
+            }
+          ]
+        }
+      ],
+      "endingRoutes": null
+    },
+    "ch2_10_abandoned_quarry_rumor": {
+      "id": "ch2_10_abandoned_quarry_rumor",
+      "act": 2,
+      "chapter": "2 — Những Vết Nứt Dưới Mái Nhà",
+      "title": "Mạch Nước Dưới Vách Đá Cũ",
+      "location": "Khu mỏ đá bỏ hoang phía bắc Xóm Đồi — 16:45 chiều. Vách đá xám sẫm phủ đầy dương xỉ bao quanh hồ nước ngầm xanh thẫm lặng sóng.",
+      "atmosphere": "Gió thổi lồng lộng qua hẻm đá, tiếng nước nhỏ giọt từ khe vách cao vang vọng, lẫn tiếng xe tải chở vật liệu chạy ầm ì ngoài tỉnh lộ xa.",
+      "bg": "tea_hill_rain",
+      "mood": "mist",
+      "characters": [
+        "minh",
+        "thao_vy"
+      ],
+      "nextType": "choice",
+      "beats": [
+        {
+          "type": "narration",
+          "text": "Rời Trạm Khuyến nông, Thảo Vy chở Minh vòng ra con đường mòn đầy đá dăm dẫn lên hẻm mỏ đá bỏ hoang. Nơi này ít người lui tới từ chục năm nay, nhưng chính mạch nước ngầm rỉ ra từ lòng núi đá đang nuôi sống toàn bộ hệ thống mương tưới của mười hai hộ Tổ hợp tác.",
+          "condition": null,
+          "group": null
+        },
+        {
+          "type": "dialogue",
+          "speaker": "thao_vy",
+          "expression": "angry",
+          "stage": "Chỉ tay xuống hàng cọc tiêu cắm cờ vải trắng nằm sát bờ đá ven hồ nước",
+          "text": "Anh nhìn đi. Người ta đồn bên dự án Đồi Thông Xanh định xin san lấp chỗ khe xả này để nắn dòng làm hồ cảnh quan và sân tập đánh gôn mini cho khu nghỉ dưỡng đấy.",
+          "condition": null,
+          "group": null
+        },
+        {
+          "type": "dialogue",
+          "speaker": "minh",
+          "expression": "guarded",
+          "stage": "Cúi xuống nhặt một mẩu giấy đánh dấu công trường bị gió thổi kẹt vào bụi lau sậy",
+          "text": "Nếu chặn cổ họng nguồn nước ở đây, tới tháng Giêng mùa khô thì cả xóm dưới không còn giọt nước nào tưới bưởi với chè... Lúc đó không cần ép, dân cũng tự phải bán vườn thôi.",
+          "condition": null,
+          "group": null
+        },
+        {
+          "type": "narration",
+          "text": "Vy khựng lại bên tảng đá phẳng lớn giữa triền dốc. Chính tại mô đất này thời học sinh hai đứa từng ngồi ôn thi đại học, chia nhau nửa chiếc bánh mì ngọt và vẽ ra đủ thứ viển vông về ngày trở về làm giàu cho xã.",
+          "condition": null,
+          "group": null
+        },
+        {
+          "type": "dialogue",
+          "speaker": "thao_vy",
+          "expression": "hurt",
+          "stage": "Mắt nhìn xuống mặt nước thẫm màu, giọng nhỏ đi hẳn giữa tiếng gió lùa qua vách núi",
+          "text": "Bảy năm trước anh bảo ở cái xóm đá này chẳng có tương lai. Thế giờ quay lại đứng đây... anh thấy dưới mặt nước này có còn đáng để giữ không?",
+          "condition": null,
+          "group": null
+        },
+        {
+          "type": "inner_voice",
+          "voice": "Ký Ức Hiên Nhà",
+          "text": "Cô ấy không hỏi về kỹ thuật thủy lợi. Cô ấy đang hỏi xem cậu có định lại bỏ rơi nơi này một lần nữa khi mọi thứ trở nên quá khó khăn hay không.",
+          "condition": null,
+          "group": null
+        }
+      ],
+      "choices": [
+        {
+          "id": "ch2_10_a",
+          "label": "Rút bút thử nước cùng Vy đo chỉ số độ chua kiềm và lưu tọa độ từng cọc mốc lạ vào hồ sơ chung của Tổ hợp tác.",
+          "condition": null,
+          "statsDelta": {
+            "cong_dong": 10,
+            "doc_lap": 5
+          },
+          "setFlags": {},
+          "next": "ch2_06_co_hai_veranda",
+          "reactions": [
+            {
+              "type": "dialogue",
+              "speaker": "thao_vy",
+              "expression": "determined",
+              "stage": "Ghi vội từng con số vào cuốn sổ bìa nhựa dính đất đỏ",
+              "text": "Độ kiềm đạt 6.8, nước cực sạch. Có số liệu gốc hôm nay thì sau này ai động vào mạch nước này cũng không chối cãi được.",
+              "condition": null,
+              "group": null
+            }
+          ]
+        },
+        {
+          "id": "ch2_10_b",
+          "label": "Nhìn thẳng vào mắt Vy nhận hết sự ngạo mạn bảy năm qua và khẳng định lần này mình sẽ đứng lại cùng cô giữ lấy nguồn nước.",
+          "condition": null,
+          "statsDelta": {
+            "cong_dong": 5,
+            "tinh_than": 10
+          },
+          "setFlags": {},
+          "next": "ch2_06_co_hai_veranda",
+          "reactions": [
+            {
+              "type": "dialogue",
+              "speaker": "thao_vy",
+              "expression": "warm",
+              "stage": "Khẽ quay mặt đi giấu ánh mắt dịu lại dưới vành mũ lưỡi trai cũ",
+              "text": "Đừng hứa bằng miệng nữa anh Minh. Cứ làm trọn vụ đông xuân này đi rồi tôi tin.",
+              "condition": null,
+              "group": null
+            }
+          ]
+        },
+        {
+          "id": "ch2_10_c",
+          "label": "Thẳng thắn khuyên Vy đừng ôm đồm bảo vệ đất công bỏ hoang khi cả nhóm còn chưa có giấy tờ pháp lý rõ ràng.",
+          "condition": null,
+          "statsDelta": {
+            "doc_lap": 5,
+            "cong_dong": -5
+          },
+          "setFlags": {},
+          "next": "ch2_06_co_hai_veranda",
+          "reactions": [
+            {
+              "type": "dialogue",
+              "speaker": "thao_vy",
+              "expression": "guarded",
+              "stage": "Cất hộp dụng cụ vào cốp xe Wave Alpha, nổ máy quay đầu xe xuống dốc",
+              "text": "Vậy anh cứ giữ lấy cái khôn ngoan trên phố của anh đi. Mấy chuyện dại dột này để dân quê chúng tôi tự lo.",
+              "condition": null,
+              "group": null
+            }
+          ]
+        }
+      ],
+      "endingRoutes": null
+    },
+    "ch2_11_lantern_memory_walk": {
+      "id": "ch2_11_lantern_memory_walk",
+      "act": 2,
+      "chapter": "2 — Những Vết Nứt Dưới Mái Nhà",
+      "title": "Ngọn Đèn Pin Qua Cầu Suối",
+      "location": "Con đường đất từ hiên sau tiệm Cô Hai băng qua cầu suối về ngõ nhà bà Lan — 19:40 tối. Mưa bụi lất phất thấm ướt vạt áo khoác.",
+      "atmosphere": "Ánh đèn pin vàng nhạt rung rinh theo từng bước chân trên mặt cầu gỗ ẩm rêu, tiếng suối réo ầm ào dưới khe đá.",
+      "bg": "frost_bridge",
+      "mood": "rain",
+      "characters": [
+        "minh",
+        "co_hai"
+      ],
+      "nextType": "choice",
+      "beats": [
+        {
+          "type": "narration",
+          "text": "Thấy trời tối sầm và đường đất sau cơn mưa bụi trơn trượt như đổ mỡ, Cô Hai Hạnh lấy chiếc đèn pin vỏ nhựa cũ nhất quyết đi tiễn Minh một đoạn ra tới đầu cầu suối, tay bà còn xách theo túi ni-lông đựng mớ thuốc lá xông bà Lan nhờ mua hộ từ trưa.",
+          "condition": null,
+          "group": null
+        },
+        {
+          "type": "dialogue",
+          "speaker": "co_hai",
+          "expression": "warm",
+          "stage": "Rọi ánh đèn pin xuống từng vũng nước đọng trước mũi giày Minh để anh tránh trượt ngã",
+          "text": "Năm chín tám cả xóm này góp từng ngày công đắp con đường đất đỏ đây đấy cháu ạ. Hồi ấy bố cháu còn trẻ, vác đá hộc rách cả vai áo vẫn cười vang từ đầu cầu tới cuối dốc.",
+          "condition": null,
+          "group": null
+        },
+        {
+          "type": "dialogue",
+          "speaker": "minh",
+          "expression": "hurt",
+          "stage": "Cầm lấy túi đồ trên tay bà, bước chậm lại theo nhịp chân khập khiễng của người già",
+          "text": "Sao ngày xưa mọi người gắn bó thế mà giờ mới có tí tiền dự án vào, cả xóm lại chia rẽ nghi kỵ nhau đến vậy hả cô?",
+          "condition": null,
+          "group": null
+        },
+        {
+          "type": "dialogue",
+          "speaker": "co_hai",
+          "expression": "tired",
+          "stage": "Dừng lại giữa nhịp cầu gỗ, ánh đèn pin hắt xuống làn nước suối cuộn bọt trắng xóa",
+          "text": "Tại cái nghèo nó bào mòn kiên nhẫn của người ta đấy Minh ạ. Bố cháu mất năm hai nghìn mười lăm cũng vì một tay cò lái trên tỉnh câu kết với người quen dưới xã ép giá cả vụ trà, khiến ông ấy uất ức mà kiệt sức... Cô giữ cái tiệm đầu dốc này không phải vì tiếc mấy đồng bán hàng đâu, mà vì sợ mất nốt cái chỗ để người già còn nhớ mình từng sống tử tế.",
+          "condition": null,
+          "group": null
+        },
+        {
+          "type": "inner_voice",
+          "voice": "Ký Ức Hiên Nhà",
+          "text": "Trong bóng tối ẩm ướt trên cây cầu nhỏ này, bức chân dung người cha thất bại trong đầu cậu suốt mười năm qua vừa đổi hình dạng hoàn toàn. Ông không thua mảnh đất này — ông bị phản bội bởi sự vô cảm.",
+          "condition": null,
+          "group": null
+        },
+        {
+          "type": "narration",
+          "text": "Mưa bắt đầu nặng hạt hơn. Cô Hai vén lại chiếc khăn len cũ qua tai, nhìn thẳng vào khuôn mặt ướt mưa của Minh như chờ nghe một lời thật lòng.",
+          "condition": null,
+          "group": null
+        }
+      ],
+      "choices": [
+        {
+          "id": "ch2_11_a",
+          "label": "Xin Cô Hai cho đọc kỹ toàn bộ phần ghi chép còn lại trong sổ tay của cha và hứa sẽ không bỏ mặc tiệm đầu dốc.",
+          "condition": "cong_dong >= 25",
+          "statsDelta": {
+            "cong_dong": 10,
+            "gia_dinh": 10,
+            "tinh_than": 5
+          },
+          "setFlags": {
+            "father_journal_read": true
+          },
+          "next": "ch2_07_rainy_night_kitchen",
+          "reactions": [
+            {
+              "type": "dialogue",
+              "speaker": "co_hai",
+              "expression": "warm",
+              "stage": "Rút từ túi áo bà ba cuốn sổ tay bọc vải dầu trao tận tay Minh",
+              "text": "Cô đợi câu này của cháu mười năm rồi đấy. Cầm lấy mà đọc kỹ đi, bố cháu viết cả cách cứu vườn qua mùa rét ở mấy trang cuối đấy.",
+              "condition": null,
+              "group": null
+            }
+          ]
+        },
+        {
+          "id": "ch2_11_b",
+          "label": "Hỏi kỹ tên đường dây thương lái từng ép giá cha năm xưa để ghi nhớ tìm hiểu mối liên hệ với nhóm Khánh.",
+          "condition": null,
+          "statsDelta": {
+            "doc_lap": 10,
+            "cong_dong": 5
+          },
+          "setFlags": {},
+          "next": "ch2_07_rainy_night_kitchen",
+          "reactions": [
+            {
+              "type": "dialogue",
+              "speaker": "co_hai",
+              "expression": "guarded",
+              "stage": "Hạ giọng nói nhỏ giữa tiếng suối chảy xiết",
+              "text": "Nhớ kỹ tên công ty thu mua nông sản Nam Đồi ngày xưa nhé. Nghe đâu mấy người góp vốn hồi đó giờ lại đổi tên sang làm bất động sản nghỉ dưỡng đấy.",
+              "condition": null,
+              "group": null
+            }
+          ]
+        },
+        {
+          "id": "ch2_11_c",
+          "label": "Cảm ơn Cô Hai đã soi đèn đưa đường rồi giục bà quay về tiệm ngay kẻo dính mưa cảm lạnh.",
+          "condition": null,
+          "statsDelta": {
+            "tinh_than": 5,
+            "cong_dong": -5
+          },
+          "setFlags": {},
+          "next": "ch2_07_rainy_night_kitchen",
+          "reactions": [
+            {
+              "type": "narration",
+              "text": "Ánh đèn pin của Cô Hai quay đầu khuất dần sau khúc cua hàng rào tre, bỏ lại Minh lầm lũi rẽ vào con ngõ tối dẫn về bếp nhà mẹ.",
               "condition": null,
               "group": null
             }
@@ -3033,6 +4049,55 @@
               "group": null
             }
           ]
+        },
+        {
+          "id": "ch3_04_c",
+          "label": "Kéo tấm áo mưa phủ che thùng mẫu đất cho Vy trước, nhận phần lỗi quá khứ và cam kết lấy hành động chứng minh thay lời hứa.",
+          "condition": null,
+          "statsDelta": {
+            "cong_dong": 10,
+            "tinh_than": 5
+          },
+          "setFlags": {
+            "vy_reconciled": true
+          },
+          "next": "ch3_05_grocery_standoff",
+          "reactions": [
+            {
+              "type": "dialogue",
+              "speaker": "thao_vy",
+              "expression": "neutral",
+              "stage": "Vuốt giọt nước mưa trên trán, giọng bớt gay gắt hẳn",
+              "text": "Tôi sẽ nhìn vào việc anh làm từ ngày mai trở đi đấy Minh ạ.",
+              "condition": null,
+              "group": null
+            }
+          ]
+        },
+        {
+          "id": "ch3_04_d",
+          "label": "Rút tờ trích lục bản đồ quy hoạch trên huyện trải dưới mái chòi, chỉ cho Vy thấy rõ mốc lấn mương tưới của dự án.",
+          "condition": "checked_district_registry == true",
+          "statsDelta": {
+            "cong_dong": 15,
+            "doc_lap": 10
+          },
+          "setFlags": {
+            "vy_reconciled": true,
+            "past_truth_told_vy": true
+          },
+          "next": "ch3_05_grocery_standoff",
+          "reactions": [
+            {
+              "type": "dialogue",
+              "speaker": "thao_vy",
+              "expression": "determined",
+              "stage": "Mở to mắt nhìn dấu mộc đỏ địa chính huyện trên tờ giấy Minh giữ khô ráo trong túi áo",
+              "text": "Anh đã lên tận huyện lấy được cái này từ hôm đầu về rồi sao? Được lắm, thế thì ngày mai trước quán Cô Hai mình có vũ khí thật rồi!",
+              "condition": null,
+              "group": null
+            }
+          ]
         }
       ],
       "endingRoutes": null
@@ -3224,6 +4289,52 @@
               "expression": "warm",
               "stage": "Vỗ vai Minh cười đắc ý",
               "text": "Thế mới phải đạo chứ cháu! Lát rảnh qua hồ ăn cơm với chú và thằng Khánh!",
+              "condition": null,
+              "group": null
+            }
+          ]
+        },
+        {
+          "id": "ch3_05_d_watch",
+          "label": "Dàn xếp tạm thời để nhóm đo đạc ngưng đóng cọc trong ngày, rồi bí mật hẹn Vy và Cún Mực phục trực đêm bảo vệ tiệm.",
+          "condition": null,
+          "statsDelta": {
+            "tai_chinh": -5,
+            "cong_dong": 15,
+            "doc_lap": 10
+          },
+          "setFlags": {
+            "co_hai_shop_saved": true
+          },
+          "next": "ch3_10_orchard_night_watch",
+          "reactions": [
+            {
+              "type": "dialogue",
+              "speaker": "co_hai",
+              "expression": "guarded",
+              "stage": "Hạ giọng thì thầm khi nhóm thợ đo đạc vừa dắt xe rời khỏi dốc quán",
+              "text": "Tụi nó rút ban ngày thôi chứ đêm nay thế nào cũng có trò bẩn đấy hai đứa ạ. Cẩn thận nhé.",
+              "condition": null,
+              "group": null
+            }
+          ]
+        },
+        {
+          "id": "ch3_05_e",
+          "label": "Đưa tờ bản đồ địa chính huyện ra đối chiếu ngay tại chỗ từng mét cọc tre sai lệch để lập biên bản phản đối.",
+          "condition": "checked_district_registry == true",
+          "statsDelta": {
+            "cong_dong": 15,
+            "doc_lap": 10
+          },
+          "setFlags": {
+            "co_hai_shop_saved": true
+          },
+          "next": "ch3_06_lakeside_banquet",
+          "reactions": [
+            {
+              "type": "narration",
+              "text": "Hai nhân viên đo đạc nhìn dấu mộc huyện liền chột dạ rút dây thước thu hồi cọc tre trong tiếng vỗ tay hả hê của bà con đầu dốc.",
               "condition": null,
               "group": null
             }
@@ -3559,6 +4670,53 @@
               "group": null
             }
           ]
+        },
+        {
+          "id": "ch3_07_d_bank",
+          "label": "Đóng bộ hoàn chỉnh phương án dòng tiền Tổ hợp tác rồi sáng hôm sau mang lên Ngân hàng Chính sách huyện đàm phán giãn nợ.",
+          "condition": null,
+          "statsDelta": {
+            "doc_lap": 10,
+            "cong_dong": 15,
+            "tai_chinh": -5
+          },
+          "setFlags": {
+            "coop_digital_built": true
+          },
+          "next": "ch3_11_policy_bank_desk",
+          "reactions": [
+            {
+              "type": "dialogue",
+              "speaker": "thao_vy",
+              "expression": "warm",
+              "stage": "In giúp Minh hai bộ bảng tính doanh thu dự kiến có đóng dấu xác nhận của Trạm Khuyến nông",
+              "text": "Cầm bộ hồ sơ sạch này lên ngân hàng huyện chắc chắn người ta sẽ tiếp nhận đấy. Đi sớm với bác Lan đi anh.",
+              "condition": null,
+              "group": null
+            }
+          ]
+        },
+        {
+          "id": "ch3_07_e",
+          "label": "Thiết kế riêng dòng tem truy xuất nguồn gốc cho mẻ trà shan cổ thụ sao tay của Mẹ Lan làm sản phẩm mũi nhọn.",
+          "condition": "backed_mom_tea_batch == true",
+          "statsDelta": {
+            "gia_dinh": 10,
+            "cong_dong": 15,
+            "tai_chinh": 5
+          },
+          "setFlags": {
+            "coop_digital_built": true
+          },
+          "next": "ch3_08_city_vs_soil_clash",
+          "reactions": [
+            {
+              "type": "narration",
+              "text": "Những tem nhãn màu giấy kraft in dòng chữ Trà Cổ Thụ Xóm Đồi được dán ngay ngắn lên từng gói trà thơm nức, sẵn sàng ra mắt khách hàng thành phố.",
+              "condition": null,
+              "group": null
+            }
+          ]
         }
       ],
       "endingRoutes": null
@@ -3691,6 +4849,56 @@
               "group": null
             }
           ]
+        },
+        {
+          "id": "ch3_08_c_livestream",
+          "label": "Không tốn lời đôi co với Khánh nữa, quay thẳng về hiên tiệm Cô Hai mở phiên livestream gọi đặt trước nông sản sạch từ phố.",
+          "condition": null,
+          "statsDelta": {
+            "doc_lap": 10,
+            "cong_dong": 15,
+            "tai_chinh": 15
+          },
+          "setFlags": {
+            "khanh_bridge_burned": true,
+            "crowdfunded_city_preorder": true
+          },
+          "next": "ch3_12_city_livestream_appeal",
+          "reactions": [
+            {
+              "type": "dialogue",
+              "speaker": "minh",
+              "expression": "determined",
+              "stage": "Quay lưng bước thẳng khỏi ánh đèn pha chói mắt trên bờ đập",
+              "text": "Trò chơi đầu cơ của mày giữ lấy mà diễn. Tao về bán nông sản thật cho người cần ăn thật đây.",
+              "condition": null,
+              "group": null
+            }
+          ]
+        },
+        {
+          "id": "ch3_08_d",
+          "label": "Gửi thẳng bức ảnh dấu phá hoại hàng rào ban đêm sang máy Khánh để cảnh cáo mọi chiêu trò chơi bẩn đều đã bị ghi hình.",
+          "condition": "patrolled_frost_fences == true",
+          "statsDelta": {
+            "doc_lap": 10,
+            "tinh_than": 5
+          },
+          "setFlags": {
+            "khanh_bridge_burned": false
+          },
+          "next": "ch3_09_red_notice_frost_alert",
+          "reactions": [
+            {
+              "type": "dialogue",
+              "speaker": "khanh_pho",
+              "expression": "guarded",
+              "stage": "Nhíu mày nhìn tấm ảnh rõ nét trên màn hình điện thoại giữa gió bờ đập",
+              "text": "Chà, xem ra thằng bạn tao về quê mà vẫn sắc tay nghề lắm đấy...",
+              "condition": null,
+              "group": null
+            }
+          ]
         }
       ],
       "endingRoutes": null
@@ -3811,6 +5019,408 @@
               "expression": "anxious",
               "stage": null,
               "text": "(Bà nhìn chằm chằm vào túi áo phồng lên của Minh, tay bấu chặt lấy gấu áo len sờn chỉ.)",
+              "condition": null,
+              "group": null
+            }
+          ]
+        }
+      ],
+      "endingRoutes": null
+    },
+    "ch3_10_orchard_night_watch": {
+      "id": "ch3_10_orchard_night_watch",
+      "act": 3,
+      "chapter": "3 — Cơn Sốt Đất & Kẻ Phản Bội",
+      "title": "Phục Kích Lúc Một Giờ Sáng",
+      "location": "Khoảng tối phía sau tiệm Cô Hai giáp mép sườn vườn bưởi — 01:25 rạng sáng. Không khí buốt giá, ánh trăng bị mây đen che kín.",
+      "atmosphere": "Tiếng gió lùa qua rặng tre kẽo kẹt, tiếng chó sủa gắt từ phía đầu xóm, xen lẫn tiếng kim loại va chạm lạch cạch.",
+      "bg": "frost_bridge",
+      "mood": "night",
+      "characters": [
+        "minh",
+        "thao_vy",
+        "cun_muc"
+      ],
+      "nextType": "choice",
+      "beats": [
+        {
+          "type": "narration",
+          "text": "Dù ban ngày đã tạm dàn xếp để nhóm đo đạc rút lui khỏi cửa tiệm Cô Hai, Minh và Thảo Vy vẫn không chủ quan. Cả hai mặc áo ấm sẫm màu ngồi nấp dưới mái kho gỗ sau quán cùng chiếc đèn pin tắt công tắc sẵn trong tay.",
+          "condition": null,
+          "group": null
+        },
+        {
+          "type": "dialogue",
+          "speaker": "cun_muc",
+          "expression": "angry",
+          "stage": "Bỗng dựng ngược lông gáy, sủa gắt hai tiếng ngắn về phía rãnh thoát nước sau hàng rào tre",
+          "text": "(Nó lao vút qua vũng bùn tối, chặn ngay trước hai bóng người đang khom lưng cầm kìm cộng lực và can nhựa.)",
+          "condition": null,
+          "group": null
+        },
+        {
+          "type": "narration",
+          "text": "Thảo Vy bật đèn pin quét thẳng vào mặt hai kẻ lạ. Chúng giật mình vứt lại chiếc can nhựa nồng nặc mùi dầu thải và một tờ giấy giao việc nhàu nát rơi từ túi áo khoác khi vội vã trèo qua bờ rào tháo chạy ra con xe máy dựng tắt máy ngoài đường nhựa.",
+          "condition": null,
+          "group": null
+        },
+        {
+          "type": "dialogue",
+          "speaker": "thao_vy",
+          "expression": "angry",
+          "stage": "Chạy tới cúi xuống kiểm tra chiếc can nhựa còn mở nắp bên mép rãnh tưới",
+          "text": "Khốn nạn thật! Tụi nó định đổ dầu thải xuống mương dẫn vào vườn bưởi để mai lấy cớ đất ô nhiễm không đạt chuẩn nông nghiệp sạch!",
+          "condition": null,
+          "group": null
+        },
+        {
+          "type": "dialogue",
+          "speaker": "minh",
+          "expression": "determined",
+          "stage": "Nhặt tờ giấy giao việc rơi trên cỏ ẩm, soi đèn đọc dòng chữ viết tay kèm con số điện thoại quen thuộc",
+          "text": "Có cả dãy số điện thoại đặt hàng và chữ ký nhận tạm ứng của tay đàn em hay đi theo Chú Bảy. Lần này tụi nó lộ đuôi thật rồi.",
+          "condition": null,
+          "group": null
+        },
+        {
+          "type": "inner_voice",
+          "voice": "Hoài Nghi Đô Thị",
+          "text": "Phố hay quê thì trò bẩn khi đụng đến lợi ích hàng tỷ đồng vẫn y như nhau thôi. Cậu đã lỡ nhúng tay vào cuộc chiến này rồi, không còn đường đứng trung lập nữa đâu.",
+          "condition": null,
+          "group": null
+        }
+      ],
+      "choices": [
+        {
+          "id": "ch3_10_a",
+          "label": "Niêm phong nguyên hiện trường can dầu thải, quay video chứng cứ và gọi công an viên xã xuống lập biên bản ngay trong đêm.",
+          "condition": null,
+          "statsDelta": {
+            "doc_lap": 10,
+            "cong_dong": 10
+          },
+          "setFlags": {
+            "patrolled_frost_fences": true
+          },
+          "next": "ch3_06_lakeside_banquet",
+          "reactions": [
+            {
+              "type": "narration",
+              "text": "Chỉ hai mươi phút sau, công an viên trực ban xã Tân Lâm đã có mặt lập biên bản niêm phong tang vật. Tờ giấy giao việc được Minh chụp sao lưu làm hồ sơ cứng trước khi bàn giao.",
+              "condition": null,
+              "group": null
+            }
+          ]
+        },
+        {
+          "id": "ch3_10_b",
+          "label": "Chụp ảnh tờ giấy giao việc gửi thẳng tin nhắn cảnh cáo vào máy Chú Bảy kèm lời hẹn đối chất sòng phẳng.",
+          "condition": null,
+          "statsDelta": {
+            "doc_lap": 10,
+            "tinh_than": -5
+          },
+          "setFlags": {
+            "patrolled_frost_fences": true,
+            "chu_bay_hostile": true
+          },
+          "next": "ch3_06_lakeside_banquet",
+          "reactions": [
+            {
+              "type": "dialogue",
+              "speaker": "thao_vy",
+              "expression": "guarded",
+              "stage": "Nhìn màn hình điện thoại của Minh vừa hiện thông báo đã xem mà không có hồi âm",
+              "text": "Anh đánh động trực diện thế là ngày mai ông Bảy sẽ điên cuồng đáp trả đấy. Nhớ giữ cái đầu lạnh.",
+              "condition": null,
+              "group": null
+            }
+          ]
+        },
+        {
+          "id": "ch3_10_c",
+          "label": "Thu dọn can dầu cất vào góc kho và dặn Vy giữ kín chuyện kẻo tin đồn làm khách phố sợ không dám mua hàng.",
+          "condition": null,
+          "statsDelta": {
+            "tinh_than": 5,
+            "doc_lap": -5
+          },
+          "setFlags": {
+            "patrolled_frost_fences": true
+          },
+          "next": "ch3_06_lakeside_banquet",
+          "reactions": [
+            {
+              "type": "narration",
+              "text": "Thảo Vy miễn cưỡng gật đầu nhưng nét mặt vẫn đầy lo âu nhìn xuống dòng mương tối. Hai người thức trắng tới gần sáng mới dám rời tiệm.",
+              "condition": null,
+              "group": null
+            }
+          ]
+        }
+      ],
+      "endingRoutes": null
+    },
+    "ch3_11_policy_bank_desk": {
+      "id": "ch3_11_policy_bank_desk",
+      "act": 3,
+      "chapter": "3 — Cơn Sốt Đất & Kẻ Phản Bội",
+      "title": "Bàn Tín Dụng Chính Sách",
+      "location": "Phòng giao dịch Ngân hàng Chính sách xã hội huyện — 09:30 sáng. Quầy kính ngăn sạch sẽ, trên tường treo sơ đồ hướng dẫn vay vốn phát triển nông nghiệp sạch.",
+      "atmosphere": "Tiếng máy đếm tiền xoành xoạch đều đặn, tiếng bước chân người dân đi làm thủ tục vay vốn cuối năm rì rầm nơi hàng ghế chờ.",
+      "bg": "town_hall",
+      "mood": "tense_day",
+      "characters": [
+        "minh",
+        "me_lan"
+      ],
+      "nextType": "choice",
+      "beats": [
+        {
+          "type": "narration",
+          "text": "Mang theo nguyên mẫu kế hoạch kinh doanh Tổ hợp tác vừa hoàn thiện trên laptop cùng bản sao tờ giấy vay nợ của gia đình, Minh xin phép mẹ cùng lên trực tiếp Ngân hàng Chính sách huyện để hỏi cho ra nhẽ về khoản tiền 140 triệu.",
+          "condition": null,
+          "group": null
+        },
+        {
+          "type": "narration",
+          "text": "Khi cán bộ tín dụng kiểm tra trên hệ thống, cả hai mẹ con mới ngã ngửa: phần vốn chính thống vay ngân hàng để phục hồi vườn chỉ có 80 triệu với lãi suất ưu đãi, còn 60 triệu lãi phạt đội lên cộng hạn chót trước Tết là phần hợp đồng tín dụng tư nhân bên ngoài do Chú Bảy cài thêm giấy nhận nợ viết tay.",
+          "condition": null,
+          "group": null
+        },
+        {
+          "type": "dialogue",
+          "speaker": "me_lan",
+          "expression": "hurt",
+          "stage": "Hai tay bấu chặt quai chiếc túi vải cũ, giọng run lên vì vừa tức vừa tủi",
+          "text": "Hôm chú ấy đưa tờ giấy bảo mẹ ký nhận tiền nhanh để kịp mổ chân... mẹ mắt kém đọc chữ nhỏ không rõ, cứ tin anh em trong họ nên điểm chỉ bừa...",
+          "condition": null,
+          "group": null
+        },
+        {
+          "type": "dialogue",
+          "speaker": "minh",
+          "expression": "determined",
+          "stage": "Mở màn hình laptop quay sang phía cán bộ tín dụng, trình bày rành mạch bảng dự toán đơn hàng đặt trước của Tổ hợp tác",
+          "text": "Thưa anh, gia đình cháu không trốn nợ. Nhờ anh kiểm tra giúp: nếu chúng cháu có phương án bao tiêu nông sản Tết rõ ràng và thanh toán trước phần lãi chính thống, ngân hàng có hỗ trợ chuyển đổi sang gói giãn nợ hộ sản xuất không ạ?",
+          "condition": null,
+          "group": null
+        },
+        {
+          "type": "narration",
+          "text": "Cán bộ ngân hàng xem kỹ bảng dòng tiền, sổ đỏ đối chiếu và hợp đồng liên kết 12 hộ rồi gật đầu: ngân hàng có chính sách cơ cấu giãn hạn phần gốc 80 triệu thêm mười hai tháng nếu nộp đủ hồ sơ chứng minh vườn đang canh tác sạch, còn phần giấy viết tay bên ngoài cần tách bạch xử lý riêng.",
+          "condition": null,
+          "group": null
+        },
+        {
+          "type": "inner_voice",
+          "voice": "Lý Trí Sản Phẩm",
+          "text": "Tách bạch được cục nợ sạch và cái bẫy tín dụng đen là bước ngoặt sống còn. Từ giờ Chú Bảy không còn quyền dùng ngân hàng để hù dọa xiết vườn mẹ cậu nữa.",
+          "condition": null,
+          "group": null
+        }
+      ],
+      "choices": [
+        {
+          "id": "ch3_11_a",
+          "label": "Ký ngay hồ sơ cơ cấu giãn nợ chính thống 12 tháng, trích trước một khoản dự phòng trả phần lãi đúng quy định.",
+          "condition": null,
+          "statsDelta": {
+            "doc_lap": 10,
+            "gia_dinh": 10,
+            "tinh_than": 5,
+            "tai_chinh": -5
+          },
+          "setFlags": {
+            "bank_restructured_clean": true
+          },
+          "next": "ch3_08_city_vs_soil_clash",
+          "reactions": [
+            {
+              "type": "dialogue",
+              "speaker": "me_lan",
+              "expression": "warm",
+              "stage": "Nắm chặt lấy cánh tay Minh khi bước ra khỏi cửa ngân hàng dưới ánh nắng hanh buổi trưa",
+              "text": "Nhờ có con hiểu chữ hiểu luật, chứ mẹ cứ ôm cục tức mà chịu chết mất thôi.",
+              "condition": null,
+              "group": null
+            }
+          ]
+        },
+        {
+          "id": "ch3_11_b",
+          "label": "Xin bản sao kê công nợ chính thức có dấu ngân hàng về làm bằng chứng pháp lý, giữ lại tiền mặt để xoay vòng vốn vụ Tết.",
+          "condition": null,
+          "statsDelta": {
+            "doc_lap": 5,
+            "tai_chinh": 5
+          },
+          "setFlags": {
+            "bank_restructured_clean": true
+          },
+          "next": "ch3_08_city_vs_soil_clash",
+          "reactions": [
+            {
+              "type": "narration",
+              "text": "Tập sao kê có dấu đỏ được Minh kẹp ngay ngắn vào cặp tài liệu. Với tờ giấy này, mọi chiêu hù dọa thu hồi nợ trước hạn của Chú Bảy đã mất nửa phần uy lực.",
+              "condition": null,
+              "group": null
+            }
+          ]
+        },
+        {
+          "id": "ch3_11_c",
+          "label": "Ngần ngại khi nghe thủ tục cần thêm xác nhận sản xuất của thôn, cầm giấy hẹn ra về tính tiếp sau.",
+          "condition": null,
+          "statsDelta": {
+            "tinh_than": -5,
+            "doc_lap": -5
+          },
+          "setFlags": {
+            "bank_restructured_clean": false
+          },
+          "next": "ch3_08_city_vs_soil_clash",
+          "reactions": [
+            {
+              "type": "narration",
+              "text": "Nghĩ tới cảnh phải cầm giấy đi xin dấu chữ ký của chính Chú Bảy, Minh thở dài gập máy tính bước xuống bậc tam cấp ngân hàng trong nặng nề.",
+              "condition": null,
+              "group": null
+            }
+          ]
+        }
+      ],
+      "endingRoutes": null
+    },
+    "ch3_12_city_livestream_appeal": {
+      "id": "ch3_12_city_livestream_appeal",
+      "act": 3,
+      "chapter": "3 — Cơn Sốt Đất & Kẻ Phản Bội",
+      "title": "Phiên Bán Hàng Dưới Đèn Quán Nhỏ",
+      "location": "Khoảng sân gạch trước tiệm Cô Hai Hạnh — 19:30 tối. Một chiếc đèn vòng nhỏ kẹp trên giá đỡ điện thoại chiếu sáng ấm cả góc bàn tre xếp đầy thúng chè và bưởi da xanh.",
+      "atmosphere": "Tiếng than củi nổ lép bép trong bếp lò giữ nhiệt bên cạnh, tiếng thông báo nhận chuyển khoản đặt cọc ting ting liên hồi trên điện thoại.",
+      "bg": "grocery_porch",
+      "mood": "night_hearth",
+      "characters": [
+        "minh",
+        "thao_vy",
+        "me_lan",
+        "co_hai"
+      ],
+      "nextType": "choice",
+      "beats": [
+        {
+          "type": "narration",
+          "text": "Thay vì mất thời gian đôi co với Khánh ngoài bờ đập, Minh quay thẳng về xóm cùng Thảo Vy, Mẹ Lan và Cô Hai dựng một buổi phát trực tiếp giản dị ngay trước hiên tiệm đầu dốc. Không nhạc nền bi lụy, không lời kêu gọi thương hại — trước ống kính chỉ có chiếc máy đo độ ngọt trái cây và ấm trà cổ thụ mới pha bốc khói.",
+          "condition": null,
+          "group": null
+        },
+        {
+          "type": "dialogue",
+          "speaker": "minh",
+          "expression": "determined",
+          "stage": "Xoay màn hình máy đo độ ngọt lên sát camera, giọng bình tĩnh rõ ràng đúng phong cách thuyết trình sản phẩm thuở trước",
+          "text": "Chào mọi người. Tôi không làm nội dung bỏ phố về quê để giải trí. Đây là bưởi da xanh độ ngọt đạt 11.5 và trà shan cổ thụ sao tay của mười hai hộ xã Tân Lâm. Mỗi đơn đặt trước hôm nay sẽ giúp bà con giữ lại được sườn vườn trước đợt rét và khỏi bán tháo cho cò lái.",
+          "condition": null,
+          "group": null
+        },
+        {
+          "type": "dialogue",
+          "speaker": "thao_vy",
+          "expression": "warm",
+          "stage": "Giơ bảng theo dõi phân bón hữu cơ và tem mã truy xuất của từng hộ dân lên trước ánh đèn",
+          "text": "Mỗi thùng hàng gửi lên thành phố đều có tên hộ trồng, ngày hái và số điện thoại trạm kỹ thuật để khách kiểm tra tận gốc ạ.",
+          "condition": null,
+          "group": null
+        },
+        {
+          "type": "narration",
+          "text": "Chỉ sau hai mươi phút, phòng phát trực tiếp đã nhảy lên hơn tám trăm người xem từ các nhóm cư dân chung cư cũ ở Sài Gòn và bạn bè ngành công nghệ từng làm việc cùng Minh. Hàng trăm tin nhắn đặt cọc trước Tết đổ về dồn dập khiến Cô Hai đeo kính lão ghi sổ không kịp ngẩng đầu.",
+          "condition": null,
+          "group": null
+        },
+        {
+          "type": "dialogue",
+          "speaker": "me_lan",
+          "expression": "warm",
+          "stage": "Tay gói từng túi trà giấy dầu buộc lạt tre, mắt sáng long lanh nhìn màn hình điện thoại chạy chữ bình luận liên tục",
+          "text": "Thật không đấy con ơi... Người phố người ta đặt hẳn năm mươi cân trà một lúc thế này cơ à?",
+          "condition": null,
+          "group": null
+        },
+        {
+          "type": "inner_voice",
+          "voice": "Lý Trí Sản Phẩm",
+          "text": "Lần đầu tiên kỹ năng truyền thông số của cậu tạo ra đơn hàng thật cho người lao động thật, không ảo một phần trăm nào. Nhưng nhìn góc bình luận kìa: vài tài khoản ảo quen mùi nhóm Khánh đã bắt đầu vào thả lời mỉa mai rồi đấy.",
+          "condition": null,
+          "group": null
+        }
+      ],
+      "choices": [
+        {
+          "id": "ch3_12_a",
+          "label": "Khóa chặn tài khoản phá đám, chốt công khai sản lượng giới hạn và chia đều toàn bộ đơn đặt trước cho đủ 12 hộ Tổ hợp tác.",
+          "condition": null,
+          "statsDelta": {
+            "tai_chinh": 20,
+            "cong_dong": 15,
+            "tinh_than": 5
+          },
+          "setFlags": {
+            "crowdfunded_city_preorder": true
+          },
+          "next": "ch3_09_red_notice_frost_alert",
+          "reactions": [
+            {
+              "type": "dialogue",
+              "speaker": "co_hai",
+              "expression": "warm",
+              "stage": "Vỗ nhẹ lên chồng hóa đơn vừa ghi kín ba trang sổ mới",
+              "text": "Đủ tiền công thuê xe riêng chạy thẳng ra phố rồi các cháu ơi! Ngày mai xem ông Bảy còn ép giá ai được nữa!",
+              "condition": null,
+              "group": null
+            }
+          ]
+        },
+        {
+          "id": "ch3_12_b",
+          "label": "Giới thiệu câu chuyện mẻ trà shan cổ thụ sao tay đêm khuya của Mẹ Lan làm dòng sản phẩm đặc biệt tri ân khách đặt sớm.",
+          "condition": null,
+          "statsDelta": {
+            "tai_chinh": 20,
+            "gia_dinh": 10,
+            "cong_dong": 10
+          },
+          "setFlags": {
+            "crowdfunded_city_preorder": true,
+            "backed_mom_tea_batch": true
+          },
+          "next": "ch3_09_red_notice_frost_alert",
+          "reactions": [
+            {
+              "type": "narration",
+              "text": "Toàn bộ mẻ trà cổ thụ thủ công được đặt hết sạch chỉ trong mười lăm phút với mức giá xứng đáng công sức bỏ ra. Mẹ Lan lặng lẽ quay mặt lau giọt nước mắt hạnh phúc bên bếp lò.",
+              "condition": null,
+              "group": null
+            }
+          ]
+        },
+        {
+          "id": "ch3_12_c",
+          "label": "Hoảng hốt khi thấy bình luận châm chọc chuyện công ty cũ ở Sài Gòn, vội vã tắt máy giữa chừng để giữ kín đời tư.",
+          "condition": null,
+          "statsDelta": {
+            "tinh_than": -10,
+            "doc_lap": -5
+          },
+          "setFlags": {
+            "crowdfunded_city_preorder": false
+          },
+          "next": "ch3_09_red_notice_frost_alert",
+          "reactions": [
+            {
+              "type": "narration",
+              "text": "Màn hình tối phụt đột ngột khiến cả khoảng sân chìm vào im lặng ngơ ngác. Số đơn lẻ ít ỏi nhận được chẳng đủ bù chi phí vận chuyển đường dài.",
               "condition": null,
               "group": null
             }
@@ -4116,6 +5726,49 @@
               "expression": "tired",
               "stage": null,
               "text": "(Cúi gằm mặt nhìn số tiền hụt mất hơn nửa so với dự tính — cơn hoảng loạn trước hạn nợ 23 tháng Chạp lại ập về.)",
+              "condition": null,
+              "group": null
+            }
+          ]
+        },
+        {
+          "id": "ch4_02_d_preorder",
+          "label": "Kích hoạt danh sách khách hàng đặt trước từ phiên livestream phố, gom xe ghép chuyến chiều giao thẳng 400kg hàng.",
+          "condition": "crowdfunded_city_preorder == true",
+          "statsDelta": {
+            "tai_chinh": 25,
+            "cong_dong": 15,
+            "doc_lap": 5
+          },
+          "setFlags": {},
+          "next": "ch4_03_frost_health_crisis",
+          "reactions": [
+            {
+              "type": "narration",
+              "text": "Nhờ khoản tiền cọc minh bạch từ phiên bán hàng trực tiếp, chiếc xe tải lạnh từ huyện lân cận có mặt đúng giờ bốc trọn chuyến hàng đầu vụ trong tiếng reo hò của bà con.",
+              "condition": null,
+              "group": null
+            }
+          ]
+        },
+        {
+          "id": "ch4_02_e_tea",
+          "label": "Tách riêng lô trà cổ thụ sao tay của Mẹ Lan gửi theo xe khách tuyến đêm cho nhóm khách quen đặt từ trước.",
+          "condition": "backed_mom_tea_batch == true",
+          "statsDelta": {
+            "tai_chinh": 15,
+            "gia_dinh": 10,
+            "tinh_than": 5
+          },
+          "setFlags": {},
+          "next": "ch4_03_frost_health_crisis",
+          "reactions": [
+            {
+              "type": "dialogue",
+              "speaker": "me_lan",
+              "expression": "warm",
+              "stage": "Tỉ mẩn buộc dây nilon quanh từng kiện trà bọc lá chuối khô chống ẩm",
+              "text": "Lên xe đêm là sáng sớm mai tới tay người uống rồi. Mẹ con mình giữ uy tín từng lạng một nhé con.",
               "condition": null,
               "group": null
             }
@@ -4569,6 +6222,54 @@
               "group": null
             }
           ]
+        },
+        {
+          "id": "ch4_05_d_bank_clean",
+          "label": "Trình giấy xác nhận giãn nợ Ngân hàng Chính sách huyện kết hợp tiền sạch trả dứt phần vay nóng, rồi chạy ngay qua tiệm Cô Hai.",
+          "condition": "bank_restructured_clean == true && signed_land_broker_deal == false",
+          "statsDelta": {
+            "tai_chinh": -10,
+            "gia_dinh": 20,
+            "doc_lap": 10,
+            "tinh_than": 10
+          },
+          "setFlags": {
+            "mom_loan_paid_clean": true
+          },
+          "next": "ch4_10_co_hai_vault_papers",
+          "reactions": [
+            {
+              "type": "dialogue",
+              "speaker": "chu_bay",
+              "expression": "angry",
+              "stage": "Cầm tờ văn bản xác nhận của ngân hàng huyện xem đi xem lại mà mặt tối sầm lại",
+              "text": "Mày giỏi lắm Minh ạ... Dám lách qua đầu tao lên thẳng ngân hàng huyện cơ đấy!",
+              "condition": null,
+              "group": null
+            }
+          ]
+        },
+        {
+          "id": "ch4_05_e_vault",
+          "label": "Ký biên nhận gia hạn ngắn ngày bằng chứng từ thu hoạch vụ đông rồi chạy ngay sang tiệm Cô Hai hỗ trợ giữ hồ sơ năm 1998.",
+          "condition": "signed_land_broker_deal == false",
+          "statsDelta": {
+            "tai_chinh": -10,
+            "cong_dong": 10,
+            "doc_lap": 5
+          },
+          "setFlags": {
+            "mom_loan_paid_clean": false
+          },
+          "next": "ch4_10_co_hai_vault_papers",
+          "reactions": [
+            {
+              "type": "narration",
+              "text": "Tạm hoãn được tay đòi nợ trước sân, Minh không kịp thở mà lao ngay lên dốc khi nhận được tin nhắn cầu cứu khẩn từ tiệm Cô Hai.",
+              "condition": null,
+              "group": null
+            }
+          ]
         }
       ],
       "endingRoutes": null
@@ -4894,6 +6595,54 @@
               "group": null
             }
           ]
+        },
+        {
+          "id": "ch4_07_d_radio",
+          "label": "Dùng tài liệu pháp lý lật tẩy hợp đồng quy hoạch giữa hội trường, sau đó lên đài phát thanh xã thông báo bảo vệ mùa vụ.",
+          "condition": "signed_land_broker_deal == false",
+          "statsDelta": {
+            "cong_dong": 20,
+            "doc_lap": 10
+          },
+          "setFlags": {
+            "exposed_land_scam": true,
+            "chu_bay_hostile": true
+          },
+          "next": "ch4_11_town_radio_broadcast",
+          "reactions": [
+            {
+              "type": "dialogue",
+              "speaker": "thao_vy",
+              "expression": "determined",
+              "stage": "Kéo tay áo Minh chạy vội ra cổng nhà văn hóa hướng về phòng thu xã",
+              "text": "Giữ được hội trường rồi nhưng tin đồn vẫn còn ngoài ngõ. Lên đài xã phát thông báo dập tin giả và dặn dân chống rét ngay đi anh!",
+              "condition": null,
+              "group": null
+            }
+          ]
+        },
+        {
+          "id": "ch4_07_e_deed_expose",
+          "label": "Công bố đồng thời bản trích lục địa chính huyện và biên bản dấu vết phá hoại ban đêm khiến phe dự án cứng họng.",
+          "condition": "checked_district_registry == true && patrolled_frost_fences == true && signed_land_broker_deal == false",
+          "statsDelta": {
+            "cong_dong": 25,
+            "doc_lap": 15,
+            "tinh_than": 5
+          },
+          "setFlags": {
+            "exposed_land_scam": true,
+            "chu_bay_hostile": true
+          },
+          "next": "ch4_08_frost_night_vigil",
+          "reactions": [
+            {
+              "type": "narration",
+              "text": "Cả hội trường ồ lên phẫn nộ khi nhìn rõ hình ảnh cọc mốc lấn mương và can dầu thải trên màn chiếu. Chú Bảy cúi gằm mặt không nói nổi thêm một lời nào.",
+              "condition": null,
+              "group": null
+            }
+          ]
         }
       ],
       "endingRoutes": null
@@ -5095,6 +6844,258 @@
               "expression": "determined",
               "stage": null,
               "text": "Còn một tuần nữa tới Giao thừa... Mọi chuyện cũ lẫn chuyện mới, phải khép lại cho sòng phẳng trong năm nay.",
+              "condition": null,
+              "group": null
+            }
+          ]
+        }
+      ],
+      "endingRoutes": null
+    },
+    "ch4_10_co_hai_vault_papers": {
+      "id": "ch4_10_co_hai_vault_papers",
+      "act": 4,
+      "chapter": "4 — Đêm Sương Muối & Cuộc Họp Thôn",
+      "title": "Bộ Hồ Sơ Năm Một Nghìn Chín Trăm Chín Tám",
+      "location": "Buồng trong tiệm tạp hóa Cô Hai Hạnh — 15:10 chiều. Ngọn đèn sợi đốt vàng vọt soi rõ chiếc rương gỗ mít cũ vừa mở nắp dưới gầm phản.",
+      "atmosphere": "Tiếng gió bấc thổi qua khe vách gỗ lạch cạch, mùi long não bảo quản giấy tờ cũ quyện với mùi chè khô.",
+      "bg": "grocery_porch",
+      "mood": "dusk",
+      "characters": [
+        "minh",
+        "co_hai",
+        "thao_vy"
+      ],
+      "nextType": "choice",
+      "beats": [
+        {
+          "type": "narration",
+          "text": "Chiều muộn ngày giáp hạn tất toán, Cô Hai gọi gấp Minh và Thảo Vy vào buồng trong đóng kín hai cánh cửa gỗ. Trên mặt chiếc bàn nhỏ vừa được lau sạch bụi, bà cẩn thận đặt một túi vải bạt đựng bộ hồ sơ đã ố vàng theo thời gian.",
+          "condition": null,
+          "group": null
+        },
+        {
+          "type": "dialogue",
+          "speaker": "co_hai",
+          "expression": "anxious",
+          "stage": "Tay run nhẹ khi lần giở từng tờ giấy đánh máy cũ có mộc giáp lai màu đỏ nhạt",
+          "text": "Sáng nay người của dự án mang giấy báo đòi cưỡng chế giải tỏa đến dọa cô. Chúng nó bảo đất này viết tay không hợp lệ. Nhưng chúng nó không biết... hồi năm chín tám cô đã nhờ cụ trưởng thôn đời trước mang lên phòng công chứng huyện xác nhận ranh giới thổ cư rồi, cả biên lai đóng thuế suốt hai mươi sáu năm vẫn còn nguyên đây này!",
+          "condition": null,
+          "group": null
+        },
+        {
+          "type": "dialogue",
+          "speaker": "thao_vy",
+          "expression": "determined",
+          "stage": "Lật tới tờ giấy cuối cùng có gần bốn mươi chữ ký và dấu điểm chỉ mực tím",
+          "text": "Còn đây là đơn kiến nghị tập thể của ba mươi tám hộ dân Xóm Đồi giữ lại con đường dân sinh và miếu đầu dốc từ kỳ họp trước mà Chú Bảy ỉm đi chưa nộp lên huyện!",
+          "condition": null,
+          "group": null
+        },
+        {
+          "type": "dialogue",
+          "speaker": "co_hai",
+          "expression": "hurt",
+          "stage": "Gói gọn tập hồ sơ đặt thẳng vào hai bàn tay Minh",
+          "text": "Cô già rồi, mắt kém chân chậm, giữ trong quán nhỡ đêm hôm có chuyện gì thì mất trắng. Minh này... cháu giữ giúp cô bộ hồ sơ này, sao lưu cho kỹ để mai mang ra ánh sáng trước cả xóm.",
+          "condition": null,
+          "group": null
+        },
+        {
+          "type": "inner_voice",
+          "voice": "Lý Trí Sản Phẩm",
+          "text": "Đây chính là bản gốc chứng cứ bất khả xâm phạm. Chỉ cần quét độ phân giải cao lưu lên đám mây và đối chiếu với hồ sơ địa chính huyện, toàn bộ luận điệu giải tỏa trắng của phe Chú Bảy sẽ sụp đổ ngay lập tức.",
+          "condition": null,
+          "group": null
+        }
+      ],
+      "choices": [
+        {
+          "id": "ch4_10_a",
+          "label": "Chụp quét toàn bộ hồ sơ công chứng năm 1998 và đơn tập thể Xóm Đồi lên lưu trữ bảo mật, cất giữ bản gốc thật an toàn.",
+          "condition": null,
+          "statsDelta": {
+            "cong_dong": 10,
+            "doc_lap": 10
+          },
+          "setFlags": {
+            "trusted_co_hai_secret_deed": true,
+            "co_hai_shop_saved": true
+          },
+          "next": "ch4_06_lantern_bridge_talk",
+          "reactions": [
+            {
+              "type": "dialogue",
+              "speaker": "minh",
+              "expression": "determined",
+              "stage": "Cất bộ hồ sơ gốc vào ngăn chống ẩm trong ba lô sau khi hoàn tất bản sao số hóa gửi thêm cho Thảo Vy giữ dự phòng",
+              "text": "Cô yên tâm, từ giây phút này có ba bản sao ở ba nơi khác nhau rồi. Không ai đốt hay giấu nổi nữa đâu.",
+              "condition": null,
+              "group": null
+            }
+          ]
+        },
+        {
+          "id": "ch4_10_b",
+          "label": "Nhận giữ bộ hồ sơ đồng thời cùng Cô Hai và Vy đi xin thêm chữ ký xác nhận giáp ranh của các hộ cao niên đầu dốc.",
+          "condition": null,
+          "statsDelta": {
+            "cong_dong": 15,
+            "tinh_than": 5
+          },
+          "setFlags": {
+            "trusted_co_hai_secret_deed": true,
+            "co_hai_shop_saved": true
+          },
+          "next": "ch4_06_lantern_bridge_talk",
+          "reactions": [
+            {
+              "type": "narration",
+              "text": "Bốn cụ cao niên đầu dốc đều vui vẻ ký tên xác nhận mốc giới tiệm Cô Hai tồn tại ổn định ba mươi năm. Sức nặng của cộng đồng bắt đầu nghiêng hẳn về phía ánh sáng.",
+              "condition": null,
+              "group": null
+            }
+          ]
+        },
+        {
+          "id": "ch4_10_c",
+          "label": "Khuyên Cô Hai tự cất lại vào rương khóa kín, ngại cầm giữ giấy tờ nhạy cảm kẻo bị quy chụp kích động dân làng.",
+          "condition": null,
+          "statsDelta": {
+            "doc_lap": -5,
+            "cong_dong": -5
+          },
+          "setFlags": {
+            "trusted_co_hai_secret_deed": false
+          },
+          "next": "ch4_06_lantern_bridge_talk",
+          "reactions": [
+            {
+              "type": "dialogue",
+              "speaker": "co_hai",
+              "expression": "tired",
+              "stage": "Lặng lẽ buộc lại sợi dây thun quanh túi vải bạt, ánh mắt chùng xuống rõ rệt",
+              "text": "Thôi cũng phải... Chuyện xóm này nặng quá, không dám làm phiền người sắp quay về phố.",
+              "condition": null,
+              "group": null
+            }
+          ]
+        }
+      ],
+      "endingRoutes": null
+    },
+    "ch4_11_town_radio_broadcast": {
+      "id": "ch4_11_town_radio_broadcast",
+      "act": 4,
+      "chapter": "4 — Đêm Sương Muối & Cuộc Họp Thôn",
+      "title": "Tiếng Loa Xã Trước Đêm Băng Giá",
+      "location": "Phòng truyền thanh nhỏ trên tầng hai trụ sở xã Tân Lâm — 16:30 chiều. Bảng điều khiển âm thanh cũ kỹ kê cạnh cửa sổ nhìn xuống dãy loa nén đầu dốc.",
+      "atmosphere": "Tiếng gió rét rít qua khe cửa sổ nhôm, tiếng micro sôi nhẹ trước khi phát sóng toàn xã, mùi dây điện nóng và giấy ghi chú viết vội.",
+      "bg": "town_hall",
+      "mood": "dusk",
+      "characters": [
+        "minh",
+        "thao_vy"
+      ],
+      "nextType": "choice",
+      "beats": [
+        {
+          "type": "narration",
+          "text": "Cuộc họp thôn ban sáng khép lại trong tiếng vỗ tay lẫn ánh mắt hằn học của phe nhóm lợi ích. Nhưng cơn nguy hiểm lớn hơn đang kéo tới ngoài trời: nhiệt độ vừa tụt xuống năm độ C và tin đồn thất thiệt rằng Tổ hợp tác sắp vỡ nợ đang lan nhanh khắp xóm nhằm dọa bà con bán tháo vườn.",
+          "condition": null,
+          "group": null
+        },
+        {
+          "type": "dialogue",
+          "speaker": "thao_vy",
+          "expression": "anxious",
+          "stage": "Đưa cho Minh tờ giấy hướng dẫn pha trấu đốt khói chống rét từ cuốn sổ cha anh, giọng khẩn trương",
+          "text": "Cán bộ văn hóa xã đồng ý cho mình lên sóng mười phút trước bản tin chiều để phát hướng dẫn cứu cây. Nhưng anh xem kìa, cả xóm đang rối loạn vì tin đồn ban trưa của người nhà ông Bảy.",
+          "condition": null,
+          "group": null
+        },
+        {
+          "type": "dialogue",
+          "speaker": "minh",
+          "expression": "determined",
+          "stage": "Nhìn chiếc micro bọc mút đen đặt giữa bàn, rồi quay sang nhìn đôi vai gầy nhưng vững chãi của Vy",
+          "text": "Vy à, người bà con tin tưởng quanh năm suốt tháng qua không phải một kỹ sư phần mềm mới về ba tháng như anh, mà là em. Hôm nay trên sóng xã, anh muốn nói rõ điều này với cả Tân Lâm.",
+          "condition": null,
+          "group": null
+        },
+        {
+          "type": "narration",
+          "text": "Đèn đỏ trên bàn phát sóng bật sáng. Tiếng chuông nhạc hiệu đài xã Tân Lâm vang lên khắp bốn bề sườn đồi đúng lúc hoàng hôn tím sẫm buông xuống ngã ba Xóm Đồi.",
+          "condition": null,
+          "group": null
+        },
+        {
+          "type": "inner_voice",
+          "voice": "Ký Ức Hiên Nhà",
+          "text": "Lần cuối cậu cầm micro ở Sài Gòn là để khoe những chỉ số tăng trưởng giả tạo trên sân khấu startup. Chiều nay không có ánh đèn flash nào cả — chỉ có sự thật và tiếng gọi đồng bào chuẩn bị bước qua một đêm rét cắt thịt.",
+          "condition": null,
+          "group": null
+        }
+      ],
+      "choices": [
+        {
+          "id": "ch4_11_a",
+          "label": "Phát hướng dẫn kỹ thuật cứu vườn đêm sương muối và chính thức trao vị trí người dẫn dắt Tổ hợp tác lại cho Thảo Vy.",
+          "condition": null,
+          "statsDelta": {
+            "cong_dong": 15,
+            "tinh_than": 10,
+            "doc_lap": 5
+          },
+          "setFlags": {
+            "passed_torch_to_vy": true
+          },
+          "next": "ch4_08_frost_night_vigil",
+          "reactions": [
+            {
+              "type": "dialogue",
+              "speaker": "thao_vy",
+              "expression": "warm",
+              "stage": "Sững người một giây bên cạnh bàn phát thanh rồi cầm lấy tờ kịch bản tiếp lời Minh vào micro với giọng rắn rỏi ấm áp",
+              "text": "Bà con Xóm Đồi nghe rõ nhé: mọi đơn hàng Tết vẫn giữ nguyên, anh Minh và tôi đang mang trấu cùng bạt lên sườn đồi ngay bây giờ!",
+              "condition": null,
+              "group": null
+            }
+          ]
+        },
+        {
+          "id": "ch4_11_b",
+          "label": "Công bố minh bạch kết quả cuộc họp giữ đất sáng nay để dập tắt tin đồn giả và kêu gọi cả xóm lên đồi giữ nhiệt.",
+          "condition": null,
+          "statsDelta": {
+            "cong_dong": 10,
+            "doc_lap": 10
+          },
+          "setFlags": {},
+          "next": "ch4_08_frost_night_vigil",
+          "reactions": [
+            {
+              "type": "narration",
+              "text": "Giọng nói điềm tĩnh rành mạch vang qua hệ thống loa nén khắp thung lũng. Từ dưới chân dốc, nhiều ngọn đèn pin nhà dân bắt đầu bật sáng rục rịch tiến ra sân tập kết.",
+              "condition": null,
+              "group": null
+            }
+          ]
+        },
+        {
+          "id": "ch4_11_c",
+          "label": "Chỉ đọc đúng bản tin dự báo thời tiết theo mẫu có sẵn rồi rời phòng thu sớm để lo phần vườn nhà mình.",
+          "condition": null,
+          "statsDelta": {
+            "tinh_than": 5,
+            "cong_dong": -5
+          },
+          "setFlags": {},
+          "next": "ch4_08_frost_night_vigil",
+          "reactions": [
+            {
+              "type": "narration",
+              "text": "Bản tin khô khan kết thúc nhanh chóng trong ba phút. Ngoài ngõ, nhiều hộ dân vẫn đóng cửa im ỉm vì chưa biết liệu sáng mai còn giữ nổi mùa vụ hay không.",
               "condition": null,
               "group": null
             }
@@ -5334,6 +7335,53 @@
               "group": null
             }
           ]
+        },
+        {
+          "id": "ch5_01_e_hearing_whistle",
+          "label": "Nhận giấy triệu tập trực tiếp lên Hội trường Thanh tra Liên ngành cấp tỉnh dự phiên điều trần đối chất công khai.",
+          "condition": "scandal_whistleblew == true",
+          "statsDelta": {
+            "doc_lap": 10,
+            "cong_dong": 15,
+            "tinh_than": 5
+          },
+          "setFlags": {
+            "witnessed_provincial_hearing": true
+          },
+          "next": "ch5_07_provincial_hearing",
+          "reactions": [
+            {
+              "type": "narration",
+              "text": "Sáng hôm sau, Minh khoác chiếc áo sơ mi sạch sẽ nhất cùng Cô Hai và Thảo Vy bắt chuyến xe sớm lên thẳng trụ sở thanh tra tỉnh.",
+              "condition": null,
+              "group": null
+            }
+          ]
+        },
+        {
+          "id": "ch5_01_f_hearing_nda",
+          "label": "Nộp đơn tự hủy bỏ điều khoản im lặng NDA và bước thẳng lên phiên điều trần cấp tỉnh đối chất công khai với Khánh.",
+          "condition": "scandal_took_nda == true",
+          "statsDelta": {
+            "doc_lap": 15,
+            "tinh_than": 10,
+            "tai_chinh": -15
+          },
+          "setFlags": {
+            "witnessed_provincial_hearing": true
+          },
+          "next": "ch5_07_provincial_hearing",
+          "reactions": [
+            {
+              "type": "dialogue",
+              "speaker": "minh",
+              "expression": "determined",
+              "stage": "Đặt xấp tiền bồi hoàn kèm đơn trình bày lên bàn cán bộ tiếp nhận hồ sơ xã",
+              "text": "Tôi nhận sai khi từng ký giấy im lặng, nhưng tôi không để tờ giấy ấy che mắt thêm bất kỳ vụ cướp đất nào ở quê mình nữa.",
+              "condition": null,
+              "group": null
+            }
+          ]
         }
       ],
       "endingRoutes": null
@@ -5468,6 +7516,73 @@
               "expression": "anxious",
               "stage": "Ngồi bệt xuống mép giường, nhìn ánh nắng chiều dịch chuyển chậm chạp trên tường vôi mà không nhấc nổi ngón tay.",
               "text": "Để qua Tết rồi tính... Bây giờ đầu óc chẳng còn sức quyết định điều gì nữa.",
+              "condition": null,
+              "group": null
+            }
+          ]
+        },
+        {
+          "id": "ch5_02_d_pass_torch",
+          "label": "Chuyển giao toàn bộ quyền quản trị hệ thống, dữ liệu khách hàng sang tên Thảo Vy và chọn lùi về dạy nông nghiệp số tại vườn nhà.",
+          "condition": "accepted_city_return == false",
+          "statsDelta": {
+            "cong_dong": 15,
+            "tinh_than": 10,
+            "gia_dinh": 5
+          },
+          "setFlags": {
+            "passed_torch_to_vy": true
+          },
+          "next": "ch5_03_kitchen_confession",
+          "reactions": [
+            {
+              "type": "dialogue",
+              "speaker": "minh",
+              "expression": "warm",
+              "stage": "Bấm xác nhận chuyển quyền quản trị chính thức sang tài khoản của Thảo Vy rồi khép nắp laptop lại",
+              "text": "Phần khung sườn xong rồi. Từ giờ người dẫn đường chính ở Tổ hợp tác phải là Vy, còn mình ở nhà lo vườn trà với dạy tụi nhỏ trong xã.",
+              "condition": null,
+              "group": null
+            }
+          ]
+        },
+        {
+          "id": "ch5_02_e_tea_brand",
+          "label": "Xếp ngay ngắn các mẫu bao bì trà cổ thụ sao tay của Mẹ Lan cạnh laptop cho kế hoạch hợp đồng xuất khẩu nhỏ ra Giêng.",
+          "condition": "backed_mom_tea_batch == true && accepted_city_return == false",
+          "statsDelta": {
+            "gia_dinh": 10,
+            "tai_chinh": 10,
+            "tinh_than": 5
+          },
+          "setFlags": {},
+          "next": "ch5_03_kitchen_confession",
+          "reactions": [
+            {
+              "type": "narration",
+              "text": "Mùi trà cổ thụ thoang thoảng từ những túi mẫu trên bàn gỗ làm căn phòng cũ bỗng đầy sức sống mới.",
+              "condition": null,
+              "group": null
+            }
+          ]
+        },
+        {
+          "id": "ch5_02_f_depart_after_hearing",
+          "label": "Sau biến cố điều trần cấp tỉnh, thu xếp ba lô chuẩn bị rời Xóm Đồi lên tàu trở lại thành phố tìm một khởi đầu bình yên mới.",
+          "condition": "witnessed_provincial_hearing == true && signed_land_broker_deal == false",
+          "statsDelta": {
+            "tinh_than": 5,
+            "doc_lap": 5
+          },
+          "setFlags": {
+            "accepted_city_return": true,
+            "coop_rejected_city_offer": false
+          },
+          "next": "ch5_03_kitchen_confession",
+          "reactions": [
+            {
+              "type": "narration",
+              "text": "Mọi trách nhiệm pháp lý đã khai báo rạch ròi. Minh lặng lẽ gập chiếc áo sơ mi trắng đặt vào đáy ba lô, chấp nhận bước ra khỏi mùa đông nhiều mất mát.",
               "condition": null,
               "group": null
             }
@@ -5732,6 +7847,48 @@
               "group": null
             }
           ]
+        },
+        {
+          "id": "ch5_04_c_torchwalk",
+          "label": "Rời đồi thông khi hoàng hôn xuống, cùng mẹ, Thảo Vy và bà con đốt đuốc đi tuần kiểm xóm đêm 29 Tết.",
+          "condition": null,
+          "statsDelta": {
+            "cong_dong": 10,
+            "tinh_than": 5,
+            "doc_lap": 5
+          },
+          "setFlags": {},
+          "next": "ch5_08_new_year_eve_torchwalk",
+          "reactions": [
+            {
+              "type": "narration",
+              "text": "Ánh nắng cuối chiều nhường chỗ cho hàng chục ngọn đuốc nứa sáng rực nối dài từ chân đồi xuống tới ngã ba đầu dốc.",
+              "condition": null,
+              "group": null
+            }
+          ]
+        },
+        {
+          "id": "ch5_04_d_restructure",
+          "label": "Đặt bản xác nhận cơ cấu nợ sạch của ngân hàng huyện trước mặt Chú Bảy và Khánh như dấu chấm hết cho mọi toan tính ép đất.",
+          "condition": "bank_restructured_clean == true",
+          "statsDelta": {
+            "doc_lap": 10,
+            "gia_dinh": 5
+          },
+          "setFlags": {},
+          "next": "ch5_05_tet_eve_threshold",
+          "reactions": [
+            {
+              "type": "dialogue",
+              "speaker": "chu_bay",
+              "expression": "tired",
+              "stage": "Thở hắt ra một hơi dài, lẳng lặng quay bước xuống sườn dốc trước",
+              "text": "Thôi, chúng mày giữ được thì cứ giữ lấy mà làm ăn...",
+              "condition": null,
+              "group": null
+            }
+          ]
         }
       ],
       "endingRoutes": null
@@ -5804,6 +7961,274 @@
       ],
       "endingRoutes": null
     },
+    "ch5_07_provincial_hearing": {
+      "id": "ch5_07_provincial_hearing",
+      "act": 5,
+      "chapter": "5 — Hồi Ký Ngã Rẽ",
+      "title": "Phiên Điều Trần Thanh Tra Cấp Tỉnh",
+      "location": "Phòng họp Hội đồng Thanh tra Liên ngành cấp Tỉnh — 24 tháng Chạp, 09:00 sáng. Bàn gỗ dài chữ U phủ khăn xanh thẫm, máy ghi âm đặt ngay giữa bàn.",
+      "atmosphere": "Không khí trang nghiêm lạnh lẽo dưới dãy đèn tuýp sáng trắng, tiếng lật hồ sơ giấy xoạt xoạt, tiếng điều hòa chạy đều đặn.",
+      "bg": "town_hall",
+      "mood": "tense_day",
+      "characters": [
+        "minh",
+        "khanh_pho",
+        "co_hai",
+        "thao_vy"
+      ],
+      "nextType": "choice",
+      "beats": [
+        {
+          "type": "narration",
+          "text": "Sáng 24 tháng Chạp, cuộc đối chất không dừng lại ở cấp xã. Trước sự có mặt của Thanh tra Sở Tài nguyên, đại diện Ngân hàng Nhà nước chi nhánh tỉnh và cán bộ điều tra kinh tế, Minh cùng đại diện Xóm Đồi đối diện trực tiếp với Khánh và hai luật sư của tập đoàn Đồi Thông Xanh.",
+          "condition": null,
+          "group": null
+        },
+        {
+          "type": "dialogue",
+          "speaker": "khanh_pho",
+          "expression": "guarded",
+          "stage": "Đẩy tập hồ sơ bìa cứng sang phía chủ tọa với giọng nói điềm tĩnh lạnh lùng",
+          "text": "Thưa hội đồng, phía chúng tôi thực hiện đúng thủ tục khảo sát đầu tư. Toàn bộ sự cố phần mềm tại Thành phố Hồ Chí Minh trước đây là lỗi cá nhân của cậu Phạm Quang Minh đã tự ý ký duyệt. Nay cậu ta kích động bà con cản trở giải phóng mặt bằng chỉ để gây áp lực cá nhân với doanh nghiệp.",
+          "condition": null,
+          "group": null
+        },
+        {
+          "type": "dialogue",
+          "speaker": "co_hai",
+          "expression": "angry",
+          "stage": "Đứng thẳng dậy bên hàng ghế nhân chứng dù bàn tay run nhẹ",
+          "text": "Các anh nói dối không biết ngượng miệng à! Chúng tôi làm ăn lương thiện ba mươi năm, chính người của các anh ban đêm đi cắt hàng rào dọa đốt quán rồi dùng giấy nợ ép dân!",
+          "condition": null,
+          "group": null
+        },
+        {
+          "type": "narration",
+          "text": "Luật sư phía dự án lập tức phản bác rằng mọi cáo buộc của bà con chỉ là suy đoán cảm tính nếu không có chứng từ pháp lý xác thực tại phòng họp. Mọi ánh mắt trong căn phòng trắng lạnh đều đổ dồn về phía tập cặp tài liệu trên tay Minh.",
+          "condition": null,
+          "group": null
+        },
+        {
+          "type": "inner_voice",
+          "voice": "Lý Trí Sản Phẩm",
+          "text": "Khoảnh khắc kiểm chứng toàn bộ hành trình ba tháng qua. Có đủ hồ sơ trích lục huyện và bộ công chứng 1998 thì đòn phản công này sẽ hạ gục cả đường dây — còn đi tay không ra đối chất miệng, hợp đồng bảo mật cũ sẽ quay lại cắn nát chính cậu.",
+          "condition": null,
+          "group": null
+        },
+        {
+          "type": "dialogue",
+          "speaker": "thao_vy",
+          "expression": "determined",
+          "stage": "Đặt bàn tay lên cạnh bàn sát chỗ Minh ngồi, ánh mắt tin cậy tuyệt đối",
+          "text": "Trình hết những gì mình có đi anh Minh. Cả Xóm Đồi đang chờ câu trả lời ở đây.",
+          "condition": null,
+          "group": null
+        }
+      ],
+      "choices": [
+        {
+          "id": "ch5_07_a",
+          "label": "Trình đồng bộ bản trích lục quy hoạch huyện, bộ công chứng 1998, đơn tập thể và nhật ký dòng vốn bất chính lên bàn chủ tọa.",
+          "condition": "checked_district_registry == true && trusted_co_hai_secret_deed == true",
+          "statsDelta": {
+            "cong_dong": 15,
+            "doc_lap": 15,
+            "tinh_than": 10
+          },
+          "setFlags": {
+            "witnessed_provincial_hearing": true,
+            "exposed_land_scam": true,
+            "co_hai_shop_saved": true
+          },
+          "next": "ch5_02_crossroads_packing",
+          "reactions": [
+            {
+              "type": "dialogue",
+              "speaker": "khanh_pho",
+              "expression": "anxious",
+              "stage": "Sắc mặt tái nhợt đi khi vị trưởng đoàn thanh tra yêu cầu niêm phong toàn bộ hồ sơ công ty tư vấn đứng tên sau dự án",
+              "text": "Mày... mày đi tra tận kho địa chính huyện từ bao giờ hả Minh?!",
+              "condition": null,
+              "group": null
+            }
+          ]
+        },
+        {
+          "id": "ch5_07_b",
+          "label": "Đứng lên khai báo trung thực toàn bộ chuỗi sai phạm tài chính cũ lẫn áp lực ép nợ dưới thôn để hội đồng vào cuộc xác minh.",
+          "condition": null,
+          "statsDelta": {
+            "doc_lap": 10,
+            "cong_dong": 10,
+            "tinh_than": 5
+          },
+          "setFlags": {
+            "witnessed_provincial_hearing": true
+          },
+          "next": "ch5_02_crossroads_packing",
+          "reactions": [
+            {
+              "type": "narration",
+              "text": "Chủ tọa phiên điều trần ghi nhận đầy đủ lời khai của Minh và yêu cầu tạm đình chỉ giải phóng mặt bằng tại xã Tân Lâm chờ kết luận giám định độc lập sau Tết.",
+              "condition": null,
+              "group": null
+            }
+          ]
+        },
+        {
+          "id": "ch5_07_c",
+          "label": "Lúng túng không trưng ra được chứng từ đối chiếu gốc trước áp lực của luật sư doanh nghiệp, đành ký biên bản nhận lỗi cá nhân.",
+          "condition": null,
+          "statsDelta": {
+            "tai_chinh": -15,
+            "tinh_than": -10,
+            "cong_dong": -10
+          },
+          "setFlags": {
+            "witnessed_provincial_hearing": true
+          },
+          "next": "ch5_02_crossroads_packing",
+          "reactions": [
+            {
+              "type": "dialogue",
+              "speaker": "khanh_pho",
+              "expression": "guarded",
+              "stage": "Khép tập hồ sơ kiện vi phạm thỏa thuận bảo mật đẩy nhẹ về phía Minh giữa bàn họp",
+              "text": "Không đủ giấy tờ chứng minh mà đòi lật kèo hả bạn hiền? Chuẩn bị tiền bồi thường hợp đồng với án phí đi là vừa.",
+              "condition": null,
+              "group": null
+            }
+          ]
+        }
+      ],
+      "endingRoutes": null
+    },
+    "ch5_08_new_year_eve_torchwalk": {
+      "id": "ch5_08_new_year_eve_torchwalk",
+      "act": 5,
+      "chapter": "5 — Hồi Ký Ngã Rẽ",
+      "title": "Ánh Đuốc Tuần Đêm Hai Mươi Chín Tết",
+      "location": "Con đường đất đỏ chạy từ chân đồi thông qua cầu suối về đầu dốc tiệm Cô Hai — 29 tháng Chạp, 20:00 tối. Đêm cuối năm lặng gió, bầu trời quang mây lấp lánh sao.",
+      "atmosphere": "Tiếng bước chân râm ran hòa tiếng cười nói ấm áp của bà con xóm nhỏ, ánh lửa đuốc nứa bập bùng phản chiếu xuống dòng suối trong veo.",
+      "bg": "frost_bridge",
+      "mood": "night_hearth",
+      "characters": [
+        "minh",
+        "me_lan",
+        "thao_vy",
+        "co_hai",
+        "cun_muc"
+      ],
+      "nextType": "choice",
+      "beats": [
+        {
+          "type": "narration",
+          "text": "Tối 29 Tết, theo thông lệ lâu đời của Xóm Đồi từng bị gián đoạn nhiều năm, hơn chục hộ dân cùng nhau cầm đuốc nứa và đèn pin đi một vòng quanh đồi chè, kiểm tra lại các đoạn mương nước rồi tụ họp trước sân tiệm Cô Hai dựng cây nêu đón giao thừa.",
+          "condition": null,
+          "group": null
+        },
+        {
+          "type": "dialogue",
+          "speaker": "me_lan",
+          "expression": "warm",
+          "stage": "Khẽ chỉnh lại chiếc khăn len quanh cổ khi đi cạnh Minh trên nhịp cầu treo",
+          "text": "Mấy năm rồi xóm mình mới có một tối cuối năm đông vui mà nhẹ lòng như hôm nay đấy con ạ. Nhìn kìa, con Mực cũng chạy tung tăng dẫn đầu đoàn người rồi kia.",
+          "condition": null,
+          "group": null
+        },
+        {
+          "type": "dialogue",
+          "speaker": "co_hai",
+          "expression": "warm",
+          "stage": "Đưa cho Minh và Thảo Vy mỗi người một chén trà gừng nóng nghi ngút khói dưới gốc đào đầu dốc",
+          "text": "Sang năm mới, cái sạp gỗ này vẫn mở cửa từ năm giờ sáng đón hàng bà con. Còn chuyện giấy tờ sổ sách của Tổ hợp tác, hai đứa tính toán bàn giao nhau thế nào cho gọn nhẹ để còn ăn Tết.",
+          "condition": null,
+          "group": null
+        },
+        {
+          "type": "dialogue",
+          "speaker": "thao_vy",
+          "expression": "neutral",
+          "stage": "Nhìn ngọn lửa cây nêu bập bùng trong mắt, khẽ quay sang chờ Minh lên tiếng",
+          "text": "Đơn hàng ra Giêng bắt đầu đổ về đều rồi. Anh định trực tiếp đứng tên điều phối tiếp hay lùi lại lo mảng đào tạo kỹ thuật cho mấy đứa nhỏ trong xã?",
+          "condition": null,
+          "group": null
+        },
+        {
+          "type": "inner_voice",
+          "voice": "Ký Ức Hiên Nhà",
+          "text": "Đứng giữa vòng tròn ánh sáng ấm áp này, cậu chợt nhận ra hạnh phúc không phải là giành lấy vị trí dẫn đầu mãi mãi — đôi khi trưởng thành là biết đặt ngọn đuốc vào đúng bàn tay bền bỉ nhất đã giữ đất suốt bảy năm qua.",
+          "condition": null,
+          "group": null
+        }
+      ],
+      "choices": [
+        {
+          "id": "ch5_08_a",
+          "label": "Nâng chén trà gừng trước bà con, chính thức trao lại vị trí dẫn dắt Tổ hợp tác cho Thảo Vy và nhận mở lớp nông nghiệp số tại vườn nhà.",
+          "condition": null,
+          "statsDelta": {
+            "cong_dong": 10,
+            "gia_dinh": 5,
+            "tinh_than": 10
+          },
+          "setFlags": {
+            "passed_torch_to_vy": true
+          },
+          "next": "ch5_05_tet_eve_threshold",
+          "reactions": [
+            {
+              "type": "dialogue",
+              "speaker": "thao_vy",
+              "expression": "warm",
+              "stage": "Cụng nhẹ chén trà sứ với Minh, nụ cười rạng rỡ nhất suốt cả mùa đông",
+              "text": "Nhất trí nhé thầy giáo vườn nhà! Em nhận phần điều phối, còn lớp máy tính cho tụi nhỏ sau Tết anh đừng hòng trốn đấy.",
+              "condition": null,
+              "group": null
+            }
+          ]
+        },
+        {
+          "id": "ch5_08_b",
+          "label": "Cùng Thảo Vy giữ song hành hai vai trò điều phối kỹ thuật và phát triển thị trường xuất khẩu nhỏ cho sản phẩm trà địa phương.",
+          "condition": null,
+          "statsDelta": {
+            "cong_dong": 10,
+            "tinh_than": 5
+          },
+          "setFlags": {},
+          "next": "ch5_05_tet_eve_threshold",
+          "reactions": [
+            {
+              "type": "narration",
+              "text": "Cả hai nhìn nhau gật đầu giữa tiếng reo vui quanh đống lửa cây nêu, sẵn sàng cho một mùa xuân mới đang gõ cửa từng nếp nhà.",
+              "condition": null,
+              "group": null
+            }
+          ]
+        },
+        {
+          "id": "ch5_08_c",
+          "label": "Cảm ơn Cô Hai và mọi người rồi xin phép dìu mẹ về nhà sớm sắp xếp mâm cơm tất niên trong tĩnh lặng.",
+          "condition": null,
+          "statsDelta": {
+            "gia_dinh": 10,
+            "tinh_than": 5
+          },
+          "setFlags": {},
+          "next": "ch5_05_tet_eve_threshold",
+          "reactions": [
+            {
+              "type": "narration",
+              "text": "Hai mẹ con đi bộ chậm rãi dọc con ngõ nhỏ vắng người, phía sau tiếng cười đùa đầu dốc vẫn vọng lại ấm áp trong gió đêm cuối năm.",
+              "condition": null,
+              "group": null
+            }
+          ]
+        }
+      ],
+      "endingRoutes": null
+    },
     "ch5_06_ending_router": {
       "id": "ch5_06_ending_router",
       "act": 5,
@@ -5818,6 +8243,16 @@
       "beats": [],
       "choices": [],
       "endingRoutes": [
+        {
+          "tier": 0,
+          "endingId": "end_17",
+          "condition": "checked_district_registry == true && trusted_co_hai_secret_deed == true && witnessed_provincial_hearing == true && scandal_whistleblew == true && cong_dong >= 65 && doc_lap >= 65"
+        },
+        {
+          "tier": 0,
+          "endingId": "end_18",
+          "condition": "backed_mom_tea_batch == true && cun_muc_adopted == true && co_hai_shop_saved == true && passed_torch_to_vy == true && signed_land_broker_deal == false && accepted_city_return == false && gia_dinh >= 70"
+        },
         {
           "tier": 1,
           "endingId": "end_10",
@@ -5847,6 +8282,26 @@
           "tier": 2,
           "endingId": "end_09",
           "condition": "rural_escapism_loop == true && coop_digital_built == false && accepted_city_return == false && doc_lap <= 25 && tinh_than <= 25"
+        },
+        {
+          "tier": 2,
+          "endingId": "end_13",
+          "condition": "backed_mom_tea_batch == true && crowdfunded_city_preorder == true && frost_harvest_survived == true && vy_romance_spark == true && passed_torch_to_vy == false && signed_land_broker_deal == false && accepted_city_return == false && cong_dong >= 60 && gia_dinh >= 60 && tai_chinh >= 55"
+        },
+        {
+          "tier": 2,
+          "endingId": "end_14",
+          "condition": "co_hai_shop_saved == true && passed_torch_to_vy == true && accepted_city_return == false && signed_land_broker_deal == false && cong_dong >= 60 && doc_lap >= 60 && gia_dinh >= 55"
+        },
+        {
+          "tier": 2,
+          "endingId": "end_15",
+          "condition": "bank_restructured_clean == true && witnessed_provincial_hearing == true && accepted_city_return == true && mom_loan_paid_clean == true && vy_romance_spark == false && signed_land_broker_deal == false && doc_lap >= 50 && gia_dinh >= 45"
+        },
+        {
+          "tier": 2,
+          "endingId": "end_16",
+          "condition": "scandal_took_nda == true && exposed_land_scam == true && witnessed_provincial_hearing == true && checked_district_registry == false && trusted_co_hai_secret_deed == false && mom_loan_paid_clean == false && tai_chinh <= 50"
         },
         {
           "tier": 3,
@@ -6579,6 +9034,354 @@
           "type": "inner_voice",
           "voice": "Lý Trí Sản Phẩm",
           "text": "Thế giới ngoài đời thực hiếm khi chỉ có hai màu trắng tinh và đen kịt. Giữ vững lằn ranh đạo đức không thể bán — đất của dân và sự trung thực của sản phẩm — trong khi vẫn mở được một lối sống chung cho những con người đầy khuyết tật xung quanh: đó mới là bài toán khó nhất mà một người trưởng thành giải trọn vẹn.",
+          "condition": null,
+          "group": null
+        }
+      ]
+    },
+    "end_13": {
+      "id": "end_13",
+      "title": "Hương Trà Vươn Khỏi Đỉnh Đèo",
+      "group": "tot_dep",
+      "groupLabel": "Tốt đẹp",
+      "condition": "backed_mom_tea_batch == true && crowdfunded_city_preorder == true && frost_harvest_survived == true && vy_romance_spark == true && passed_torch_to_vy == false && signed_land_broker_deal == false && accepted_city_return == false && cong_dong >= 60 && gia_dinh >= 60 && tai_chinh >= 55",
+      "summary": "Mẻ trà cổ thụ sao tay cùng chiến dịch đặt trước từ phố giúp Xóm Đồi giữ vững sáu sào vườn sạch qua mùa sương muối, mở ra hợp đồng xuất khẩu nhỏ đầu xuân và cái nắm tay bền chặt cùng Thảo Vy.",
+      "theme": "Giá trị bản địa không cần đánh đổi bằng bê tông hóa; khi người trẻ mang sự chân thành và công nghệ đúng chỗ quay về, hương trà mộc mạc vẫn đủ sức đi rất xa.",
+      "bg": "tea_hill_rain",
+      "mood": "golden_dawn",
+      "beats": [
+        {
+          "type": "narration",
+          "text": "Sáng mùng 4 Tết, sương tan sớm trên sườn đồi chè cổ thụ xã Tân Lâm. Dưới mái hiên tiệm Cô Hai vừa lợp lại ngói mới, ba mươi thùng gỗ thông đựng trà shan sao tay bọc giấy dầu buộc lạt tre đang được chất ngay ngắn lên chiếc xe tải nhỏ chờ xuất bến ra cảng hàng không cho đơn hàng đối tác Nhật đầu năm.",
+          "condition": null,
+          "group": null
+        },
+        {
+          "type": "narration",
+          "text": "Thương hiệu nhỏ ấy sinh ra từ chính đêm hai mẹ con thức trắng bên chảo gang hồng lửa hồi tháng Mười và phiên phát trực tiếp không màu mè giữa sân quán cũ. Giờ đây, sáu sào vườn dốc nhà bà Lan không chỉ sạch bóng nợ nần mà còn trở thành điểm mẫu thu hái nguyên liệu sạch của cả mười hai hộ Tổ hợp tác.",
+          "condition": null,
+          "group": null
+        },
+        {
+          "type": "dialogue",
+          "speaker": "me_lan",
+          "expression": "warm",
+          "stage": "Đứng cạnh cân kiểm tra mẻ trà cuối cùng, khớp tay bà cử động nhẹ nhàng trong chiếc áo len ấm",
+          "text": "Không ngờ cái giống trà già bố con giữ từ đời ông nội lại có ngày đi máy bay sang tận nước ngoài thế này, Minh ạ.",
+          "condition": null,
+          "group": null
+        },
+        {
+          "type": "dialogue",
+          "speaker": "thao_vy",
+          "expression": "warm",
+          "stage": "Bước tới cài giúp Minh cúc cổ áo khoác gió rồi giơ tập phiếu kiểm định đạt chuẩn trước nắng sớm",
+          "text": "Xong chuyến khai xuân này là hai đứa mình phải tính mở thêm vườn ươm giống trà bản địa đấy nhé, anh bạn đồng hành.",
+          "condition": null,
+          "group": null
+        },
+        {
+          "type": "dialogue",
+          "speaker": "minh",
+          "expression": "warm",
+          "stage": "Siết nhẹ bàn tay ấm mùi lá trà của Vy trong ánh nắng vàng rực trên triền đồi",
+          "text": "Lần này anh không đi đâu nữa. Đỉnh đèo trước mặt còn dài, nhưng mình đi cùng nhau từ chính góc vườn này.",
+          "condition": null,
+          "group": null
+        },
+        {
+          "type": "inner_voice",
+          "voice": "Ký Ức Hiên Nhà",
+          "text": "Từng chạy hàng trăm cây số để tìm kiếm những con số tăng trưởng rỗng tuếch ở đô thị, cuối cùng cậu lại tìm thấy sức vươn thật sự của đời mình ngay trong mùi cốm trà tỏa ra từ chiếc chảo gang cũ của mẹ.",
+          "condition": null,
+          "group": null
+        }
+      ]
+    },
+    "end_14": {
+      "id": "end_14",
+      "title": "Mùa Xuân Dưới Mái Trường Sinh Thái",
+      "group": "tot_dep",
+      "groupLabel": "Tốt đẹp",
+      "condition": "co_hai_shop_saved == true && passed_torch_to_vy == true && accepted_city_return == false && signed_land_broker_deal == false && cong_dong >= 60 && doc_lap >= 60 && gia_dinh >= 55",
+      "summary": "Bảo vệ trọn vẹn tiệm tạp hóa Cô Hai và trao lại ngọn đuốc dẫn dắt Tổ hợp tác cho Thảo Vy, Minh mở lớp nông nghiệp số ngay dưới hiên vườn nhà cho thanh niên Xóm Đồi.",
+      "theme": "Trưởng thành không phải là giữ mãi ánh hào quang đứng đầu, mà là biết nhường sân khấu cho người xứng đáng nhất và âm thầm gieo mầm tri thức cho thế hệ kế tiếp.",
+      "bg": "grocery_porch",
+      "mood": "golden_dawn",
+      "beats": [
+        {
+          "type": "narration",
+          "text": "Chiều mùng 7 Tết, khoảng hiên lát gạch tàu trước nhà bà Lan rộn ràng tiếng cười nói khác hẳn sự tĩnh lặng u uất hồi mùa thu. Năm chiếc bàn gỗ ghép nối dài, trên đó bày mấy chiếc máy tính xách tay cũ và điện thoại thông minh của đám thanh niên vừa nghỉ Tết ở xã Tân Lâm.",
+          "condition": null,
+          "group": null
+        },
+        {
+          "type": "narration",
+          "text": "Minh đứng bên tấm bảng trắng tự đóng bằng gỗ ép, kiên nhẫn hướng dẫn từng em cách đọc biểu đồ độ ẩm đất, lập bảng tính thu chi và chụp ảnh nông sản sạch sao cho trung thực nhất. Ngọn đuốc điều hành Tổ hợp tác anh đã trân trọng chuyển giao trọn vẹn cho Thảo Vy — người hiểu từng thớ đất Xóm Đồi hơn bất cứ ai.",
+          "condition": null,
+          "group": null
+        },
+        {
+          "type": "dialogue",
+          "speaker": "thao_vy",
+          "expression": "warm",
+          "stage": "Ghé qua cổng mang theo hai phích nước chè nóng từ tiệm Cô Hai mới sửa khang trang đầu dốc",
+          "text": "Thầy giáo Minh cho lớp giải lao năm phút đi nào! Đơn đầu năm của Tổ hợp tác vừa chốt xong đủ chỉ tiêu rồi, cả xóm đang khen nức nở lứa học trò tuần đầu của anh đấy.",
+          "condition": null,
+          "group": null
+        },
+        {
+          "type": "dialogue",
+          "speaker": "co_hai",
+          "expression": "warm",
+          "stage": "Đi ngay sau Vy với đĩa bánh thuẫn vàng ươm đặt lên bàn gỗ",
+          "text": "Cái tiệm đầu dốc giữ được đã quý, mà giữ được đám trẻ khỏi bỏ làng đi làm thuê tứ xứ thế này mới thật là phúc lớn cho cả Xóm Đồi.",
+          "condition": null,
+          "group": null
+        },
+        {
+          "type": "dialogue",
+          "speaker": "minh",
+          "expression": "determined",
+          "stage": "Lau vệt phấn trên tay, nhìn ra sáu sào vườn bưởi đang trổ hoa trắng muốt sau lưng mẹ Lan",
+          "text": "Mỗi năm chỉ cần giữ thêm năm bạn trẻ làm được nông nghiệp tử tế ngay trên đất cha ông là đủ thắng cả chục khu nghỉ dưỡng bê tông rồi.",
+          "condition": null,
+          "group": null
+        },
+        {
+          "type": "inner_voice",
+          "voice": "Lý Trí Sản Phẩm",
+          "text": "Không còn chức danh hào nhoáng, nhưng lần đầu tiên trong đời tri thức công nghệ của cậu trở thành một mái trường sinh thái mở toang cửa dưới ánh nắng quê hương.",
+          "condition": null,
+          "group": null
+        }
+      ]
+    },
+    "end_15": {
+      "id": "end_15",
+      "title": "Ánh Đèn Sân Ga Cuối Chạp",
+      "group": "ngot_dang",
+      "groupLabel": "Ngọt đắng",
+      "condition": "bank_restructured_clean == true && witnessed_provincial_hearing == true && accepted_city_return == true && mom_loan_paid_clean == true && vy_romance_spark == false && signed_land_broker_deal == false && doc_lap >= 50 && gia_dinh >= 45",
+      "summary": "Đàm phán giãn nợ ngân hàng thành công giúp mẹ trả sạch nợ và đối chất tại phiên điều trần tỉnh khiến Khánh vướng lao lý, nhưng tình cảm với Vy dở dang khiến Minh chọn lên tàu rời đi tìm một khởi đầu bình yên mới.",
+      "theme": "Đôi khi ta có thể sửa chữa trọn vẹn nghĩa vụ tài chính và công lý cho người thân, nhưng vẫn buộc phải rời đi để trả lại sự bình yên cho những vết xước chưa kịp lành.",
+      "bg": "misty_road",
+      "mood": "dawn_mist",
+      "beats": [
+        {
+          "type": "narration",
+          "text": "Sân ga nhỏ thị xã lúc 22 giờ đêm cuối tháng Giêng thưa thớt người qua lại. Ánh đèn cao áp hắt xuống hai đường ray sắt lạnh bóng sương. Dưới chân Minh là chiếc ba lô bạc màu đã cùng anh đi qua trọn vẹn một mùa đông bão tố ở Xóm Đồi.",
+          "condition": null,
+          "group": null
+        },
+        {
+          "type": "narration",
+          "text": "Mọi nghĩa vụ lớn nhất của anh với gia đình đã tròn vẹn: khoản vay ngân hàng được cơ cấu lại minh bạch và thanh toán sạch sẽ đúng hẹn, sổ đỏ sáu sào vườn nằm yên ấm trong tủ thờ nhà Mẹ Lan. Sau phiên điều trần liên ngành cấp tỉnh, dự án Đồi Thông Xanh bị đình chỉ vĩnh viễn để điều tra sai phạm vốn, còn Khánh chính thức nhận lệnh khởi tố cấm rời khỏi nơi cư trú — kết cục chua xót cho tình bạn cũ suốt thời đại học.",
+          "condition": null,
+          "group": null
+        },
+        {
+          "type": "dialogue",
+          "speaker": "thao_vy",
+          "expression": "hurt",
+          "stage": "Đứng cách Minh một sải tay bên ngoài vạch sơn vàng sân ga, siết chặt hai bàn tay vào túi áo khoác",
+          "text": "Anh đã làm quá nhiều cho mẹ và cho Xóm Đồi rồi... Tôi chỉ tiếc là giữa những trận bão tố đó, chúng mình lại chẳng có nổi một buổi chiều bình yên để ngồi lại như hai người bình thường.",
+          "condition": null,
+          "group": null
+        },
+        {
+          "type": "dialogue",
+          "speaker": "minh",
+          "expression": "tired",
+          "stage": "Nhìn vào mắt Vy rất lâu rồi khẽ gật đầu giữa tiếng còi tàu từ xa vọng lại",
+          "text": "Ở lại đây nhìn anh, mọi người vẫn sẽ nhớ tới vụ kiện của Khánh và quá khứ phố thị. Anh đi một vùng đất mới làm kỹ thuật bình thường thôi. Em giữ gìn xóm Đồi giúp anh nhé.",
+          "condition": null,
+          "group": null
+        },
+        {
+          "type": "narration",
+          "text": "Đoàn tàu đêm rùng mình chuyển bánh. Qua ô cửa kính mờ hơi lạnh, bóng Thảo Vy đứng lặng dưới ngọn đèn sân ga nhòe dần thành một chấm sáng nhỏ ấm áp mà xa vời vợi.",
+          "condition": null,
+          "group": null
+        },
+        {
+          "type": "inner_voice",
+          "voice": "Hoài Nghi Đô Thị",
+          "text": "Không thắng rực rỡ như cổ tích, cũng chẳng gục ngã dưới bùn lầy. Cậu bước lên chuyến tàu này với hai bàn tay sạch, một tâm hồn mỏi mệt nhưng cuối cùng đã trả xong mọi món nợ lòng.",
+          "condition": null,
+          "group": null
+        }
+      ]
+    },
+    "end_16": {
+      "id": "end_16",
+      "title": "Bản Hợp Đồng Phản Tác",
+      "group": "bi_kich",
+      "groupLabel": "Bi kịch và Đen tối",
+      "condition": "scandal_took_nda == true && exposed_land_scam == true && witnessed_provincial_hearing == true && checked_district_registry == false && trusted_co_hai_secret_deed == false && mom_loan_paid_clean == false && tai_chinh <= 50",
+      "summary": "Chưa thu thập đủ hồ sơ địa chính huyện và chứng từ công chứng của Cô Hai mà đã vội đối chất tại phiên điều trần tỉnh trong khi từng ký NDA, Minh bị luật sư doanh nghiệp phản đòn kiện ngược khiến kiệt quệ cả tiền lẫn đất.",
+      "theme": "Lòng tốt thiếu chứng cứ vững chắc và sự nửa vời trước cái sai chỉ biến sự dũng cảm muộn màng thành mồi ngon cho những bản hợp đồng lạnh lùng.",
+      "bg": "town_hall",
+      "mood": "frost_night",
+      "beats": [
+        {
+          "type": "narration",
+          "text": "Chiều 29 Tết, phong bì trát đòi thi hành án dân sự từ tòa án kinh tế đặt nặng trịch trên chiếc bàn gỗ trống trơn giữa nhà bà Lan. Trong tài khoản ngân hàng của Minh chỉ còn những con số đỏ báo phong tỏa tạm thời theo đơn yêu cầu áp dụng biện pháp khẩn cấp từ phía công ty cũ và đối tác của Khánh.",
+          "condition": null,
+          "group": null
+        },
+        {
+          "type": "narration",
+          "text": "Mọi bi kịch ập xuống từ phiên điều trần thiếu chuẩn bị hôm 24 tháng Chạp. Do không từng tra cứu hồ sơ địa chính tại huyện và bỏ lỡ bộ giấy tờ công chứng năm 1998 của Cô Hai, Minh bước vào phòng họp tỉnh chỉ với những lời tố cáo rời rạc. Đội ngũ luật sư của Khánh lập tức phản đòn bằng chính chữ ký điện tử trên bản hợp đồng bảo mật 60 triệu Minh từng bấm nhận ở Chương 1 — biến anh thành kẻ vi phạm hợp đồng bôi nhọ doanh nghiệp.",
+          "condition": null,
+          "group": null
+        },
+        {
+          "type": "dialogue",
+          "speaker": "khanh_pho",
+          "expression": "guarded",
+          "stage": "Gọi cuộc điện thoại cuối năm ngắn gọn trước khi ngắt liên lạc hoàn toàn",
+          "text": "Đã cầm tiền im lặng rồi thì đừng đòi làm người hùng nửa mùa. Tiền phạt vi phạm hợp đồng với khoản nợ đáo hạn dưới quê, tự mà bán sáu sào vườn trả cho kịp ra Giêng nhé.",
+          "condition": null,
+          "group": null
+        },
+        {
+          "type": "dialogue",
+          "speaker": "me_lan",
+          "expression": "hurt",
+          "stage": "Ngồi lặng câm bên cạnh chiếc bàn thờ tắt nhang, hai tay ôm lấy lá đơn cưỡng chế siết nợ",
+          "text": "Sao con bảo con về lo cho mẹ... mà cuối cùng cả nhà mình trắng tay ngay đêm ba mươi thế này hả Minh...",
+          "condition": null,
+          "group": null
+        },
+        {
+          "type": "narration",
+          "text": "Ngoài đầu dốc, tiệm tạp hóa Cô Hai đóng chặt cửa trong nỗi thất vọng câm lặng; Thảo Vy kiệt sức quay lưng đi không ngoái lại khi nhận ra những lời phản biện không có giấy tờ gốc của Minh chỉ làm cả xóm rơi vào thế thua kiện thảm hại.",
+          "condition": null,
+          "group": null
+        },
+        {
+          "type": "inner_voice",
+          "voice": "Hoài Nghi Đô Thị",
+          "text": "Cậu tưởng chỉ cần đứng lên nói lớn tiếng là công lý tự thắng sao? Cậu ký bán sự im lặng ở đầu câu chuyện, rồi lại tay không đi thách đấu một cỗ máy pháp lý ở cuối câu chuyện — cái giá phải trả hôm nay là mất sạch cả đất lẫn tự do.",
+          "condition": null,
+          "group": null
+        }
+      ]
+    },
+    "end_17": {
+      "id": "end_17",
+      "title": "Hồ Sơ Đồi Thông Xanh Trước Tòa Án Tỉnh",
+      "group": "bi_mat",
+      "groupLabel": "Bí mật — Công Lý Phố Và Huyện",
+      "condition": "checked_district_registry == true && trusted_co_hai_secret_deed == true && witnessed_provincial_hearing == true && scandal_whistleblew == true && cong_dong >= 65 && doc_lap >= 65",
+      "summary": "Ghép nối hoàn hảo hồ sơ địa chính huyện, bộ công chứng năm 1998 của Cô Hai, lá đơn 38 hộ dân và tài liệu tố giác từ Sài Gòn tại phiên điều trần tỉnh, Minh phanh phui trọn vẹn đường dây lợi ích nhóm mười năm liên thông phố và huyện.",
+      "theme": "Khi tri thức hệ thống của người trẻ gắn kết với chứng cứ lịch sử bền bỉ của người quê, không một mạng lưới quyền lực ngầm nào có thể bẻ cong sự thật.",
+      "bg": "town_hall",
+      "mood": "golden_dawn",
+      "beats": [
+        {
+          "type": "narration",
+          "text": "Sáng 30 Tết, bản tin thời sự buổi sáng phát đi thông báo chính thức của Ủy ban Kiểm tra Tỉnh: đình chỉ khẩn cấp toàn bộ đồ án quy hoạch sai phạm Đồi Thông Xanh, đồng thời chuyển hồ sơ sang cơ quan điều tra để làm rõ đường dây liên thông giữa nhóm cò đất địa phương và doanh nghiệp tài chính tại Thành phố Hồ Chí Minh suốt mười năm qua.",
+          "condition": null,
+          "group": null
+        },
+        {
+          "type": "narration",
+          "text": "Chiến thắng chấn động ấy không đến từ may mắn. Từng mảnh ghép tưởng chừng rời rạc Minh kiên nhẫn thu thập từ những ngày đầu đặt chân về Xóm Đồi — bản trích lục mộc đỏ từ ngăn tủ địa chính huyện, tập giấy công chứng năm 1998 và lá đơn điểm chỉ của ba mươi tám hộ dân do Cô Hai tin cậy trao giữ, cùng gói dữ liệu tố giác anh dũng cảm gửi đi từ sáng đầu tiên — đã khớp khít vào nhau như một bộ mã nguồn hoàn chỉnh tại phiên điều trần cấp tỉnh.",
+          "condition": null,
+          "group": null
+        },
+        {
+          "type": "dialogue",
+          "speaker": "co_hai",
+          "expression": "warm",
+          "stage": "Treo chiếc đèn lồng đỏ mới tinh ngay giữa cửa tiệm đầu dốc trước sự chứng kiến đông đủ của cả xóm",
+          "text": "Hôm nay cụ trưởng thôn đời trước với bố cháu dưới suối vàng chắc mỉm cười mãn nguyện rồi! Cái đường dân sinh với mảnh tiệm này vĩnh viễn là của dân Xóm Đồi!",
+          "condition": null,
+          "group": null
+        },
+        {
+          "type": "dialogue",
+          "speaker": "thao_vy",
+          "expression": "determined",
+          "stage": "Mở toang cánh cổng Trạm Khuyến nông đón nắng mới, ánh mắt lấp lánh niềm kiêu hãnh",
+          "text": "Khánh bị triệu tập rồi, Chú Bảy cũng đã nộp đơn xin thôi chức trưởng thôn. Từ mùa xuân này, không còn ai dám vẽ bậy lên bản đồ quê mình nữa đâu Minh ạ.",
+          "condition": null,
+          "group": null
+        },
+        {
+          "type": "dialogue",
+          "speaker": "minh",
+          "expression": "determined",
+          "stage": "Đứng cạnh Mẹ Lan trên bậc thềm hiên nhà nhìn xuống toàn cảnh thung lũng bình yên xanh thẫm",
+          "text": "Con đã giữ đúng lời hứa không bỏ chạy nữa rồi, mẹ ạ.",
+          "condition": null,
+          "group": null
+        },
+        {
+          "type": "inner_voice",
+          "voice": "Lý Trí Sản Phẩm",
+          "text": "Bảy năm cậu học cách thiết kế những hệ thống phức tạp nhất để phục vụ người xa lạ. Cuối cùng, hệ thống hoàn hảo nhất cậu từng dựng lại là chuỗi chứng cứ bảo vệ trọn vẹn phẩm giá của ngôi làng đã sinh ra mình.",
+          "condition": null,
+          "group": null
+        }
+      ]
+    },
+    "end_18": {
+      "id": "end_18",
+      "title": "Ba Bát Cơm Đêm Trừ Tịch",
+      "group": "bi_mat",
+      "groupLabel": "Bí mật — Bình Yên Giao Thừa",
+      "condition": "backed_mom_tea_batch == true && cun_muc_adopted == true && co_hai_shop_saved == true && passed_torch_to_vy == true && signed_land_broker_deal == false && accepted_city_return == false && gia_dinh >= 70",
+      "summary": "Không cần ồn ào vinh quang, Minh cùng Mẹ Lan gìn giữ mẻ trà cổ thụ, bảo vệ tiệm Cô Hai, trao lại Tổ hợp tác cho Thảo Vy và đón Giao thừa lặng lẽ bên ba bát cơm ấm cùng Cún Mực dưới hiên bếp đỏ lửa.",
+      "theme": "Cái kết trọn vẹn nhất của chuyến trở về đôi khi chỉ nằm trong gian bếp nhỏ đủ hơi ấm, nơi không còn ai phải chứng minh bất kỳ điều gì với thế giới ngoài kia nữa.",
+      "bg": "country_kitchen",
+      "mood": "warm_hearth",
+      "beats": [
+        {
+          "type": "narration",
+          "text": "23 giờ 50 phút đêm Trừ tịch, bên ngoài sương xuống dày đặc nhưng căn bếp củi nhà bà Lan ấm sực hơi lửa than gỗ nhãn. Mâm cơm cúng giao thừa đã dọn gọn xuống chiếc bàn gỗ cũ, trên mâm bày vừa vặn ba chiếc bát sứ trắng viền xanh — một cho cha trên bàn thờ, một cho Mẹ Lan, và một cho Minh.",
+          "condition": null,
+          "group": null
+        },
+        {
+          "type": "narration",
+          "text": "Ngoài đầu dốc, tiệm tạp hóa của Cô Hai sáng đèn bình an sau khi giữ vững được ranh giới đất; ở Trạm Khuyến nông, Thảo Vy đã vững vàng cầm trịch Tổ hợp tác với toàn bộ bộ công cụ và niềm tin Minh trao lại. Còn anh, người từng sống bằng những thông báo rung liên hồi ở Sài Gòn, giờ chỉ muốn ngồi yên bên mẹ nghe nồi bánh chưng sục sôi tiếng cuối năm.",
+          "condition": null,
+          "group": null
+        },
+        {
+          "type": "dialogue",
+          "speaker": "me_lan",
+          "expression": "warm",
+          "stage": "Rót hai chén trà cổ thụ do chính tay hai mẹ con sao suốt đêm tháng Mười, hơi trà bay lên thơm dịu",
+          "text": "Uống chén trà tất niên đi con. Năm nay mẹ chẳng cầu giàu sang phú quý gì, chỉ cầu năm mới hai mẹ con mình tối nào cũng được ngồi ăn cơm nóng với nhau thế này thôi.",
+          "condition": null,
+          "group": null
+        },
+        {
+          "type": "dialogue",
+          "speaker": "minh",
+          "expression": "warm",
+          "stage": "Cúi xuống gắp một miếng thịt kho bỏ vào chiếc bát nhỏ dưới chân kiềng cho Cún Mực đang ve vẩy đuôi",
+          "text": "Con cũng chỉ mong có thế thôi mẹ ạ. Ra Giêng mình lại cùng nhau hái lứa trà xuân mới.",
+          "condition": null,
+          "group": null
+        },
+        {
+          "type": "dialogue",
+          "speaker": "cun_muc",
+          "expression": "warm",
+          "stage": "Ăn hết phần cơm ấm rồi đặt cằm lên mu bàn chân Minh đang để trần trên đôi dép nhựa, đôi mắt nâu tròn khép hờ bình thản",
+          "text": "(Nó thở một hơi thật dài bên ánh than hồng, cái đuôi khẽ gõ nhịp đều đặn theo tiếng đồng hồ quả lắc sắp điểm mười hai giờ.)",
+          "condition": null,
+          "group": null
+        },
+        {
+          "type": "inner_voice",
+          "voice": "Ký Ức Hiên Nhà",
+          "text": "Ba bát cơm, một ấm trà cổ thụ, một con chó mực từng bị thương nay đã có mái hiên che gió, và một người mẹ lần đầu tiên ngủ ngon sau mười năm gồng gánh. Cậu đã thực sự về đến nhà rồi.",
           "condition": null,
           "group": null
         }

@@ -43,18 +43,23 @@
     const s = E.getState();
     const m = E.getMeta();
     const nd = D.nodes[s.nodeId];
+    const totalNodes = Object.keys(D.nodes || {}).length;
+    const totalEndings = Object.keys(D.endings || {}).length;
     const chapEl = $('vn-chap-pill');
     if (chapEl) {
       chapEl.textContent = s.phase === 'ending'
         ? 'Hồi Kết'
-        : ('Chương ' + (nd ? nd.act : 1) + ' · ' + s.visitedNodes.length + '/40');
+        : ('Chương ' + (nd ? nd.act : 1) + ' · ' + s.visitedNodes.length + '/' + totalNodes);
     }
     const bfBtn = $('btn-butterfly');
     if (bfBtn) bfBtn.textContent = '🦋 Dấu ấn (' + s.butterflyLog.length + ')';
 
     const unlockedCount = Object.keys(m.unlockedEndings || {}).length;
     const treeBtn = $('btn-tree');
-    if (treeBtn) treeBtn.textContent = '🌳 Kết cục (' + unlockedCount + '/12)';
+    if (treeBtn) {
+      treeBtn.title = 'Cây ' + totalEndings + ' Kết thúc';
+      treeBtn.textContent = '🌳 Kết cục (' + unlockedCount + '/' + totalEndings + ')';
+    }
 
     const muteBtn = $('btn-mute');
     if (muteBtn && Audio) {
@@ -160,12 +165,13 @@
     if (showEndingFooter) {
       const m = E.getMeta();
       const count = Object.keys(m.unlockedEndings || {}).length;
+      const totalEndings = Object.keys(D.endings || {}).length;
       endCard.innerHTML =
-        '<div class="vn-ending-kicker">Kết thúc · ' + ending.groupLabel + ' (' + count + '/12 đã mở khóa)</div>' +
+        '<div class="vn-ending-kicker">Kết thúc · ' + ending.groupLabel + ' (' + count + '/' + totalEndings + ' đã mở khóa)</div>' +
         '<h2>' + ending.title + '</h2>' +
         '<p class="vn-ending-theme">"' + ending.theme + '"</p>' +
         '<div class="vn-ending-btns">' +
-          '<button type="button" class="vn-btn primary" data-act="openTree">🌳 Xem Cây 12 Kết Thúc</button>' +
+          '<button type="button" class="vn-btn primary" data-act="openTree">🌳 Xem Cây ' + totalEndings + ' Kết Thúc</button>' +
           '<button type="button" class="vn-btn" data-act="newGame">🔄 Chơi Lại Vòng Mới</button>' +
         '</div>';
       endCard.classList.remove('hidden');
@@ -195,25 +201,27 @@
     if (modalMode === 'tree') {
       const unlocked = m.unlockedEndings || {};
       const discovered = m.discoveredNodes || {};
+      const totalEndings = Object.keys(D.endings || {}).length;
       const groups = [
-        { key: 'tot_dep', label: '🌿 Nhóm Tốt Đẹp (3 kết cục)' },
-        { key: 'ngot_dang', label: '🍂 Nhóm Ngọt Đắng / Chênh Vênh (3 kết cục)' },
-        { key: 'bi_kich', label: '🕯️ Nhóm Bi Kịch / Đen Tối (3 kết cục)' },
-        { key: 'bi_mat', label: '🦋 Nhóm Bí Mật (3 kết cục ẩn)' }
+        { key: 'tot_dep', label: '🌿 Nhóm Tốt Đẹp' },
+        { key: 'ngot_dang', label: '🍂 Nhóm Ngọt Đắng / Chênh Vênh' },
+        { key: 'bi_kich', label: '🕯️ Nhóm Bi Kịch / Đen Tối' },
+        { key: 'bi_mat', label: '🦋 Nhóm Bí Mật' }
       ];
       const allNids = Object.keys(D.nodes);
       body.innerHTML =
-        '<div class="vn-modal-hdr"><h2 id="vn-modal-title">🌳 Cây Kết Thúc & Hành Trình (' + Object.keys(unlocked).length + '/12)</h2>' +
+        '<div class="vn-modal-hdr"><h2 id="vn-modal-title">🌳 Cây Kết Thúc & Hành Trình (' + Object.keys(unlocked).length + '/' + totalEndings + ')</h2>' +
         '<button type="button" class="vn-mbtn" data-act="closeModal">Đóng</button></div>' +
         groups.map((g) => {
-          const cards = Object.values(D.endings).filter((e) => e.group === g.key).map((e) => {
+          const groupEndings = Object.values(D.endings).filter((e) => e.group === g.key);
+          const cards = groupEndings.map((e) => {
             const isOpen = !!unlocked[e.id];
             return '<div class="tree-card ' + (isOpen ? 'unlocked' : 'locked') + '">' +
               '<b>' + (isOpen ? '✅ ' + e.title : '🔒 Kết cục ẩn (' + e.id + ')') + '</b>' +
               '<small>' + (isOpen ? e.summary : 'Gợi ý: thử các nhánh lựa chọn khác trong 5 chương để mở khóa.') + '</small>' +
             '</div>';
           }).join('');
-          return '<div class="tree-group"><h3>' + g.label + '</h3><div class="tree-grid">' + cards + '</div></div>';
+          return '<div class="tree-group"><h3>' + g.label + ' (' + groupEndings.length + ' kết cục)</h3><div class="tree-grid">' + cards + '</div></div>';
         }).join('') +
         '<div class="tree-group"><h3>📍 Các Cảnh Đã Khám Phá (' + Object.keys(discovered).length + '/' + allNids.length + ')</h3>' +
         '<div class="node-dots">' + allNids.map((nid) => '<span class="node-dot ' + (discovered[nid] ? 'seen' : '') + '" title="' + D.nodes[nid].title + '">' + nid.slice(0, 6) + '</span>').join('') + '</div></div>';
@@ -359,7 +367,7 @@
         handleAction('advanceBeat');
       }
     }
-    if (/^[1-4]$/.test(e.key)) {
+    if (/^[1-9]$/.test(e.key)) {
       const btns = $('vn-choices').querySelectorAll('.vn-choice-btn');
       const idx = Number(e.key) - 1;
       if (btns[idx]) btns[idx].click();

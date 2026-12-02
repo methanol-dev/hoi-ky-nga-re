@@ -8,7 +8,7 @@
   const SAVE_KEY = 'veque_story_save_v1';
   const META_KEY = 'veque_story_meta_v1';
   const SAVE_VERSION = 1;
-  const LOG_CAP = 120;
+  const LOG_CAP = 220;
 
   const isPlainObj = (v) => !!v && typeof v === 'object' && !Array.isArray(v);
   const isUnsafeKey = (k) => k === '__proto__' || k === 'constructor' || k === 'prototype';

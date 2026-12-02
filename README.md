@@ -5,17 +5,17 @@
 > **Chơi ngay trực tiếp trên trình duyệt (miễn phí, không cần cài đặt):**  
 > 👉 **[https://bophoveque.methanol.io.vn/](https://bophoveque.methanol.io.vn/)**
 
-**Bỏ Phố Về Quê: Hồi Ký Ngã Rẽ** là tựa **game cốt truyện Visual Novel Việt Nam** (Interactive Fiction / Narrative Game) thuần HTML5 & Vanilla JavaScript. Người chơi hóa thân thành **Phạm Quang Minh** (28 tuổi, cựu Product/Tech Lead rời Sài Gòn trở về Xóm Đồi sau biến cố công ty) và tự tay định đoạt số phận qua **5 chương**, **40 cảnh tương tác**, **22 dấu ấn Hiệu ứng Cánh bướm** và **12 kết thúc khác biệt**.
+**Bỏ Phố Về Quê: Hồi Ký Ngã Rẽ** là tựa **game cốt truyện Visual Novel Việt Nam** (Interactive Fiction / Narrative Game) thuần HTML5 & Vanilla JavaScript. Người chơi hóa thân thành **Phạm Quang Minh** (28 tuổi, cựu Product/Tech Lead rời Sài Gòn trở về Xóm Đồi sau biến cố công ty) và tự tay định đoạt số phận qua **5 chương**, **52 cảnh phân nhánh**, **171 lựa chọn**, **30 dấu ấn Hiệu ứng Cánh bướm** và **18 kết thúc khác biệt**.
 
 ---
 
 ## Điểm nổi bật
 
-- **Cốt truyện phân nhánh sâu sắc (5 Chương · 40 Cảnh):** Từ chuyến xe đêm 04:15 sáng tại ngã ba sương mù, khoản nợ gia đình bị giấu kín, dự án resort đe dọa tiệm tạp hóa đầu dốc cho đến đêm sương muối 2°C và phiên họp thôn quyết định.
-- **22 Cờ Hiệu ứng Cánh bướm:** Mọi lựa chọn từ Chương 1–2 (ký NDA hay tố giác sai phạm, giấu nhẹm hay đối diện sự thật, cứu tiệm Cô Hai, nhận nuôi Cún Mực...) tạo phản ứng dây chuyền sang Chương 3–5 và định tuyến tới **12 cái kết** thuộc 4 nhóm: **Tốt đẹp**, **Ngọt đắng**, **Bi kịch** và **Bí mật**.
+- **Cốt truyện phân nhánh sâu sắc (5 Chương · 52 Cảnh · 171 Lựa chọn):** Từ chuyến xe đêm 04:15 sáng tại ngã ba sương mù, tra cứu bản đồ địa chính trên huyện, sao mẻ trà cổ thụ ban đêm, tuần tra hàng rào chống phá hoại, đối chất ngân hàng chính sách, phiên điều trần thanh tra liên ngành cấp tỉnh đến đêm tuần đuốc cuối năm.
+- **30 Cờ Hiệu ứng Cánh bướm:** Mọi lựa chọn xuyên suốt 5 chương (ký NDA hay tố giác, lưu hồ sơ đất đai, tự sao trà, livestream gọi vốn, giữ di vật 1998, trao quyền Hợp tác xã cho Thảo Vy...) tạo phản ứng dây chuyền và định tuyến tới **18 cái kết** thuộc 4 nhóm: **Tốt đẹp (5)**, **Ngọt đắng (4)**, **Bi kịch (4)** và **Bí mật (5)**.
 - **3 Luồng Tiếng nói Nội tâm:** *Lý Trí Sản Phẩm*, *Hoài Nghi Đô Thị* và *Ký Ức Hiên Nhà* phản hồi linh hoạt theo trạng thái tâm lý — đời sống (`Bình An`, `Gia Đình`, `Xóm Làng`, `Bản Lĩnh`, `Tài Chính`).
 - **Đồ họa & Âm thanh khí hậu động:** 7 nhân vật × 8 biểu cảm bằng SVG phân tầng ánh sáng (`js/vn-art.js`), 6 bối cảnh Xóm Đồi kết hợp hạt thời tiết `<canvas>` (sương mù, mưa bấc, lửa bếp, sương muối) và nhạc nền / âm thanh môi trường vòng lặp mượt (`js/vn-audio.js`).
-- **Tiện ích đọc truyện đầy đủ:** 3 ô Lưu/Tải độc lập (`localStorage`), **Tua cảnh đã đọc**, **Nhật ký lời thoại**, **Bảng Dấu ấn Cánh bướm** và **Cây 12 Kết thúc** lưu vĩnh viễn qua các lượt chơi lại.
+- **Tiện ích đọc truyện đầy đủ:** 3 ô Lưu/Tải độc lập (`localStorage`), **Tua cảnh đã đọc**, **Nhật ký lời thoại**, **Bảng Dấu ấn Cánh bướm** và **Cây 18 Kết thúc** lưu vĩnh viễn qua các lượt chơi lại.
 
 ---
 
@@ -24,7 +24,7 @@
 | Thao tác | Phím tắt / Cách dùng |
 | :--- | :--- |
 | Tiếp tục lời thoại / sang cảnh | `Space` hoặc `Enter` (hoặc bấm **Tiếp tục ▸**) |
-| Chọn nhanh ngã rẽ | Phím số `1` – `4` |
+| Chọn nhanh ngã rẽ | Phím số `1` – `9` |
 | Đóng hộp thoại (Nhật ký, Lưu, Cây kết cục) | `Escape` |
 | Tua nhanh đoạn đã đọc ở lượt chơi sau | Nút **⏭️ Tua đã đọc** |
 | Bật / tắt nhạc nền & âm lượng | Nút `🎵` và `🔊` trên thanh công cụ |
@@ -44,7 +44,7 @@ hoi-ky-nga-re/
 ├── css/
 │   └── story.css          # Giao diện Visual Novel responsive (Desktop & Mobile)
 ├── js/
-│   ├── story-data.js      # Dữ liệu kịch bản chuẩn 5 chương, 40 cảnh, 22 cờ, 12 kết thúc
+│   ├── story-data.js      # Dữ liệu kịch bản chuẩn 5 chương, 52 cảnh, 171 lựa chọn, 30 cờ, 18 kết thúc
 │   ├── vn-engine.js       # Máy trạng thái cốt truyện, lưu/tải & bộ định tuyến kết cục
 │   ├── vn-art.js          # Hệ thống chân dung SVG (7×8 biểu cảm) & hiệu ứng thời tiết Canvas
 │   ├── vn-audio.js        # Bộ điều khiển nhạc nền, âm thanh môi trường & hiệu ứng

@@ -169,7 +169,7 @@
         },
         {
           "type": "narration",
-          "text": "Trong sương mù đặc quánh, dãy cột điện bê tông đứng im lìm như những dấu chấm than câm lặng. Điện thoại trong túi quần rung nhẹ một nhịp — rồi tắt hẳn. Minh rút ra nhìn. Màn hình sáng lên thông báo: *\"Tài khoản Slack workspace đã bị thu hồi quyền truy cập.\"* Bên dưới là 17 tin nhắn chưa đọc từ nhóm chat công ty cũ đã bị khóa bình luận từ tối qua.",
+          "text": "Trong sương mù đặc quánh, dãy cột điện bê tông đứng im lìm như những dấu chấm than câm lặng. Điện thoại trong túi quần rung nhẹ một nhịp — rồi tắt hẳn. Minh rút ra nhìn. Màn hình sáng lên thông báo: \"Tài khoản Slack workspace đã bị thu hồi quyền truy cập.\" Bên dưới là 17 tin nhắn chưa đọc từ nhóm chat công ty cũ đã bị khóa bình luận từ tối qua.",
           "condition": null,
           "group": null
         },
@@ -384,13 +384,13 @@
               "group": null
             },
             {
+              "condition": null,
+              "group": null,
               "type": "dialogue",
               "speaker": "khanh_pho",
               "expression": "angry",
-              "stage": null,
-              "text": "Mày điên thật rồi Minh! Đừng có hối hận khi cái xóm khỉ ho cò gáy nhà mày cũng không chứa nổi mày nhé!\"* *(Tiếng tút dài vang lên khi Minh cúp máy và xóa lịch sử trình duyệt.)",
-              "condition": null,
-              "group": null
+              "stage": "Tiếng tút dài vang lên khi Minh cúp máy và xóa lịch sử trình duyệt",
+              "text": "Mày điên thật rồi Minh! Đừng có hối hận khi cái xóm khỉ ho cò gáy nhà mày cũng không chứa nổi mày nhé!"
             }
           ]
         }
@@ -587,7 +587,7 @@
       "beats": [
         {
           "type": "narration",
-          "text": "Minh đi bộ ra đầu dốc mua cho mẹ chai dầu gió và hộp pin đồng hồ treo tường. Khi anh bước qua bậc cửa gỗ mòn vẹt, hai người đàn ông đi xe máy dừng ngoài rìa đường đang chỉ trỏ về phía sườn đồi chè đối diện, nói oang oang: *\"Đoạn này cắt vào mặt bằng cổng khu Đồi Thông Xanh rồi, sang tháng có giấy đo đạc đấy!\"* rồi phóng vụt đi.",
+          "text": "Minh đi bộ ra đầu dốc mua cho mẹ chai dầu gió và hộp pin đồng hồ treo tường. Khi anh bước qua bậc cửa gỗ mòn vẹt, hai người đàn ông đi xe máy dừng ngoài rìa đường đang chỉ trỏ về phía sườn đồi chè đối diện, nói oang oang: \"Đoạn này cắt vào mặt bằng cổng khu Đồi Thông Xanh rồi, sang tháng có giấy đo đạc đấy!\" rồi phóng vụt đi.",
           "condition": null,
           "group": null
         },
@@ -1421,13 +1421,13 @@
               "group": null
             },
             {
+              "condition": null,
+              "group": null,
               "type": "dialogue",
               "speaker": "minh",
               "expression": "tired",
-              "stage": null,
-              "text": "Mẹ cứ giấu con mãi thế thì làm sao con giúp được...\" *(Không khí giữa hai người bỗng chùng xuống nặng nề suốt cả buổi trưa.)*",
-              "condition": null,
-              "group": null
+              "stage": "Không khí giữa hai người bỗng chùng xuống nặng nề suốt cả buổi trưa",
+              "text": "Mẹ cứ giấu con mãi thế thì làm sao con giúp được..."
             }
           ]
         }
@@ -1452,7 +1452,7 @@
       "beats": [
         {
           "type": "narration",
-          "text": "Minh cùng mẹ chở hai sọt bưởi đầu vụ ra bãi tập kết. Mới tới nơi, không khí đã căng như dây đàn. Tay tài xế xe tải thu mua do Chú Bảy đứng ra điều phối vừa bóc một quả bưởi rồi hất hàm quát lớn: *\"Lô này vỏ rám hết rồi, chỉ tính giá hàng dạt tám nghìn một ký thôi! Bán thì cân, không thì chở về mà ăn cho hết!\"*",
+          "text": "Minh cùng mẹ chở hai sọt bưởi đầu vụ ra bãi tập kết. Mới tới nơi, không khí đã căng như dây đàn. Tay tài xế xe tải thu mua do Chú Bảy đứng ra điều phối vừa bóc một quả bưởi rồi hất hàm quát lớn: \"Lô này vỏ rám hết rồi, chỉ tính giá hàng dạt tám nghìn một ký thôi! Bán thì cân, không thì chở về mà ăn cho hết!\"",
           "condition": null,
           "group": null
         },
@@ -1637,7 +1637,7 @@
         },
         {
           "type": "narration",
-          "text": "Trong túi áo khoác Minh là chiếc điện thoại vừa nhận một tin nhắn từ nhóm bạn cũ ở Sài Gòn khoe đang đi glamping Đà Lạt và hỏi: *\"Ê Minh, về quê có ảnh nào chill chill cảnh đồng quê chó mèo up story tao xem với.\"*",
+          "text": "Trong túi áo khoác Minh là chiếc điện thoại vừa nhận một tin nhắn từ nhóm bạn cũ ở Sài Gòn khoe đang đi glamping Đà Lạt và hỏi: \"Ê Minh, về quê có ảnh nào chill chill cảnh đồng quê chó mèo up story tao xem với.\"",
           "condition": null,
           "group": null
         },
@@ -1670,28 +1670,22 @@
           "next": "ch2_05_station_reunion",
           "reactions": [
             {
-              "type": "narration",
-              "text": "Nếu đạt `cun_muc_adopted = true`)*: [cun_muc | warm]: *(Sau hồi lâu nghe tiếng thở đều đặn của Minh, con vật nhón từng bước dè dặt đi qua hàng rào râm bụt, ăn sạch bát cháo ấm rồi lặng lẽ nằm cuộn tròn cách đầu gối Minh một sải tay — lần đầu tiên nó đặt lưng xuống phần đất có hơi người.",
-              "condition": null,
-              "group": null
+              "condition": "cun_muc_adopted == true",
+              "group": null,
+              "type": "dialogue",
+              "speaker": "cun_muc",
+              "expression": "warm",
+              "stage": "Lần đầu tiên nó đặt lưng xuống phần đất có hơi người",
+              "text": "(Sau hồi lâu nghe tiếng thở đều đặn của Minh, con vật nhón từng bước dè dặt đi qua hàng rào râm bụt, ăn sạch bát cháo ấm rồi lặng lẽ nằm cuộn tròn cách đầu gối Minh một sải tay.)"
             },
             {
+              "condition": null,
+              "group": null,
               "type": "dialogue",
               "speaker": "minh",
               "expression": "warm",
               "stage": "Khẽ cười một mình trong sương lạnh, không chạm tay ép buộc nó.",
-              "text": "Ừ, ở đây gió đỡ lùa hơn bên kia đấy.",
-              "condition": null,
-              "group": null
-            },
-            {
-              "type": "dialogue",
-              "speaker": "cun_muc",
-              "expression": "neutral",
-              "stage": null,
-              "text": "(Nó chịu bước tới ăn phần cháo Minh để lại rồi lùi ra mép rào nằm canh — khoảng cách vẫn còn nhưng ánh mắt gầm ghè đã dịu đi nhiều.)",
-              "condition": "cun_muc_adopted == true",
-              "group": null
+              "text": "Ừ, ở đây gió đỡ lùa hơn bên kia đấy."
             }
           ]
         },
@@ -1706,28 +1700,31 @@
           "next": "ch2_05_station_reunion",
           "reactions": [
             {
-              "type": "narration",
-              "text": "Nếu đạt `cun_muc_adopted = true`)*: [cun_muc | warm]: *(Sau hồi lâu nghe tiếng thở đều đặn của Minh, con vật nhón từng bước dè dặt đi qua hàng rào râm bụt, ăn sạch bát cháo ấm rồi lặng lẽ nằm cuộn tròn cách đầu gối Minh một sải tay — lần đầu tiên nó đặt lưng xuống phần đất có hơi người.",
-              "condition": null,
-              "group": null
+              "condition": "cun_muc_adopted == true",
+              "group": null,
+              "type": "dialogue",
+              "speaker": "cun_muc",
+              "expression": "warm",
+              "stage": "Lần đầu tiên nó đặt lưng xuống phần đất có hơi người",
+              "text": "(Sau hồi lâu nghe tiếng thở đều đặn của Minh, con vật nhón từng bước dè dặt đi qua hàng rào râm bụt, ăn sạch bát cháo ấm rồi lặng lẽ nằm cuộn tròn cách đầu gối Minh một sải tay.)"
             },
             {
+              "condition": null,
+              "group": null,
               "type": "dialogue",
               "speaker": "minh",
               "expression": "warm",
               "stage": "Khẽ cười một mình trong sương lạnh, không chạm tay ép buộc nó.",
-              "text": "Ừ, ở đây gió đỡ lùa hơn bên kia đấy.",
-              "condition": null,
-              "group": null
+              "text": "Ừ, ở đây gió đỡ lùa hơn bên kia đấy."
             },
             {
+              "condition": "cun_muc_adopted == false",
+              "group": null,
               "type": "dialogue",
               "speaker": "cun_muc",
-              "expression": "neutral",
+              "expression": "guarded",
               "stage": null,
-              "text": "(Nó chịu bước tới ăn phần cháo Minh để lại rồi lùi ra mép rào nằm canh — khoảng cách vẫn còn nhưng ánh mắt gầm ghè đã dịu đi nhiều.)",
-              "condition": "cun_muc_adopted == true",
-              "group": null
+              "text": "(Nó chịu bước tới ăn phần cháo Minh để lại rồi lùi ra mép rào nằm canh — khoảng cách vẫn còn nhưng ánh mắt gầm ghè đã dịu đi nhiều.)"
             }
           ]
         },
@@ -1977,7 +1974,7 @@
         },
         {
           "type": "narration",
-          "text": "Bà chậm rãi đứng dậy, mở cánh tủ gỗ mun bên trong góc nhà và lấy ra một chiếc hộp bánh bích quy bằng sắt đã gỉ sét. Bên trong là một cuốn sổ tay bìa da màu nâu sờn rách gáy cùng phong thư chưa dán tem ghi dòng chữ: *\"Gửi thằng Minh khi nó ra trường.\"*",
+          "text": "Bà chậm rãi đứng dậy, mở cánh tủ gỗ mun bên trong góc nhà và lấy ra một chiếc hộp bánh bích quy bằng sắt đã gỉ sét. Bên trong là một cuốn sổ tay bìa da màu nâu sờn rách gáy cùng phong thư chưa dán tem ghi dòng chữ: \"Gửi thằng Minh khi nó ra trường.\"",
           "condition": null,
           "group": null
         },
@@ -2671,28 +2668,22 @@
           "next": "ch3_04_tea_hill_rain",
           "reactions": [
             {
-              "type": "narration",
-              "text": "Nếu mới kích hoạt `cun_muc_adopted = true`)*: [cun_muc | warm]: *(Đợi khi cánh cửa gỗ khép hờ và tiếng bước chân Minh xa dần, nó rón rén bước qua bậc thềm, hít nhẹ mùi tro ấm từ bếp củi rồi nằm gọn trên tấm bao tải khô — cuối cùng cũng chọn tin vào mái nhà này.",
               "condition": null,
-              "group": null
-            },
-            {
+              "group": null,
               "type": "dialogue",
               "speaker": "cun_muc",
-              "expression": "guarded",
-              "stage": null,
-              "text": "(Nó đứng nhìn chỗ trú ấm hồi lâu dưới mưa, nhưng vết sẹo cũ khiến nó không dám bước qua ngưỡng hiên — chỉ ăn vội miếng cơm rồi mất hút vào màn mưa xám.)",
-              "condition": "hasChoice('ch2_04_b')",
-              "group": null
+              "expression": "warm",
+              "stage": "Nó cọ nhẹ đầu vào ống quần ướt mưa của Minh",
+              "text": "(Cún Mực lững thững quay vào nằm gọn trên tấm bao tải khô cạnh bếp củi — chỗ trú quen thuộc của nó suốt mấy hôm nay.)"
             },
             {
+              "condition": null,
+              "group": null,
               "type": "dialogue",
               "speaker": "minh",
-              "expression": "hurt",
+              "expression": "warm",
               "stage": null,
-              "text": "Xin lỗi... Có những niềm tin một lần giơ máy lên là mất thật.",
-              "condition": null,
-              "group": null
+              "text": "Yên tâm, bụi tre bên kia bị chặt rồi thì cứ ở hẳn trong hiên nhà mình."
             }
           ]
         },
@@ -2709,28 +2700,13 @@
           "next": "ch3_04_tea_hill_rain",
           "reactions": [
             {
-              "type": "narration",
-              "text": "Nếu mới kích hoạt `cun_muc_adopted = true`)*: [cun_muc | warm]: *(Đợi khi cánh cửa gỗ khép hờ và tiếng bước chân Minh xa dần, nó rón rén bước qua bậc thềm, hít nhẹ mùi tro ấm từ bếp củi rồi nằm gọn trên tấm bao tải khô — cuối cùng cũng chọn tin vào mái nhà này.",
               "condition": null,
-              "group": null
-            },
-            {
+              "group": null,
               "type": "dialogue",
               "speaker": "cun_muc",
-              "expression": "guarded",
-              "stage": null,
-              "text": "(Nó đứng nhìn chỗ trú ấm hồi lâu dưới mưa, nhưng vết sẹo cũ khiến nó không dám bước qua ngưỡng hiên — chỉ ăn vội miếng cơm rồi mất hút vào màn mưa xám.)",
-              "condition": "hasChoice('ch2_04_b')",
-              "group": null
-            },
-            {
-              "type": "dialogue",
-              "speaker": "minh",
-              "expression": "hurt",
-              "stage": null,
-              "text": "Xin lỗi... Có những niềm tin một lần giơ máy lên là mất thật.",
-              "condition": null,
-              "group": null
+              "expression": "warm",
+              "stage": "Nó khẽ vẫy đuôi rồi cuộn tròn bên hơi ấm bếp củi",
+              "text": "(Đợi khi cánh cửa gỗ khép hờ và tiếng bước chân Minh xa dần, nó rón rén bước qua bậc thềm, hít nhẹ mùi tro ấm rồi nằm gọn trên tấm bao tải khô — cuối cùng cũng chọn tin vào mái nhà này.)"
             }
           ]
         },
@@ -2745,28 +2721,22 @@
           "next": "ch3_04_tea_hill_rain",
           "reactions": [
             {
-              "type": "narration",
-              "text": "Nếu mới kích hoạt `cun_muc_adopted = true`)*: [cun_muc | warm]: *(Đợi khi cánh cửa gỗ khép hờ và tiếng bước chân Minh xa dần, nó rón rén bước qua bậc thềm, hít nhẹ mùi tro ấm từ bếp củi rồi nằm gọn trên tấm bao tải khô — cuối cùng cũng chọn tin vào mái nhà này.",
               "condition": null,
-              "group": null
-            },
-            {
+              "group": null,
               "type": "dialogue",
               "speaker": "cun_muc",
-              "expression": "guarded",
-              "stage": null,
-              "text": "(Nó đứng nhìn chỗ trú ấm hồi lâu dưới mưa, nhưng vết sẹo cũ khiến nó không dám bước qua ngưỡng hiên — chỉ ăn vội miếng cơm rồi mất hút vào màn mưa xám.)",
-              "condition": "hasChoice('ch2_04_b')",
-              "group": null
-            },
-            {
-              "type": "dialogue",
-              "speaker": "minh",
               "expression": "hurt",
               "stage": null,
-              "text": "Xin lỗi... Có những niềm tin một lần giơ máy lên là mất thật.",
+              "text": "(Nó đứng nhìn chỗ trú ấm hồi lâu dưới mưa, nhưng vết sẹo cũ khiến nó không dám bước qua ngưỡng hiên — chỉ ăn vội miếng cơm rồi mất hút vào màn mưa xám.)"
+            },
+            {
               "condition": null,
-              "group": null
+              "group": null,
+              "type": "dialogue",
+              "speaker": "minh",
+              "expression": "tired",
+              "stage": null,
+              "text": "Xin lỗi... Có những niềm tin một lần giơ máy lên là mất thật."
             }
           ]
         },
@@ -3003,13 +2973,22 @@
           "next": "ch3_05_grocery_standoff",
           "reactions": [
             {
+              "condition": "took_khanh_freelance_gig == true",
+              "group": null,
               "type": "dialogue",
               "speaker": "minh",
               "expression": "hurt",
               "stage": null,
-              "text": "Anh sai suốt từ hồi bốn năm trước lẫn lúc mới về đây. *(Nếu `took_khanh_freelance_gig == true`, nói thêm: Anh nhận 25 triệu dựng trang web đó vì quá hoảng trước giấy nợ 140 triệu của mẹ, anh hèn nhưng anh không hề bán dữ liệu của Tổ hợp tác.)* Anh chưa từng coi thường công việc của em — anh chỉ ghen tị vì em dám ở lại giữ điều tử tế trong khi anh tự bán mình ở phố.",
-              "condition": null,
-              "group": null
+              "text": "Anh sai suốt từ hồi bốn năm trước lẫn lúc mới về đây. Anh nhận 25 triệu dựng trang web đó vì quá hoảng trước giấy nợ 140 triệu của mẹ, anh hèn nhưng anh không hề bán dữ liệu của Tổ hợp tác. Anh chưa từng coi thường công việc của em — anh chỉ ghen tị vì em dám ở lại giữ điều tử tế trong khi anh tự bán mình ở phố."
+            },
+            {
+              "condition": "took_khanh_freelance_gig == false",
+              "group": null,
+              "type": "dialogue",
+              "speaker": "minh",
+              "expression": "hurt",
+              "stage": null,
+              "text": "Anh sai suốt từ hồi bốn năm trước lẫn lúc mới về đây. Anh chưa từng coi thường công việc của em — anh chỉ ghen tị vì em dám ở lại giữ điều tử tế trong khi anh tự bán mình ở phố."
             },
             {
               "type": "dialogue",
@@ -3077,7 +3056,7 @@
       "beats": [
         {
           "type": "narration",
-          "text": "Khi Minh tới đầu dốc *(hoặc vừa tự vực dậy từ `ch3_03`)*, cảnh tượng trước tiệm Cô Hai đã náo loạn. Một cái cọc sơn đỏ được đóng cách thềm cửa tiệm chưa đầy hai gang tay. Cô Hai Hạnh đứng chắn trước quầy gỗ, tay ôm chặt hộp bánh sắt gỉ đựng giấy tờ viết tay năm 1998.",
+          "text": "Khi Minh vừa bước tới đầu dốc, cảnh tượng trước tiệm Cô Hai đã náo loạn. Một cái cọc sơn đỏ được đóng cách thềm cửa tiệm chưa đầy hai gang tay. Cô Hai Hạnh đứng chắn trước quầy gỗ, tay ôm chặt hộp bánh sắt gỉ đựng giấy tờ viết tay năm 1998.",
           "condition": null,
           "group": null
         },
@@ -3671,13 +3650,13 @@
               "group": null
             },
             {
+              "condition": null,
+              "group": null,
               "type": "dialogue",
               "speaker": "khanh_pho",
               "expression": "angry",
-              "stage": "Ném mẩu thuốc lá xuống vũng nước bắn tia lửa đỏ",
-              "text": "Được lắm! Để tao xem cái xóm rách này nuôi nổi thằng vô ơn như mày qua nổi mùa đông này không!\" *(Chiếc SUV rồ ga phóng đi, hắt bụi mù mịt.)*",
-              "condition": null,
-              "group": null
+              "stage": "Chiếc SUV rồ ga phóng đi, hắt bụi mù mịt",
+              "text": "Được lắm! Để tao xem cái xóm rách này nuôi nổi thằng vô ơn như mày qua nổi mùa đông này không!"
             }
           ]
         },
@@ -3723,8 +3702,8 @@
       "title": "Thông Báo Đỏ Và Cơn Gió Mùa Đông Bắc",
       "location": "Sân nhà bà Lan — 07:00 sáng hôm sau. Gió bấc thổi mạnh làm rụng đầy lá bưởi vàng quanh giếng nước.",
       "atmosphere": "Tiếng loa truyền thanh xã rè rè trên cột điện phát bản tin thời tiết khẩn cấp; tiếng cổng sắt kẽo kẹt khi nhân viên tín dụng nhét phong bì kẹp ở khe cửa.",
-      "bg": "grocery_porch",
-      "mood": "dusk",
+      "bg": "country_kitchen",
+      "mood": "dawn_mist",
       "characters": [
         "minh",
         "me_lan",
@@ -3734,15 +3713,21 @@
       "beats": [
         {
           "type": "narration",
-          "text": "Hai biến cố cùng đổ xuống sân nhà bà Lan trong vòng chưa đầy mười phút. Trên loa xã, giọng phát thanh viên liên tục lặp lại: *\"Cảnh báo không khí lạnh tăng cường rất mạnh kèm sương muối nghiêm trọng trong 5 đến 7 ngày tới, bà con khẩn trương che chắn vườn cây...\"*",
+          "text": "Hai biến cố cùng đổ xuống sân nhà bà Lan trong vòng chưa đầy mười phút. Trên loa xã, giọng phát thanh viên liên tục lặp lại: \"Cảnh báo không khí lạnh tăng cường rất mạnh kèm sương muối nghiêm trọng trong 5 đến 7 ngày tới, bà con khẩn trương che chắn vườn cây...\"",
           "condition": null,
           "group": null
         },
         {
+          "condition": "vy_reconciled == true || coop_digital_built == true",
+          "group": "cg_vy_notice",
           "type": "narration",
-          "text": "Cùng lúc đó, Thảo Vy hớt hải chạy tới cổng *(nếu `vy_reconciled == true` hoặc `coop_digital_built == true`; nếu không, cô chỉ đứng ngoài ngõ gửi tờ khuyến cáo kỹ thuật cho bà Lan)* thì nhặt lên từ khe cửa một phong bì viền đỏ đóng dấu \"THÔNG BÁO ĐÁO HẠN NỢ QUÁ HẠN — HẠN CHÓT 23 THÁNG CHẠP\".",
-          "condition": null,
-          "group": null
+          "text": "Cùng lúc đó, Thảo Vy hớt hải chạy tới cổng rồi nhặt lên từ khe cửa một phong bì viền đỏ đóng dấu \"THÔNG BÁO ĐÁO HẠN NỢ QUÁ HẠN — HẠN CHÓT 23 THÁNG CHẠP\"."
+        },
+        {
+          "condition": "vy_reconciled == false && coop_digital_built == false",
+          "group": "cg_vy_notice",
+          "type": "narration",
+          "text": "Cùng lúc đó, Thảo Vy chỉ đứng ngoài ngõ gửi vội tờ khuyến cáo chống rét cho bà Lan, rồi ánh mắt cô khựng lại khi thấy một phong bì viền đỏ kẹp ở khe cửa đóng dấu \"THÔNG BÁO ĐÁO HẠN NỢ QUÁ HẠN — HẠN CHÓT 23 THÁNG CHẠP\"."
         },
         {
           "type": "dialogue",
@@ -3789,13 +3774,13 @@
               "group": null
             },
             {
+              "condition": "vy_reconciled == true",
+              "group": null,
               "type": "dialogue",
               "speaker": "thao_vy",
               "expression": "warm",
-              "stage": "Nếu `vy_reconciled == true`",
-              "text": "Tôi với cô Hai sẽ phụ anh đẩy nhanh lô đơn hàng Tết, đủ gom lại vốn xoay trước 23.",
-              "condition": null,
-              "group": null
+              "stage": "Đặt nhẹ tay lên mép bàn, ánh mắt kiên quyết",
+              "text": "Tôi với cô Hai sẽ phụ anh đẩy nhanh lô đơn hàng Tết, đủ gom lại vốn xoay trước 23."
             }
           ]
         },
@@ -3972,7 +3957,7 @@
       "beats": [
         {
           "type": "narration",
-          "text": "13 giờ đúng, cả kho đã đóng xong 400kg hàng chuẩn bị xuất lên phố đúng hẹn giao cho nhóm khách đầu tiên. Nhưng đúng 13 giờ 15, chiếc xe tải 1,5 tấn quen thuộc của huyện vẫn bặt vô âm tín. Khi Cô Hai gọi lại, tài xế ngập ngừng báo: *\"Xe hỏng hộp số đột xuất không lên dốc được đâu cô ơi!\"*",
+          "text": "13 giờ đúng, cả kho đã đóng xong 400kg hàng chuẩn bị xuất lên phố đúng hẹn giao cho nhóm khách đầu tiên. Nhưng đúng 13 giờ 15, chiếc xe tải 1,5 tấn quen thuộc của huyện vẫn bặt vô âm tín. Khi Cô Hai gọi lại, tài xế ngập ngừng báo: \"Xe hỏng hộp số đột xuất không lên dốc được đâu cô ơi!\"",
           "condition": null,
           "group": null
         },
@@ -4001,11 +3986,11 @@
           "group": "cg_1"
         },
         {
+          "condition": "coop_digital_built == true",
+          "group": null,
           "type": "inner_voice",
           "voice": "Lý Trí Sản Phẩm",
-          "text": "(Nếu `coop_digital_built == true`)* *Đơn hàng này thu cọc 50% từ khách chung cư ngoài phố rồi! Không cần lụy đội xe quanh huyện — có thể đặt thẳng chuyến xe ghép lạnh từ tuyến quốc lộ hoặc huy động quỹ cọc trả phụ phí cao hơn để cứu toàn bộ uy tín lô đầu tiên!",
-          "condition": null,
-          "group": null
+          "text": "Đơn hàng này thu cọc 50% từ khách chung cư ngoài phố rồi! Không cần lụy đội xe quanh huyện — có thể đặt thẳng chuyến xe ghép lạnh từ tuyến quốc lộ hoặc huy động quỹ cọc trả phụ phí cao hơn để cứu toàn bộ uy tín lô đầu tiên!"
         }
       ],
       "choices": [
@@ -4175,12 +4160,6 @@
         },
         {
           "type": "narration",
-          "text": "(Rẽ nhánh kiểm tra điều kiện cốt lõi `gia_dinh` & `past_truth_confessed_mom`):",
-          "condition": null,
-          "group": null
-        },
-        {
-          "type": "narration",
           "text": "Minh kịp chạy tới khi mẹ vừa khuỵu gối xuống vì cơn buốt khớp. Vì hai mẹ con đã mở lòng từ trước, bà không giấu cơn mệt nữa mà bám vào vai con trai thở dốc.",
           "condition": "gia_dinh >= 35 || past_truth_confessed_mom == true",
           "group": null
@@ -4274,10 +4253,16 @@
       "nextType": "choice",
       "beats": [
         {
+          "condition": "mom_hospital_neglected == false",
+          "group": null,
           "type": "narration",
-          "text": "Sau một ngày kiệt sức *(hoặc vừa từ bệnh viện trở về nếu `mom_hospital_neglected == true`)*, Minh gặp Khánh theo tin nhắn hẹn khẩn. Trên bàn đá cẩm thạch không có rượu, chỉ có hai ly espresso nóng và một bản hợp đồng tuyển dụng mới cứng mang logo một tập đoàn công nghệ lớn ở Sài Gòn.",
-          "condition": null,
-          "group": null
+          "text": "Sau một ngày kiệt sức, Minh gặp Khánh theo tin nhắn hẹn khẩn. Trên bàn đá cẩm thạch không có rượu, chỉ có hai ly espresso nóng và một bản hợp đồng tuyển dụng mới cứng mang logo một tập đoàn công nghệ lớn ở Sài Gòn."
+        },
+        {
+          "condition": "mom_hospital_neglected == true",
+          "group": null,
+          "type": "narration",
+          "text": "Sau một ngày kiệt sức vừa từ bệnh viện trở về, Minh gặp Khánh theo tin nhắn hẹn khẩn. Trên bàn đá cẩm thạch không có rượu, chỉ có hai ly espresso nóng và một bản hợp đồng tuyển dụng mới cứng mang logo một tập đoàn công nghệ lớn ở Sài Gòn."
         },
         {
           "type": "dialogue",
@@ -4295,13 +4280,22 @@
           "group": null
         },
         {
+          "condition": "mom_hospital_neglected == false",
+          "group": null,
           "type": "dialogue",
           "speaker": "khanh_pho",
           "expression": "guarded",
           "stage": null,
-          "text": "Nhìn thực tế đi Minh. Ngoài kia trời 5 độ C, mẹ mày đau khớp *(hoặc vừa nhập viện)*, nợ 140 triệu treo lơ lửng, còn cái đám nông dân kia có chắc nuôi nổi mày sau Tết không? Một là cầm tờ này quay lại thế giới dành cho tụi mình. Hai là chết chìm cùng cái xóm Đồi đấy.",
-          "condition": null,
-          "group": null
+          "text": "Nhìn thực tế đi Minh. Ngoài kia trời 5 độ C, mẹ mày đau khớp, nợ 140 triệu treo lơ lửng, còn cái đám nông dân kia có chắc nuôi nổi mày sau Tết không? Một là cầm tờ này quay lại thế giới dành cho tụi mình. Hai là chết chìm cùng cái xóm Đồi đấy."
+        },
+        {
+          "condition": "mom_hospital_neglected == true",
+          "group": null,
+          "type": "dialogue",
+          "speaker": "khanh_pho",
+          "expression": "guarded",
+          "stage": null,
+          "text": "Nhìn thực tế đi Minh. Ngoài kia trời 5 độ C, mẹ mày vừa phải nhập viện, nợ 140 triệu treo lơ lửng, còn cái đám nông dân kia có chắc nuôi nổi mày sau Tết không? Một là cầm tờ này quay lại thế giới dành cho tụi mình. Hai là chết chìm cùng cái xóm Đồi đấy."
         },
         {
           "type": "inner_voice",
@@ -4433,7 +4427,7 @@
       "title": "Hạn Chót Trước Bàn Gỗ",
       "location": "Gian nhà chính bà Lan — 09:00 sáng hôm sau. Trời lạnh cắt da, ánh sáng xám lạnh lọt qua khung cửa gỗ chiếu lên tờ hợp đồng vay 140 triệu đặt giữa bàn.",
       "atmosphere": "Tiếng đồng hồ treo tường tích tắc chậm rãi, tiếng bước chân nặng nề đi vào sân, mùi mực bút bi và mùi dầu gió.",
-      "bg": "grocery_porch",
+      "bg": "country_kitchen",
       "mood": "dusk",
       "characters": [
         "minh",
@@ -4443,10 +4437,16 @@
       "nextType": "choice",
       "beats": [
         {
+          "condition": "mom_hospital_neglected == true",
+          "group": null,
           "type": "narration",
-          "text": "Chú Bảy cùng tay đại diện tín dụng quay lại đúng hẹn trước 23 tháng Chạp. Nếu `mom_hospital_neglected == true`, bà Lan vẫn đang nằm viện nên chỉ mình Minh đối mặt với chiếc bàn trống lạnh lẽo; ngược lại, bà Lan ngồi bên cạnh, tay đan chặt vào nhau nhưng ánh mắt nhìn sang Minh đầy tin cậy.",
-          "condition": null,
-          "group": null
+          "text": "Chú Bảy cùng tay đại diện tín dụng quay lại đúng hẹn trước 23 tháng Chạp. Bà Lan vẫn đang nằm viện nên chỉ mình Minh đối mặt với chiếc bàn gỗ trống lạnh lẽo."
+        },
+        {
+          "condition": "mom_hospital_neglected == false",
+          "group": null,
+          "type": "narration",
+          "text": "Chú Bảy cùng tay đại diện tín dụng quay lại đúng hẹn trước 23 tháng Chạp. Bà Lan ngồi bên cạnh Minh, hai bàn tay đan chặt vào nhau nhưng ánh mắt nhìn sang con trai đầy tin cậy."
         },
         {
           "type": "dialogue",
@@ -4526,13 +4526,13 @@
               "group": null
             },
             {
+              "condition": null,
+              "group": null,
               "type": "dialogue",
               "speaker": "me_lan",
               "expression": "hurt",
-              "stage": "Nhìn sấp giấy nợ được xé đi mà không hề cười nổi, khẽ hỏi",
-              "text": "Minh... con đã hứa gì với chú Bảy để có chừng này tiền ngay vậy con?\" *(Minh không dám nhìn thẳng vào mắt mẹ.)*",
-              "condition": null,
-              "group": null
+              "stage": "Minh không dám nhìn thẳng vào mắt mẹ",
+              "text": "Minh... con đã hứa gì với chú Bảy để có chừng này tiền ngay vậy con?"
             }
           ]
         },
@@ -5052,10 +5052,16 @@
           "group": "cg_1"
         },
         {
+          "condition": "mom_hospital_neglected == false && signed_land_broker_deal == false",
+          "group": "cg_1",
           "type": "narration",
-          "text": "Dưới chân dốc, Mẹ Lan cầm phích nước nóng và gói xôi đậu xanh đi chậm rãi lên đồi cùng Thảo Vy *(nếu `signed_land_broker_deal == false`)*.",
-          "condition": "mom_hospital_neglected == false",
-          "group": "cg_1"
+          "text": "Dưới chân dốc, Mẹ Lan cầm phích nước nóng và gói xôi đậu xanh đi chậm rãi lên đồi cùng Thảo Vy."
+        },
+        {
+          "condition": "mom_hospital_neglected == false && signed_land_broker_deal == true",
+          "group": "cg_1",
+          "type": "narration",
+          "text": "Dưới chân dốc, Mẹ Lan lặng lẽ cầm phích nước nóng và gói xôi đậu xanh đi chậm rãi lên đồi đón con trai."
         },
         {
           "type": "inner_voice",
@@ -5112,7 +5118,7 @@
         },
         {
           "type": "narration",
-          "text": "Trên bảng tin nhóm Zalo xã Tân Lâm lan truyền bản scan hợp đồng NDA có chữ ký của Minh kèm tin đồn *\"cựu trưởng phòng ăn 60 triệu tiền bịt miệng rồi về quê diễn vai thanh cao\"*.",
+          "text": "Trên bảng tin nhóm Zalo xã Tân Lâm lan truyền bản scan hợp đồng NDA có chữ ký của Minh kèm tin đồn \"cựu trưởng phòng ăn 60 triệu tiền bịt miệng rồi về quê diễn vai thanh cao\".",
           "condition": "(scandal_took_nda == true) && (exposed_land_scam == true)",
           "group": "cg_1"
         },
@@ -5386,13 +5392,22 @@
           "next": "ch5_03_kitchen_confession",
           "reactions": [
             {
+              "condition": "cun_muc_adopted == true",
+              "group": null,
               "type": "dialogue",
               "speaker": "minh",
               "expression": "tired",
-              "stage": "Kéo khóa ba lô cái xoẹt rất gọn. Nếu `cun_muc_adopted == true`, con chó mực lặng lẽ lùi một bước xuống bậc thềm, cúi đầu nhìn mũi giày Minh.",
-              "text": "Xin lỗi... Đường của tao có lẽ vẫn ở phía đầu bên kia đèo.",
-              "condition": null,
-              "group": null
+              "stage": "Kéo khóa ba lô cái xoẹt rất gọn. Con chó mực lặng lẽ lùi một bước xuống bậc thềm, cúi đầu nhìn mũi giày Minh.",
+              "text": "Xin lỗi... Đường của tao có lẽ vẫn ở phía đầu bên kia đèo."
+            },
+            {
+              "condition": "cun_muc_adopted == false",
+              "group": null,
+              "type": "dialogue",
+              "speaker": "minh",
+              "expression": "tired",
+              "stage": "Kéo khóa ba lô cái xoẹt rất gọn trước khoảng sân vắng lặng.",
+              "text": "Xin lỗi... Đường của tao có lẽ vẫn ở phía đầu bên kia đèo."
             }
           ]
         },
@@ -5408,13 +5423,22 @@
           "next": "ch5_03_kitchen_confession",
           "reactions": [
             {
+              "condition": "cun_muc_adopted == true",
+              "group": null,
               "type": "dialogue",
               "speaker": "minh",
-              "expression": "warm",
-              "stage": "Xếp cuốn sổ vườn và chiếc laptop ngay ngắn cạnh cửa sổ sáng. Nếu `cun_muc_adopted == true`, con chó khẽ vẫy đuôi một nhịp rồi nằm bệt xuống đúng dải nắng trước ngưỡng cửa.",
-              "text": "Ở đây ánh sáng tốt hơn văn phòng tầng mười hai nhiều.",
-              "condition": null,
-              "group": null
+              "expression": "determined",
+              "stage": "Xếp cuốn sổ vườn và chiếc laptop ngay ngắn cạnh cửa sổ sáng. Cún Mực khẽ vẫy đuôi một nhịp rồi nằm bệt xuống đúng dải nắng trước ngưỡng cửa.",
+              "text": "Ở đây ánh sáng tốt hơn văn phòng tầng mười hai nhiều."
+            },
+            {
+              "condition": "cun_muc_adopted == false",
+              "group": null,
+              "type": "dialogue",
+              "speaker": "minh",
+              "expression": "determined",
+              "stage": "Xếp cuốn sổ vườn và chiếc laptop ngay ngắn cạnh khung cửa sổ sáng.",
+              "text": "Ở đây ánh sáng tốt hơn văn phòng tầng mười hai nhiều."
             }
           ]
         },
@@ -5449,9 +5473,9 @@
       "chapter": "5 — Hồi Ký Ngã Rẽ",
       "title": "Ánh Đèn Khuya Bên Mẹ",
       "location": "27 tháng Chạp, 22:00 đêm.",
-      "atmosphere": "Tiếng củi nổ tí tách ấm áp *(hoặc tiếng máy đo nhịp tim tít tít đều đặn sau ô cửa kính phòng bệnh)*.",
-      "bg": "grocery_porch",
-      "mood": "dusk",
+      "atmosphere": "Đêm cuối năm lặng gió; dù bên bếp lửa đỏ hồng hay ngoài hành lang phòng bệnh tĩnh mịch, đây là khoảnh khắc cuối cùng để hai mẹ con đối diện sự thật.",
+      "bg": "country_kitchen",
+      "mood": "night_hearth",
       "characters": [
         "minh",
         "me_lan"
@@ -5574,7 +5598,7 @@
       "title": "Đồi Thông Chiều Hai Mươi Tám Tết",
       "location": "Bãi cỏ trống trên đỉnh đồi thông cũ ranh giới Xóm Đồi — 28 tháng Chạp, 16:00 chiều. Nơi nhìn bao quát toàn bộ thung lũng vườn chè, con đường đất đỏ và mái ngói tiệm Cô Hai dưới chân dốc.",
       "atmosphere": "Tiếng gió thông reo vi vu rất đặc trưng, tiếng xe cộ tấp nập ngoài quốc lộ xa báo hiệu dòng người về quê ăn Tết.",
-      "bg": "grocery_porch",
+      "bg": "tea_hill_rain",
       "mood": "dusk",
       "characters": [
         "minh",
@@ -5586,7 +5610,7 @@
       "beats": [
         {
           "type": "narration",
-          "text": "Trước ngày cuối cùng của năm, mọi con người từng giằng co số phận Xóm Đồi cùng hiện diện trên sườn đồi gió lộng này theo bốn kịch bản hoàn toàn khác nhau của lịch sử:",
+          "text": "Trước ngày cuối cùng của năm, mọi con người từng giằng co số phận Xóm Đồi cùng hiện diện trên sườn đồi gió lộng này.",
           "condition": null,
           "group": null
         },
@@ -5645,10 +5669,16 @@
           "group": null
         },
         {
+          "condition": "exposed_land_scam == false && signed_land_broker_deal == false && co_hai_shop_saved == false && !(coop_digital_built == true && chu_bay_hostile == false && khanh_bridge_burned == false)",
+          "group": null,
           "type": "narration",
-          "text": "Xe ủi đầu dốc đã bắt đầu san mặt bằng quanh xóm. Cô Hai lặng lẽ khóa cánh cửa gỗ tiệm tạp hóa lần cuối *(nếu `co_hai_shop_saved == false`)*; Chú Bảy gật đầu chào Minh xã giao rồi quay đi. Mảnh vườn nhà bà Lan còn lại trơ trọi giữa vành đai công trường.",
-          "condition": "exposed_land_scam == false && signed_land_broker_deal == false && !(coop_digital_built == true && chu_bay_hostile == false && khanh_bridge_burned == false)",
-          "group": null
+          "text": "Xe ủi đầu dốc đã bắt đầu san mặt bằng quanh xóm. Cô Hai lặng lẽ khóa cánh cửa gỗ tiệm tạp hóa lần cuối; Chú Bảy gật đầu chào Minh xã giao rồi quay đi. Mảnh vườn nhà bà Lan còn lại trơ trọi giữa vành đai công trường."
+        },
+        {
+          "condition": "exposed_land_scam == false && signed_land_broker_deal == false && co_hai_shop_saved == true && !(coop_digital_built == true && chu_bay_hostile == false && khanh_bridge_burned == false)",
+          "group": null,
+          "type": "narration",
+          "text": "Xe ủi đầu dốc đã bắt đầu san mặt bằng quanh khu đất ngoài mép làng. Cô Hai đứng nép dưới mái ngói tiệm tạp hóa giữ lại được từ tuần trước, ánh mắt buồn bã nhìn theo vệt bụi công trường; Chú Bảy gật đầu chào Minh xã giao rồi quay đi."
         }
       ],
       "choices": [
@@ -5723,22 +5753,22 @@
         {
           "type": "inner_voice",
           "voice": "Lý Trí Sản Phẩm",
-          "text": "(Nếu `doc_lap >= 60`)* *Không còn chạy theo chỉ số ảo nữa. Mọi hệ thống cậu dựng — hoặc từ chối dựng — trong mùa đông này đều có giá bằng chính cuộc đời thật của người thân cậu.",
-          "condition": null,
+          "text": "Không còn chạy theo chỉ số ảo nữa. Mọi hệ thống cậu dựng — hoặc từ chối dựng — trong mùa đông này đều có giá bằng chính cuộc đời thật của người thân cậu.",
+          "condition": "doc_lap >= 60",
           "group": null
         },
         {
           "type": "inner_voice",
           "voice": "Hoài Nghi Đô Thị",
-          "text": "(Nếu `tinh_than <= 35` hoặc `signed_land_broker_deal == true`)* *Cuối cùng thì cậu vẫn mang cái giá lạnh của phố quay về đây — hoặc tự nhốt mình trong bóng tối cũ ngay giữa mùi hương trầm chiều cuối năm.",
-          "condition": null,
+          "text": "Cuối cùng thì cậu vẫn mang cái giá lạnh của phố quay về đây — hoặc tự nhốt mình trong bóng tối cũ ngay giữa mùi hương trầm chiều cuối năm.",
+          "condition": "tinh_than <= 35 || signed_land_broker_deal == true",
           "group": null
         },
         {
           "type": "inner_voice",
           "voice": "Ký Ức Hiên Nhà",
-          "text": "(Nếu `gia_dinh >= 60` hoặc `cun_muc_adopted == true`)* *Nghe tiếng nước sôi trong bếp và tiếng bước chân quen ngoài ngõ đi. Hai mươi tám tuổi — lần đầu tiên cậu không còn cảm thấy mình là kẻ đi mượn chỗ đứng trên cuộc đời này nữa.",
-          "condition": null,
+          "text": "Nghe tiếng nước sôi trong bếp và tiếng bước chân quen ngoài ngõ đi. Hai mươi tám tuổi — lần đầu tiên cậu không còn cảm thấy mình là kẻ đi mượn chỗ đứng trên cuộc đời này nữa.",
+          "condition": "gia_dinh >= 60 || cun_muc_adopted == true",
           "group": null
         }
       ],
@@ -5769,8 +5799,8 @@
       "id": "ch5_06_ending_router",
       "act": 5,
       "chapter": "5 — Hồi Ký Ngã Rẽ (Engine Router)",
-      "title": "Bộ Định Tuyến 12 Kết Cục (`evaluateEnding(state)`)",
-      "location": "Node kỹ thuật thuần túy đánh giá State cuối game sau `ch5_05_tet_eve_threshold`.",
+      "title": "Hồi Kết Đang Mở Ra",
+      "location": "Ngã rẽ tổng kết hành trình tại Xóm Đồi.",
       "atmosphere": "",
       "bg": "grocery_porch",
       "mood": "dusk",
@@ -5909,10 +5939,22 @@
           "group": null
         },
         {
-          "type": "narration",
-          "text": "Ở hiên nhà cuối ngõ, Mẹ Lan mặc chiếc áo len đỏ thẫm Minh mua tặng hôm tất niên, chân bà bước đi nhẹ nhõm hẳn nhờ đều đặn thuốc men và sự chăm lo của con trai suốt mùa đông. Cuốn sổ đỏ gốc nằm bình yên trong tủ thờ, không còn giấy nợ nào kẹp dưới chân nến. (Nếu `cun_muc_adopted == true`: Cún Mực nằm duỗi dài bên thềm gạch ấm, lim dim mắt nhìn hai con người đứng trước hiên tiệm.) Cô Hai đứng ở quầy gỗ cũ vừa được bà con góp công lợp lại mái ngói mới, rót chén chè xanh tiễn khách. Ở một góc xã dưới, Chú Bảy đành lùi bước hẳn khỏi danh sách ứng cử trưởng thôn nhiệm kỳ mới, còn Khánh đã rút hết đoàn khảo sát về thành phố sau lệnh đình chỉ dự án.",
           "condition": null,
-          "group": null
+          "group": null,
+          "type": "narration",
+          "text": "Ở hiên nhà cuối ngõ, Mẹ Lan mặc chiếc áo len đỏ thẫm Minh mua tặng hôm tất niên, chân bà bước đi nhẹ nhõm hẳn nhờ đều đặn thuốc men và sự chăm lo của con trai suốt mùa đông. Cuốn sổ đỏ gốc nằm bình yên trong tủ thờ, không còn giấy nợ nào kẹp dưới chân nến."
+        },
+        {
+          "condition": "cun_muc_adopted == true",
+          "group": null,
+          "type": "narration",
+          "text": "Dưới bậc thềm gạch ấm, Cún Mực nằm duỗi dài sưởi nắng sớm, lim dim mắt nhìn hai con người đứng trước hiên tiệm."
+        },
+        {
+          "condition": null,
+          "group": null,
+          "type": "narration",
+          "text": "Cô Hai đứng ở quầy gỗ cũ vừa được bà con góp công lợp lại mái ngói mới, rót chén chè xanh tiễn khách. Ở một góc xã dưới, Chú Bảy đành lùi bước hẳn khỏi danh sách ứng cử trưởng thôn nhiệm kỳ mới, còn Khánh đã rút hết đoàn khảo sát về thành phố sau lệnh đình chỉ dự án."
         },
         {
           "type": "inner_voice",
@@ -5980,10 +6022,16 @@
           "group": null
         },
         {
-          "type": "narration",
-          "text": "Mẹ Lan giữ nguyên mảnh vườn xanh tốt ở cuối xóm; Chú Bảy và Khánh buộc phải chuyển hướng sang vùng khác khi vấp phải liên minh cộng đồng gắn kết chặt chẽ quanh tiệm Cô Hai. Còn Cún Mực *(nếu được nhận nuôi)* vẫn chạy theo Minh mỗi chiều ra đầu dốc như một phần quen thuộc của xóm nhỏ.",
           "condition": null,
-          "group": null
+          "group": null,
+          "type": "narration",
+          "text": "Mẹ Lan giữ nguyên mảnh vườn xanh tốt ở cuối xóm; Chú Bảy và Khánh buộc phải chuyển hướng sang vùng khác khi vấp phải liên minh cộng đồng gắn kết chặt chẽ quanh tiệm Cô Hai."
+        },
+        {
+          "condition": "cun_muc_adopted == true",
+          "group": null,
+          "type": "narration",
+          "text": "Còn Cún Mực vẫn chạy theo Minh mỗi chiều ra đầu dốc như một phần quen thuộc không thể thiếu của xóm nhỏ."
         },
         {
           "type": "inner_voice",
@@ -6101,10 +6149,16 @@
           "group": null
         },
         {
+          "condition": "co_hai_shop_saved == true",
+          "group": null,
           "type": "narration",
-          "text": "Đèn pha xe khách từ đỉnh đèo quét sáng rực cả ngã ba. Sau lưng Minh, Cô Hai giữ được nếp buôn bán bình lặng *(nếu cứu được sạp)*, còn Khánh và Chú Bảy vẫn tiếp tục những toan tính riêng ngoài đầu xã. Minh bước lên bậc xe, lòng mang theo nỗi day dứt dịu nhẹ của người biết rõ mình thuộc về hai thế giới.",
-          "condition": null,
-          "group": null
+          "text": "Đèn pha xe khách từ đỉnh đèo quét sáng rực cả ngã ba. Sau lưng Minh, Cô Hai giữ được nếp buôn bán bình lặng, còn Khánh và Chú Bảy vẫn tiếp tục những toan tính riêng ngoài đầu xã. Minh bước lên bậc xe, lòng mang theo nỗi day dứt dịu nhẹ của người biết rõ mình thuộc về hai thế giới."
+        },
+        {
+          "condition": "co_hai_shop_saved == false",
+          "group": null,
+          "type": "narration",
+          "text": "Đèn pha xe khách từ đỉnh đèo quét sáng rực cả ngã ba. Sau lưng Minh, khoảng sân quán cũ đầu dốc đã tắt đèn từ sớm, còn Khánh và Chú Bảy vẫn tiếp tục những toan tính riêng ngoài đầu xã. Minh bước lên bậc xe, lòng mang theo nỗi day dứt dịu nhẹ của người biết rõ mình thuộc về hai thế giới."
         },
         {
           "type": "inner_voice",
@@ -6128,7 +6182,7 @@
       "beats": [
         {
           "type": "narration",
-          "text": "Tháng Giêng năm mới đến với Xóm Đồi bằng tiếng máy ủi rì rầm suốt từ sáng sớm tới quá trưa. Trên mảnh nền tiệm tạp hóa đầu dốc của Cô Hai Hạnh ngày xưa giờ chỉ còn lại hàng rào tôn xanh dán đầy chữ quảng cáo *\"Đồi Thông Xanh Eco-Resort — Nơi Chạm Vào Thiên Nhiên\"*. Cô Hai đã dọn về ở nhờ nhà người cháu bên xã bên sau khi buộc phải nhận khoản đền bù bèo bọt vì không có ai đứng ra bảo vệ kịp thời.",
+          "text": "Tháng Giêng năm mới đến với Xóm Đồi bằng tiếng máy ủi rì rầm suốt từ sáng sớm tới quá trưa. Trên mảnh nền tiệm tạp hóa đầu dốc của Cô Hai Hạnh ngày xưa giờ chỉ còn lại hàng rào tôn xanh dán đầy chữ quảng cáo \"Đồi Thông Xanh Eco-Resort — Nơi Chạm Vào Thiên Nhiên\". Cô Hai đã dọn về ở nhờ nhà người cháu bên xã bên sau khi buộc phải nhận khoản đền bù bèo bọt vì không có ai đứng ra bảo vệ kịp thời.",
           "condition": null,
           "group": null
         },
@@ -6149,7 +6203,7 @@
         },
         {
           "type": "narration",
-          "text": "Thảo Vy đã nộp đơn xin chuyển công tác sang một huyện miền núi xa hơn sau khi 9 trên 12 hộ Tổ hợp tác kiệt quệ nguồn nước phải bán đất cho liên minh của Chú Bảy và Khánh. Ngày đi, cô chỉ gửi lại cho Minh một tin nhắn ngắn gọn: *\"Chúc anh và bác gái bình an sau bức tường nhà mình.\"*",
+          "text": "Thảo Vy đã nộp đơn xin chuyển công tác sang một huyện miền núi xa hơn sau khi 9 trên 12 hộ Tổ hợp tác kiệt quệ nguồn nước phải bán đất cho liên minh của Chú Bảy và Khánh. Ngày đi, cô chỉ gửi lại cho Minh một tin nhắn ngắn gọn: \"Chúc anh và bác gái bình an sau bức tường nhà mình.\"",
           "condition": null,
           "group": null
         },
@@ -6328,7 +6382,7 @@
         },
         {
           "type": "narration",
-          "text": "Minh đã không ký bán đất cho Khánh, cũng chẳng đủ can đảm bước chân ra Hợp tác xã giúp Thảo Vy hay đứng trước cuộc họp thôn chất vấn Chú Bảy. Mỗi khi có tiếng xe máy hay tiếng bước chân ngoài cổng, tim anh lại đập loạn lên vì sợ ai đó hỏi: *\"Dạo này đang làm gì rồi?\"*. Ngoài cửa phòng, Mẹ Lan vẫn lẳng lặng đặt khay cơm với đĩa bánh chưng rán vào đúng 12 giờ trưa rồi bước đi thật khẽ như sợ làm phiền một vị khách trọ lâu năm khó tính.",
+          "text": "Minh đã không ký bán đất cho Khánh, cũng chẳng đủ can đảm bước chân ra Hợp tác xã giúp Thảo Vy hay đứng trước cuộc họp thôn chất vấn Chú Bảy. Mỗi khi có tiếng xe máy hay tiếng bước chân ngoài cổng, tim anh lại đập loạn lên vì sợ ai đó hỏi: \"Dạo này đang làm gì rồi?\". Ngoài cửa phòng, Mẹ Lan vẫn lẳng lặng đặt khay cơm với đĩa bánh chưng rán vào đúng 12 giờ trưa rồi bước đi thật khẽ như sợ làm phiền một vị khách trọ lâu năm khó tính.",
           "condition": null,
           "group": null
         },
@@ -6484,7 +6538,7 @@
         },
         {
           "type": "narration",
-          "text": "Đó là thành quả của một màn đi trên dây cân não kéo dài suốt ba tháng. Minh không đập bàn cắt đứt mù quáng, cũng không bán rẻ sổ đỏ chạy theo tiền bẩn: tận dụng kênh kỹ thuật từ hợp đồng ban đầu với Khánh, lòng tin vững chắc với bà con sau đêm cứu sương muối và hệ thống đặt hàng QR sẵn có, anh buộc Khánh và nhóm đầu cơ phải chuyển toàn bộ đề án *\"Đồi Thông Xanh Resort\"* sang mô hình Hợp tác xã Nông trại Du lịch Trải nghiệm Cộng đồng. Dân làng giữ nguyên 100% quyền sở hữu sổ đỏ vườn chè, vườn bưởi và tiệm đầu dốc; phía doanh nghiệp đầu tư hạ tầng đường đi và đón khách thành phố theo hợp đồng chia sẻ doanh thu minh bạch.",
+          "text": "Đó là thành quả của một màn đi trên dây cân não kéo dài suốt ba tháng. Minh không đập bàn cắt đứt mù quáng, cũng không bán rẻ sổ đỏ chạy theo tiền bẩn: tận dụng kênh kỹ thuật từ hợp đồng ban đầu với Khánh, lòng tin vững chắc với bà con sau đêm cứu sương muối và hệ thống đặt hàng QR sẵn có, anh buộc Khánh và nhóm đầu cơ phải chuyển toàn bộ đề án \"Đồi Thông Xanh Resort\" sang mô hình Hợp tác xã Nông trại Du lịch Trải nghiệm Cộng đồng. Dân làng giữ nguyên 100% quyền sở hữu sổ đỏ vườn chè, vườn bưởi và tiệm đầu dốc; phía doanh nghiệp đầu tư hạ tầng đường đi và đón khách thành phố theo hợp đồng chia sẻ doanh thu minh bạch.",
           "condition": null,
           "group": null
         },

@@ -103,8 +103,9 @@
     $('vn-cast').innerHTML = castIds.map((cid) => {
       const ch = D.characters[cid];
       const isSpk = beat.speaker === cid;
+      const slotState = isSpk ? ' speaking' : (beat.speaker ? ' dim' : '');
       const expr = isSpk && beat.expression ? beat.expression : 'neutral';
-      return '<div class="vn-actor-slot' + (isSpk ? ' speaking' : '') + '">' +
+      return '<div class="vn-actor-slot' + slotState + '">' +
         Art.characterPortraitHtml(cid, expr) +
         '<span class="vn-actor-tag">' + (ch ? ch.name : cid) + '</span>' +
       '</div>';

@@ -1088,7 +1088,7 @@
       "beats": [
         {
           "type": "narration",
-          "text": "23 giờ 30 mà mắt Minh vẫn mở trừng trừng vì lệch nhịp sinh học tăng ca. Nghe tiếng ho nặng từ buồng mẹ, anh dậy rót cốc nước ấm đặt ngoài bàn ngoài để sáng mai mẹ uống. Lúc đi ngang bàn thờ cha, ánh đèn đỏ khẽ rọi xuống một góc phong bì màu hồng nhạt thò ra từ ngăn kéo tủ gỗ lim khóa hờ — chiếc chìa khóa đồng nhỏ vẫn kẹp quên dưới đế chân nến.",
+          "text": "23 giờ 30 mà mắt Minh vẫn mở trừng trừng vì lệch nhịp sinh học tăng ca. Nghe tiếng ho nặng từ buồng mẹ, anh dậy rót cốc nước ấm đặt ngoài bàn gỗ để sáng mai mẹ uống. Lúc đi ngang bàn thờ cha, ánh đèn đỏ khẽ rọi xuống một góc phong bì màu hồng nhạt thò ra từ ngăn kéo tủ gỗ lim khóa hờ — chiếc chìa khóa đồng nhỏ vẫn kẹp quên dưới đế chân nến.",
           "condition": null,
           "group": null
         },
@@ -4166,7 +4166,7 @@
         },
         {
           "type": "narration",
-          "text": "Vì suốt nhiều tuần Minh giữ khoảng cách hoặc lao vào kèo bán đất/trốn tránh trong phòng, Mẹ Lan tự gồng mình dầm sương từ 2 giờ chiều để kịp giữ lứa quả trả nợ. Lúc Minh tới nơi, bà đã ngất lịm bên gốc chè, môi tím tái và hơi thở ngắt quãng — phải gọi xe cấp cứu đưa thẳng lên bệnh viện tuyến tỉnh!",
+          "text": "Vì suốt nhiều tuần Minh giữ khoảng cách hoặc lao vào kèo bán đất hay trốn tránh trong phòng, Mẹ Lan tự gồng mình dầm sương từ 2 giờ chiều để kịp giữ lứa quả trả nợ. Lúc Minh tới nơi, bà đã ngất lịm bên gốc chè, môi tím tái và hơi thở ngắt quãng — phải gọi xe cấp cứu đưa thẳng lên bệnh viện tuyến tỉnh!",
           "condition": "gia_dinh < 35 && past_truth_confessed_mom == false",
           "group": null
         }
@@ -4952,7 +4952,7 @@
       "choices": [
         {
           "id": "ch4_08_a",
-          "label": "Dốc hết sức cùng bà con (hoặc áp dụng sổ cha / theo dấu cảnh báo của Cún Mực) giữ nhiệt trọn đêm cứu vụ Tết.",
+          "label": "Dốc hết sức cùng mọi người giữ nhiệt trọn đêm cứu vườn chè và vườn bưởi qua trận sương muối.",
           "condition": "father_journal_read == true || cun_muc_adopted == true || cong_dong >= 50",
           "statsDelta": {
             "tai_chinh": 15,
@@ -4965,13 +4965,22 @@
           "next": "ch4_09_winter_dawn_aftermath",
           "reactions": [
             {
+              "condition": "father_journal_read == true",
+              "group": null,
               "type": "dialogue",
               "speaker": "minh",
               "expression": "determined",
               "stage": "Tay lấm đầy tro trấu đen nhẻm, cổ họng rát bỏng vì khói nhưng mắt rực sáng",
-              "text": "Kéo bạt phía tây lên! Đốt thêm hai ụ trấu dọc chân dốc theo đúng ghi chép trong sổ cha — không để băng đóng lên nụ bưởi!",
-              "condition": null,
-              "group": null
+              "text": "Kéo bạt phía tây lên! Đốt thêm hai ụ trấu dọc chân dốc theo đúng ghi chép trong sổ cha — không để băng đóng lên nụ bưởi!"
+            },
+            {
+              "condition": "father_journal_read == false",
+              "group": null,
+              "type": "dialogue",
+              "speaker": "minh",
+              "expression": "determined",
+              "stage": "Tay lấm đầy tro trấu đen nhẻm, cổ họng rát bỏng vì khói nhưng mắt rực sáng",
+              "text": "Kéo bạt phía tây lên! Đốt thêm hai ụ trấu dọc chân dốc giữ tầng khói ấm — không để băng đóng lên nụ bưởi!"
             },
             {
               "type": "dialogue",
@@ -5099,7 +5108,7 @@
       "act": 5,
       "chapter": "5 — Hồi Ký Ngã Rẽ",
       "title": "Bóng Ma Từ Tháng Chín",
-      "location": "Sân nhà bà Lan / Trụ sở UBND xã Tân Lâm — 23 tháng Chạp, 10:00 sáng. Nắng hanh vàng rực rỡ kỳ lạ sau đợt rét buốt, nhưng gió vẫn buốt nơi đầu dốc.",
+      "location": "Sân nhà bà Lan và Trụ sở UBND xã Tân Lâm — 23 tháng Chạp, 10:00 sáng. Nắng hanh vàng rực rỡ kỳ lạ sau đợt rét buốt, nhưng gió vẫn buốt nơi đầu dốc.",
       "atmosphere": "Tiếng chổi tre quét sân chuẩn bị tiễn ông Công ông Táo, tiếng xe máy rì rì ngoài ngõ, mùi khói nhang trầm thoang thoảng từ nhà bên.",
       "bg": "town_hall",
       "mood": "tense_day",
@@ -5798,7 +5807,7 @@
     "ch5_06_ending_router": {
       "id": "ch5_06_ending_router",
       "act": 5,
-      "chapter": "5 — Hồi Ký Ngã Rẽ (Engine Router)",
+      "chapter": "5 — Hồi Ký Ngã Rẽ",
       "title": "Hồi Kết Đang Mở Ra",
       "location": "Ngã rẽ tổng kết hành trình tại Xóm Đồi.",
       "atmosphere": "",

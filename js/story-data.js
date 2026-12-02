@@ -50,42 +50,42 @@
   "characters": {
     "minh": {
       "id": "minh",
-      "name": "Phạm Quang Minh",
+      "name": "Minh",
       "role": "Cựu Product/Tech Lead · 28 tuổi",
       "color": "#2f6b55",
       "bio": "Rời Sài Gòn sau biến cố công ty, mang theo 65 triệu, vết thương lòng 7 năm và bản hợp đồng đầy day dứt."
     },
     "me_lan": {
       "id": "me_lan",
-      "name": "Bà Nguyễn Thị Lan",
+      "name": "Mẹ Lan",
       "role": "Mẹ của Minh · 57 tuổi",
       "color": "#a15c38",
       "bio": "Một mình giữ 6 sào vườn dốc suốt 10 năm sau khi chồng mất; giàu lòng tự trọng đến mức giấu nhẹm khoản nợ 140 triệu."
     },
     "thao_vy": {
       "id": "thao_vy",
-      "name": "Trần Thảo Vy",
+      "name": "Thảo Vy",
       "role": "Kỹ sư Khuyến nông · 28 tuổi",
       "color": "#3f7a38",
       "bio": "Bạn thuở nhỏ ở lại quê gồng gánh Tổ hợp tác nông sản sạch, sắc sảo, thực tế và ghét sự phông bạt."
     },
     "khanh_pho": {
       "id": "khanh_pho",
-      "name": "Lê Quốc Khánh",
+      "name": "Khánh",
       "role": "Bạn thân phố / Giám đốc Tăng trưởng",
       "color": "#645796",
       "bio": "Nhanh nhạy, hào nhoáng, mang dự án Đồi Thông Xanh Resort về Xóm Đồi trong lúc tự gánh khoản nợ 2 tỷ sau sụp đổ startup."
     },
     "chu_bay": {
       "id": "chu_bay",
-      "name": "Ông Bảy Hùng",
+      "name": "Chú Bảy",
       "role": "Chú họ / Trưởng thôn Xóm Đồi",
       "color": "#8c5b2b",
       "bio": "Thực dụng và khôn ngoan; vừa là đầu mối thương lái vừa đứng sau đường dây gom sổ đỏ chia hoa hồng."
     },
     "co_hai": {
       "id": "co_hai",
-      "name": "Bà Hai Hạnh",
+      "name": "Cô Hai",
       "role": "Chủ tiệm tạp hóa đầu dốc · 62 tuổi",
       "color": "#7b4e43",
       "bio": "Người giữ ký ức Xóm Đồi và cuốn sổ tay di vật của cha Minh suốt 10 năm; đang đối mặt nguy cơ giải tỏa tiệm."

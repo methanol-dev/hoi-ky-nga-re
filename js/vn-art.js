@@ -285,7 +285,7 @@
 
   const HUMAN_SPECS = {
     minh: {
-      label: 'Phạm Quang Minh',
+      label: 'Minh',
       fem: false,
       skinLight: '#f6d6b8', skinMid: '#e8bc96', skinDark: '#cc986f',
       eyeTop: '#1f1612', eyeBot: '#543b2e', brow: '#231c19',
@@ -310,7 +310,7 @@
     },
 
     me_lan: {
-      label: 'Bà Nguyễn Thị Lan',
+      label: 'Mẹ Lan',
       fem: true,
       skinLight: '#f0d4b8', skinMid: '#e1bc98', skinDark: '#c59974',
       eyeTop: '#2c201a', eyeBot: '#5c4235', brow: '#4a4542',
@@ -335,7 +335,7 @@
     },
 
     thao_vy: {
-      label: 'Trần Thảo Vy',
+      label: 'Thảo Vy',
       fem: true,
       skinLight: '#f2ccb0', skinMid: '#e3b28e', skinDark: '#c58b64',
       eyeTop: '#261813', eyeBot: '#5c3c2e', brow: '#261a16',
@@ -364,7 +364,7 @@
     },
 
     khanh_pho: {
-      label: 'Lê Quốc Khánh',
+      label: 'Khánh',
       fem: false,
       skinLight: '#f6d4b5', skinMid: '#e8bc96', skinDark: '#c9946c',
       eyeTop: '#16141d', eyeBot: '#463f5c', brow: '#18161f',
@@ -391,7 +391,7 @@
     },
 
     chu_bay: {
-      label: 'Ông Bảy Hùng',
+      label: 'Chú Bảy',
       fem: false,
       skinLight: '#e3b891', skinMid: '#cf9b71', skinDark: '#ae7950',
       eyeTop: '#211914', eyeBot: '#4f3a2c', brow: '#3a3532',
@@ -418,7 +418,7 @@
     },
 
     co_hai: {
-      label: 'Bà Hai Hạnh',
+      label: 'Cô Hai',
       fem: true,
       skinLight: '#f1cfb2', skinMid: '#e0b592', skinDark: '#bf8e68',
       eyeTop: '#261d19', eyeBot: '#574036', brow: '#4a4340',

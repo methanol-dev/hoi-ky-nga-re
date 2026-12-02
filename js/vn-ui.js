@@ -82,10 +82,20 @@
 
     const bgKey = ending ? ending.bg : (nd ? nd.bg : 'misty_road');
     const moodKey = ending ? ending.mood : (nd ? nd.mood : 'mist');
-    const nextSceneKey = bgKey + ':' + moodKey;
+    const sceneArtKey = ending ? (ending.sceneArt || '') : (nd ? (nd.sceneArt || '') : '');
+    const isCgScene = Art && typeof Art.hasSceneArt === 'function' ? Art.hasSceneArt(sceneArtKey) : false;
+
+    const stageHost = $('vn-stage');
+    if (stageHost) {
+      stageHost.classList.toggle('is-cg-scene', isCgScene);
+      stageHost.setAttribute('data-mood', moodKey);
+      stageHost.setAttribute('data-bg', bgKey);
+    }
+
+    const nextSceneKey = bgKey + ':' + moodKey + ':' + sceneArtKey;
     if (nextSceneKey !== lastSceneKey) {
       lastSceneKey = nextSceneKey;
-      $('vn-bg-layer').innerHTML = Art.sceneLayerHtml(bgKey, moodKey);
+      $('vn-bg-layer').innerHTML = Art.sceneLayerHtml(bgKey, moodKey, sceneArtKey);
       if (Art && typeof Art.setAtmosphereMood === 'function') Art.setAtmosphereMood(moodKey);
       if (Audio && typeof Audio.setSceneMood === 'function') Audio.setSceneMood(moodKey);
     }
@@ -99,22 +109,37 @@
       ? (ending.groupLabel || ending.summary)
       : (nd.atmosphere || '');
 
-    // Character cast spotlight
-    const castIds = ending
-      ? (beat.speaker ? ['minh', beat.speaker].filter((v, i, a) => a.indexOf(v) === i) : ['minh'])
-      : (nd.characters || ['minh']).slice(0, 3);
-    if (beat.speaker && !castIds.includes(beat.speaker)) castIds.push(beat.speaker);
+    // Character cast spotlight (hidden on Scene-Integrated CGs so characters in painting shine cleanly)
+    const castHost = $('vn-cast');
+    if (isCgScene) {
+      castHost.className = 'vn-cast is-cg-hidden';
+      castHost.innerHTML = '';
+    } else {
+      const castIds = ending
+        ? (beat.speaker ? ['minh', beat.speaker].filter((v, i, a) => a.indexOf(v) === i) : ['minh'])
+        : (nd.characters || ['minh']).slice(0, 3);
+      if (beat.speaker && !castIds.includes(beat.speaker)) castIds.push(beat.speaker);
 
-    $('vn-cast').innerHTML = castIds.map((cid) => {
-      const ch = D.characters[cid];
-      const isSpk = beat.speaker === cid;
-      const slotState = isSpk ? ' speaking' : (beat.speaker ? ' dim' : '');
-      const expr = isSpk && beat.expression ? beat.expression : 'neutral';
-      return '<div class="vn-actor-slot' + slotState + '">' +
-        Art.characterPortraitHtml(cid, expr) +
-        '<span class="vn-actor-tag">' + (ch ? ch.name : cid) + '</span>' +
-      '</div>';
-    }).join('');
+      const blocking = Art && typeof Art.sceneBlocking === 'function'
+        ? Art.sceneBlocking(bgKey, castIds, beat.speaker)
+        : {
+            layoutClass: 'vn-cast',
+            slots: castIds.map((cid) => ({ id: cid, posClass: 'pos-center', depthClass: 'depth-mid', isSpk: beat.speaker === cid }))
+          };
+
+      castHost.className = blocking.layoutClass;
+      castHost.innerHTML = blocking.slots.map((slot) => {
+        const cid = slot.id;
+        const ch = D.characters[cid];
+        const isSpk = !!slot.isSpk;
+        const slotState = isSpk ? ' speaking' : (beat.speaker ? ' dim' : '');
+        const expr = isSpk && beat.expression ? beat.expression : 'neutral';
+        return '<div class="vn-actor-slot ' + slot.posClass + ' ' + slot.depthClass + slotState + '" data-char="' + cid + '">' +
+          Art.characterPortraitHtml(cid, expr, moodKey) +
+          '<span class="vn-actor-tag">' + (ch ? ch.name : cid) + '</span>' +
+        '</div>';
+      }).join('');
+    }
 
     // Speaker row
     const spkRow = $('vn-speaker-row');

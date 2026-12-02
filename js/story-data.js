@@ -172,6 +172,7 @@
       "atmosphere": "Tiếng máy xe khách giường nằm gầm lên rồi xa dần về phía đèo. Tiếng dế tàn cuối thu, mùi khói bếp củi thoang thoảng từ nhà nào thức sớm nấu cám, hòa với vị đất đỏ ẩm lạnh.",
       "bg": "misty_road",
       "mood": "dawn_mist",
+      "sceneArt": "sc_ch1_bus_dawn",
       "characters": [
         "minh"
       ],
@@ -316,6 +317,7 @@
       "atmosphere": "Tiếng gà gáy muộn sau rặng tre, tiếng nước nhỏ giọt từ máng tôn, xen với tiếng chuông cuộc gọi Zalo rung dồn dập trên bàn gỗ.",
       "bg": "country_kitchen",
       "mood": "warm_hearth",
+      "sceneArt": "sc_ch1_porch_laptop",
       "characters": [
         "minh",
         "khanh_pho"
@@ -676,6 +678,7 @@
       "atmosphere": "Tiếng radio cũ phát bản tin nông nghiệp rè rè, mùi nước mắm chắt, kẹo lạc, dầu hỏa và hương trà xanh mới hãm.",
       "bg": "grocery_porch",
       "mood": "dusk",
+      "sceneArt": "sc_ch1_grocery_cohai",
       "characters": [
         "minh",
         "co_hai"
@@ -1262,6 +1265,7 @@
       "atmosphere": "Tiếng đồng hồ quả lắc tích tắc nặng nề, xen lẫn tiếng ho khan đứt quãng vọng ra từ phòng ngủ của bà Lan bên vách ngăn mỏng.",
       "bg": "country_kitchen",
       "mood": "night_hearth",
+      "sceneArt": "sc_ch1_porch_laptop",
       "characters": [
         "minh",
         "me_lan"
@@ -2525,6 +2529,7 @@
       "atmosphere": "Tiếng mưa gõ đều trên tàu lá chuối sau nhà, tiếng ấm đất sôi lách tách trên bếp than tổ ong nhỏ, mùi trà cổ thụ và mùi giấy cũ lâu năm.",
       "bg": "country_kitchen",
       "mood": "warm_hearth",
+      "sceneArt": "sc_ch1_grocery_cohai",
       "characters": [
         "minh",
         "co_hai"
@@ -3795,6 +3800,7 @@
       "atmosphere": "Tiếng mưa gõ đều đặn đến phát điên trên mái tôn, tiếng thìa chạm bát nhẹ ngoài cửa phòng khi Mẹ Lan đặt khay cơm rồi lẳng lặng bước đi.",
       "bg": "country_kitchen",
       "mood": "night_hearth",
+      "sceneArt": "sc_ch1_porch_laptop",
       "characters": [
         "minh",
         "me_lan"

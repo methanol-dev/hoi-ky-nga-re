@@ -993,6 +993,7 @@
       "location": "Sân nhà Chú Bảy — 18:15 tối. Ngôi nhà mái thái khang trang nhất xóm Đồi, đèn tuýp sáng trưng rọi xuống chiếc bàn đá hoa cương ngoài hiên.",
       "atmosphere": "Tiếng thời sự tivi vọng ra từ phòng khách, mùi thuốc lá thơm đắt tiền quyện với hương trà móc câu đậm chát.",
       "bg": "tea_hill_rain",
+      "sceneArt": "sc_ch1_chubay_tea",
       "mood": "mist",
       "characters": [
         "minh",
@@ -1158,6 +1159,7 @@
       "location": "Hiên sau nhà bà Lan, giáp ranh mảnh đất bỏ hoang nhà ông Tư cũ — 20:00 tối. Trời tối đen, chỉ có ngọn đèn sợi đốt vàng đục hắt ra từ cửa bếp.",
       "atmosphere": "Tiếng gió thổi lùa qua hàng râm bụt rậm rạp, tiếng ếch nhái râm ran sau trận mưa cũ, mùi tro bếp nguội.",
       "bg": "country_kitchen",
+      "sceneArt": "sc_ch1_cun_muc_fence",
       "mood": "warm_hearth",
       "characters": [
         "minh",
@@ -1494,6 +1496,7 @@
       "location": "Đường mòn rìa vườn chè và hàng rào thép ngăn lô đất bỏ hoang nhà ông Tư cũ — 19:20 tối. Sương đêm bắt đầu sà xuống thấp ngang tầm ngực.",
       "atmosphere": "Tiếng lá keo xào xạc trong gió lạnh, tiếng côn trùng rả rích, xen lẫn tiếng cành khô gãy khẽ phía bên kia bờ mương.",
       "bg": "misty_road",
+      "sceneArt": "sc_ch1_cun_muc_fence",
       "mood": "night",
       "characters": [
         "minh",

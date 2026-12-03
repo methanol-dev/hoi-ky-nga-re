@@ -29,7 +29,9 @@
     sc_ch1_porch_laptop: 'assets/scenes/sc_ch1_porch_laptop.jpg',
     sc_ch1_kitchen_lunch: 'assets/scenes/sc_ch1_kitchen_lunch.jpg',
     sc_ch1_grocery_cohai: 'assets/scenes/sc_ch1_grocery_cohai.jpg',
-    sc_ch1_road_vy: 'assets/scenes/sc_ch1_road_vy.jpg'
+    sc_ch1_road_vy: 'assets/scenes/sc_ch1_road_vy.jpg',
+    sc_ch1_chubay_tea: 'assets/scenes/sc_ch1_chubay_tea.jpg',
+    sc_ch1_cun_muc_fence: 'assets/scenes/sc_ch1_cun_muc_fence.jpg'
   };
 
   const PHOTO_GRADE_MAP = {

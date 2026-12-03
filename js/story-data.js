@@ -1366,6 +1366,7 @@
       "location": "Bộ phận Một cửa và Phòng Lưu trữ Địa chính huyện — 15:45 chiều. Dãy ghế chờ bằng nhựa xanh nhạt kê dọc hành lang ốp gạch men cũ còn ẩm hơi mưa.",
       "atmosphere": "Tiếng máy in kim kêu cành cạch trong phòng văn thư, tiếng quạt thông gió ù đều, mùi giấy hồ sơ lưu trữ ngả vàng quyện với mùi mực dấu đỏ.",
       "bg": "town_hall",
+      "sceneArt": "sc_ch1_district_archive",
       "mood": "tense_day",
       "characters": [
         "minh"
@@ -1628,6 +1629,7 @@
       "location": "Sườn vườn dốc 6 sào chè & bưởi sau nhà — 06:00 sáng. Sương muối đầu mùa phủ trắng mép lá, đất sườn dốc trơn trượt sau sương đêm.",
       "atmosphere": "Tiếng kéo cắt cành tách tách, tiếng chim sâu gọi bầy trong tán bưởi, mùi nhựa cây hăng hắc lẫn mùi mồ hôi lạnh.",
       "bg": "frost_bridge",
+      "sceneArt": "sc_ch2_dawn_orchard",
       "mood": "frost_night",
       "characters": [
         "minh",

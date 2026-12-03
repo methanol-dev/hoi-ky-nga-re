@@ -31,7 +31,9 @@
     sc_ch1_grocery_cohai: 'assets/scenes/sc_ch1_grocery_cohai.jpg',
     sc_ch1_road_vy: 'assets/scenes/sc_ch1_road_vy.jpg',
     sc_ch1_chubay_tea: 'assets/scenes/sc_ch1_chubay_tea.jpg',
-    sc_ch1_cun_muc_fence: 'assets/scenes/sc_ch1_cun_muc_fence.jpg'
+    sc_ch1_cun_muc_fence: 'assets/scenes/sc_ch1_cun_muc_fence.jpg',
+    sc_ch1_district_archive: 'assets/scenes/sc_ch1_district_archive.jpg',
+    sc_ch2_dawn_orchard: 'assets/scenes/sc_ch2_dawn_orchard.jpg'
   };
 
   const PHOTO_GRADE_MAP = {

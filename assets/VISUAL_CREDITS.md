@@ -22,6 +22,8 @@ Tài nguyên hình ảnh nền (`story-edition/assets/`) và hệ thống đồ 
 - `scenes/sc_ch1_road_vy.jpg`: Tranh CG minh họa Minh gặp lại Thảo Vy bên xe máy trên con đường đất đỏ (`ch1_05_old_road_encounter_vy`) — tài nguyên gốc của dự án.
 - `scenes/sc_ch1_chubay_tea.jpg`: Tranh CG minh họa Minh uống trà tối cùng Chú Bảy ngoài hiên bàn đá (`ch1_06_chu_bay_tea_probe`) — tài nguyên gốc của dự án.
 - `scenes/sc_ch1_cun_muc_fence.jpg`: Tranh CG minh họa Minh cho Cún Mực ăn cơm nguội bên hàng rào râm bụt (`ch1_07_porch_dusk_dog`, `ch1_10_midnight_yard_patrol`) — tài nguyên gốc của dự án.
+- `scenes/sc_ch1_district_archive.jpg`: Tranh CG minh họa Minh tra cứu sổ địa chính bên cửa sổ mưa phòng lưu trữ huyện (`ch1_09_district_land_archive`) — tài nguyên gốc của dự án.
+- `scenes/sc_ch2_dawn_orchard.jpg`: Tranh CG minh họa Minh và Mẹ Lan thu hoạch bưởi sớm sương giá trên sườn vườn đất đỏ (`ch2_01_cold_dawn_orchard`) — tài nguyên gốc của dự án.
 
 ## 3. Đồ họa lập trình (`js/vn-art.js`)
 

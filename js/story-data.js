@@ -1790,6 +1790,7 @@
       "location": "Hiên nhà & đầu ngõ bà Lan — 10:30 sáng. Nắng hanh yếu ớt xuyên qua giàn gấc khô trước sân.",
       "atmosphere": "Tiếng xe máy côn gầm nhẹ dừng ngay cổng sắt, tiếng chó sủa vọng từ nhà bên.",
       "bg": "country_kitchen",
+      "sceneArt": "sc_ch2_loan_porch",
       "mood": "warm_hearth",
       "characters": [
         "minh",
@@ -1983,6 +1984,7 @@
       "location": "Bãi tập kết nông sản đầu xã Tân Lâm — 14:00 chiều. Bốn chiếc xe tải nhỏ đỗ sát nhau, sọt nhựa bưởi và bao chè xếp ngổn ngang trên nền xi măng ẩm.",
       "atmosphere": "Tiếng máy còi xe inh ỏi, tiếng mặc cả ồn ào xen lẫn tiếng thở dài của mấy bác nông dân lớn tuổi. Mùi bưởi dập lẫn mùi dầu diesel khét nồng.",
       "bg": "grocery_porch",
+      "sceneArt": "sc_ch2_market_weigh",
       "mood": "dusk",
       "characters": [
         "minh",
@@ -6094,6 +6096,7 @@
       "location": "Gian nhà chính bà Lan — 09:00 sáng hôm sau. Trời lạnh cắt da, ánh sáng xám lạnh lọt qua khung cửa gỗ chiếu lên tờ hợp đồng vay 140 triệu đặt giữa bàn.",
       "atmosphere": "Tiếng đồng hồ treo tường tích tắc chậm rãi, tiếng bước chân nặng nề đi vào sân, mùi mực bút bi và mùi dầu gió.",
       "bg": "country_kitchen",
+      "sceneArt": "sc_ch2_loan_porch",
       "mood": "dusk",
       "characters": [
         "minh",

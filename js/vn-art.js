@@ -33,7 +33,9 @@
     sc_ch1_chubay_tea: 'assets/scenes/sc_ch1_chubay_tea.jpg',
     sc_ch1_cun_muc_fence: 'assets/scenes/sc_ch1_cun_muc_fence.jpg',
     sc_ch1_district_archive: 'assets/scenes/sc_ch1_district_archive.jpg',
-    sc_ch2_dawn_orchard: 'assets/scenes/sc_ch2_dawn_orchard.jpg'
+    sc_ch2_dawn_orchard: 'assets/scenes/sc_ch2_dawn_orchard.jpg',
+    sc_ch2_loan_porch: 'assets/scenes/sc_ch2_loan_porch.jpg',
+    sc_ch2_market_weigh: 'assets/scenes/sc_ch2_market_weigh.jpg'
   };
 
   const PHOTO_GRADE_MAP = {

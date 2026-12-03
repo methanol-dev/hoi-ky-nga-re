@@ -667,7 +667,8 @@
           ]
         }
       ],
-      "endingRoutes": null
+      "endingRoutes": null,
+      "sceneArt": "sc_ch1_kitchen_lunch"
     },
     "ch1_04_slope_grocery_rumors": {
       "id": "ch1_04_slope_grocery_rumors",
@@ -981,7 +982,8 @@
           ]
         }
       ],
-      "endingRoutes": null
+      "endingRoutes": null,
+      "sceneArt": "sc_ch1_road_vy"
     },
     "ch1_06_chu_bay_tea_probe": {
       "id": "ch1_06_chu_bay_tea_probe",

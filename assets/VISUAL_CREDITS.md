@@ -17,7 +17,9 @@ Tài nguyên hình ảnh nền (`story-edition/assets/`) và hệ thống đồ 
 - `bg_grocery_porch.jpg`: Minh họa hiên tiệm tạp hóa Cô Hai (`grocery_porch`) — tài nguyên gốc của dự án.
 - `scenes/sc_ch1_bus_dawn.jpg`: Tranh CG minh họa cảnh Minh đứng dưới đèn đường sương sớm (`ch1_01_night_bus_arrival`) — tài nguyên gốc của dự án.
 - `scenes/sc_ch1_porch_laptop.jpg`: Tranh CG minh họa cảnh Minh ngồi trước laptop bên hiên/phòng cũ (`ch1_02_laptop_and_nda`, `ch1_08_altar_drawer_cliffhanger`, `ch3_03_locked_room_drift`) — tài nguyên gốc của dự án.
-- `scenes/sc_ch1_grocery_cohai.jpg`: Tranh CG minh họa tiệm tạp hóa Cô Hai Hạnh trò chuyện cùng Minh (`ch1_04_slope_grocery_rumors`, `ch2_06_co_hai_veranda`) — tài nguyên gốc của dự án.
+- `scenes/sc_ch1_kitchen_lunch.jpg`: Tranh CG minh họa bữa cơm trưa giữa Mẹ Lan và Minh bên bếp củi (`ch1_03_awkward_lunch`) — tài nguyên gốc của dự án.
+- `scenes/sc_ch1_grocery_cohai.jpg`: Tranh CG minh họa tiệm tạp hóa Cô Hai trò chuyện cùng Minh (`ch1_04_slope_grocery_rumors`, `ch2_06_co_hai_veranda`) — tài nguyên gốc của dự án.
+- `scenes/sc_ch1_road_vy.jpg`: Tranh CG minh họa Minh gặp lại Thảo Vy bên xe máy trên con đường đất đỏ (`ch1_05_old_road_encounter_vy`) — tài nguyên gốc của dự án.
 
 ## 3. Đồ họa lập trình (`js/vn-art.js`)
 

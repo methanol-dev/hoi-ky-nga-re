@@ -2153,6 +2153,7 @@
       "location": "Rặng tre cuối vườn nhà bà Lan — 07:00 sáng hôm sau. Sương mù giăng ngang tầm ngực, giọt nước đọng nặng trên đầu lá tre rơi lộp bộp xuống đất.",
       "atmosphere": "Không gian yên ắng tuyệt đối của sớm mùa đông vùng đồi; tiếng lá tre cọ vào nhau kẽo kẹt, mùi đất ẩm tinh khiết.",
       "bg": "tea_hill_rain",
+      "sceneArt": "sc_ch2_bamboo_dog",
       "mood": "mist",
       "characters": [
         "minh",
@@ -3647,6 +3648,7 @@
       "location": "Bờ rào sau vườn nhà bà Lan — 16:00 chiều. Mưa bấc kéo về bất chợt, gió quất từng hạt lạnh buốt vào vách ván chuồng củi.",
       "atmosphere": "Tiếng máy phát điện chạy thử ngoài đầu dốc vọng vào, tiếng mưa đổ rào rào trên mái ngói cũ và lá chè, mùi bùn ướt lạnh.",
       "bg": "tea_hill_rain",
+      "sceneArt": "sc_ch2_bamboo_dog",
       "mood": "rain",
       "characters": [
         "minh",

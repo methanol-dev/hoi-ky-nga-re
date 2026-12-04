@@ -26,6 +26,7 @@ Tài nguyên hình ảnh nền (`story-edition/assets/`) và hệ thống đồ 
 - `scenes/sc_ch2_dawn_orchard.jpg`: Tranh CG minh họa Minh và Mẹ Lan thu hoạch bưởi sớm sương giá trên sườn vườn đất đỏ (`ch2_01_cold_dawn_orchard`) — tài nguyên gốc của dự án.
 - `scenes/sc_ch2_loan_porch.jpg`: Tranh CG minh họa Chú Bảy đập tờ giấy nợ trước hiên nhà Mẹ Lan và Minh (`ch2_02_hidden_loan_papers`, `ch4_05_debt_deadline`) — tài nguyên gốc của dự án.
 - `scenes/sc_ch2_market_weigh.jpg`: Tranh CG minh họa Thảo Vy và Minh đối chất Chú Bảy tại bàn cân nông sản đầu xã (`ch2_03_middleman_price_cut`) — tài nguyên gốc của dự án.
+- `scenes/sc_ch2_bamboo_dog.jpg`: Tranh CG minh họa Minh kiên nhẫn dỗ Cún Mực ăn cạnh rặng tre và mái hiên củi trong mưa sương (`ch2_04_bamboo_mist_dog`, `ch3_02_stray_shelter_rain`) — tài nguyên gốc của dự án.
 
 ## 3. Đồ họa lập trình (`js/vn-art.js`)
 

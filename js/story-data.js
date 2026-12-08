@@ -2314,6 +2314,7 @@
       "location": "Bên trong Trạm Khuyến nông xã Tân Lâm — 15:30 chiều. Căn phòng nhỏ quét vôi vàng bong tróc, kệ sắt xếp đầy lọ mẫu đất, bản đồ thổ nhưỡng xã dán tường và một chiếc máy tính bàn cũ chạy ì ạch.",
       "atmosphere": "Tiếng quạt trần quay lọc xọc dù trời lạnh, tiếng giấy lật sột soạt, mùi sách cũ và thuốc thử đất chua.",
       "bg": "country_kitchen",
+      "sceneArt": "sc_ch2_station_coop",
       "mood": "night_hearth",
       "characters": [
         "minh",
@@ -2752,6 +2753,7 @@
       "location": "Gian bếp củi nhà bà Lan — 21:00 tối. Mưa đầu đông nặng hạt gõ rào rào lên mái tôn.",
       "atmosphere": "Tiếng lửa củi nổ lép bép trong bếp kiềng, mùi khói củi ẩm nồng ấm, mùi dầu gió xanh thoa khớp gối.",
       "bg": "country_kitchen",
+      "sceneArt": "sc_ch2_kitchen_fire",
       "mood": "warm_hearth",
       "characters": [
         "minh",
@@ -3060,6 +3062,7 @@
       "location": "Gian bếp củi nhà bà Lan — 22:30 đêm cho tới 03:30 rạng sáng. Chiếc chảo gang dày đặt trên bếp kiềng tỏa hơi nóng hầm hập xua tan cái lạnh đầu đông.",
       "atmosphere": "Tiếng lá chè xào xạc va vào thành chảo gang, mùi nhựa trà tươi chuyển dần sang hương cốm non thơm ngát cả góc sân sau.",
       "bg": "country_kitchen",
+      "sceneArt": "sc_ch2_kitchen_fire",
       "mood": "night_hearth",
       "characters": [
         "minh",
@@ -4509,6 +4512,7 @@
       "location": "Trạm Khuyến nông xã Tân Lâm — 14:00 chiều. Bàn làm việc dài phủ kín bao bì mẫu, cân điện tử và chiếc laptop của Minh nối mạng bằng cục phát 4G chập chờn.",
       "atmosphere": "Tiếng gõ phím lách cách liên tục, tiếng máy in nhiệt rè rè nhả từng tem nhãn giấy, mùi trà sao khô thơm nức và mùi cà phê đen đặc.",
       "bg": "town_hall",
+      "sceneArt": "sc_ch2_station_coop",
       "mood": "tense_day",
       "characters": [
         "minh",
@@ -7617,6 +7621,7 @@
       "location": "27 tháng Chạp, 22:00 đêm.",
       "atmosphere": "Đêm cuối năm lặng gió; dù bên bếp lửa đỏ hồng hay ngoài hành lang phòng bệnh tĩnh mịch, đây là khoảnh khắc cuối cùng để hai mẹ con đối diện sự thật.",
       "bg": "country_kitchen",
+      "sceneArt": "sc_ch2_kitchen_fire",
       "mood": "night_hearth",
       "characters": [
         "minh",

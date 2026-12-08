@@ -36,7 +36,9 @@
     sc_ch2_dawn_orchard: 'assets/scenes/sc_ch2_dawn_orchard.jpg',
     sc_ch2_loan_porch: 'assets/scenes/sc_ch2_loan_porch.jpg',
     sc_ch2_market_weigh: 'assets/scenes/sc_ch2_market_weigh.jpg',
-    sc_ch2_bamboo_dog: 'assets/scenes/sc_ch2_bamboo_dog.jpg'
+    sc_ch2_bamboo_dog: 'assets/scenes/sc_ch2_bamboo_dog.jpg',
+    sc_ch2_station_coop: 'assets/scenes/sc_ch2_station_coop.jpg',
+    sc_ch2_kitchen_fire: 'assets/scenes/sc_ch2_kitchen_fire.jpg'
   };
 
   const PHOTO_GRADE_MAP = {

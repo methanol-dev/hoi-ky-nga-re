@@ -1,6 +1,6 @@
 # Bỏ Phố Về Quê: Hồi Ký Ngã Rẽ
 
-![Bỏ Phố Về Quê: Hồi Ký Ngã Rẽ — Visual Novel Việt Nam 12 Kết Thúc](assets/og-cover.jpg)
+![Bỏ Phố Về Quê: Hồi Ký Ngã Rẽ — Visual Novel Việt Nam 18 Kết Thúc](assets/og-cover.jpg)
 
 > **Chơi ngay trực tiếp trên trình duyệt (miễn phí, không cần cài đặt):**  
 > 👉 **[https://bophoveque.methanol.io.vn/](https://bophoveque.methanol.io.vn/)**
@@ -52,6 +52,7 @@ hoi-ky-nga-re/
 └── assets/
     ├── og-cover.jpg       # Ảnh bìa chia sẻ mạng xã hội (1200×630)
     ├── bg_*.jpg           # 6 bối cảnh Xóm Đồi
+    ├── scenes/            # 14 cảnh minh họa CG (Chương 1–2)
     ├── icon-192.png       # Biểu tượng PWA 192×192
     ├── icon-512.png       # Biểu tượng PWA 512×512
     ├── VISUAL_CREDITS.md  # Nguồn & giấy phép hình ảnh

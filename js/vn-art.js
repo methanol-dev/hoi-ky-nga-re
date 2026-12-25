@@ -15,30 +15,32 @@
     determined: 'Kiên quyết'
   };
 
+  const ASSET_VER = '?v=20261226a';
+
   const SCENE_FILES = {
-    misty_road: 'assets/bg_misty_road.jpg',
-    country_kitchen: 'assets/bg_country_kitchen.jpg',
-    grocery_porch: 'assets/bg_grocery_porch.jpg',
-    tea_hill_rain: 'assets/bg_tea_hill_rain.jpg',
-    frost_bridge: 'assets/bg_frost_bridge.jpg',
-    town_hall: 'assets/bg_town_hall.jpg'
+    misty_road: 'assets/bg_misty_road.jpg' + ASSET_VER,
+    country_kitchen: 'assets/bg_country_kitchen.jpg' + ASSET_VER,
+    grocery_porch: 'assets/bg_grocery_porch.jpg' + ASSET_VER,
+    tea_hill_rain: 'assets/bg_tea_hill_rain.jpg' + ASSET_VER,
+    frost_bridge: 'assets/bg_frost_bridge.jpg' + ASSET_VER,
+    town_hall: 'assets/bg_town_hall.jpg' + ASSET_VER
   };
 
   const SCENE_ART_FILES = {
-    sc_ch1_bus_dawn: 'assets/scenes/sc_ch1_bus_dawn.jpg',
-    sc_ch1_porch_laptop: 'assets/scenes/sc_ch1_porch_laptop.jpg',
-    sc_ch1_kitchen_lunch: 'assets/scenes/sc_ch1_kitchen_lunch.jpg',
-    sc_ch1_grocery_cohai: 'assets/scenes/sc_ch1_grocery_cohai.jpg',
-    sc_ch1_road_vy: 'assets/scenes/sc_ch1_road_vy.jpg',
-    sc_ch1_chubay_tea: 'assets/scenes/sc_ch1_chubay_tea.jpg',
-    sc_ch1_cun_muc_fence: 'assets/scenes/sc_ch1_cun_muc_fence.jpg',
-    sc_ch1_district_archive: 'assets/scenes/sc_ch1_district_archive.jpg',
-    sc_ch2_dawn_orchard: 'assets/scenes/sc_ch2_dawn_orchard.jpg',
-    sc_ch2_loan_porch: 'assets/scenes/sc_ch2_loan_porch.jpg',
-    sc_ch2_market_weigh: 'assets/scenes/sc_ch2_market_weigh.jpg',
-    sc_ch2_bamboo_dog: 'assets/scenes/sc_ch2_bamboo_dog.jpg',
-    sc_ch2_station_coop: 'assets/scenes/sc_ch2_station_coop.jpg',
-    sc_ch2_kitchen_fire: 'assets/scenes/sc_ch2_kitchen_fire.jpg'
+    sc_ch1_bus_dawn: 'assets/scenes/sc_ch1_bus_dawn.jpg' + ASSET_VER,
+    sc_ch1_porch_laptop: 'assets/scenes/sc_ch1_porch_laptop.jpg' + ASSET_VER,
+    sc_ch1_kitchen_lunch: 'assets/scenes/sc_ch1_kitchen_lunch.jpg' + ASSET_VER,
+    sc_ch1_grocery_cohai: 'assets/scenes/sc_ch1_grocery_cohai.jpg' + ASSET_VER,
+    sc_ch1_road_vy: 'assets/scenes/sc_ch1_road_vy.jpg' + ASSET_VER,
+    sc_ch1_chubay_tea: 'assets/scenes/sc_ch1_chubay_tea.jpg' + ASSET_VER,
+    sc_ch1_cun_muc_fence: 'assets/scenes/sc_ch1_cun_muc_fence.jpg' + ASSET_VER,
+    sc_ch1_district_archive: 'assets/scenes/sc_ch1_district_archive.jpg' + ASSET_VER,
+    sc_ch2_dawn_orchard: 'assets/scenes/sc_ch2_dawn_orchard.jpg' + ASSET_VER,
+    sc_ch2_loan_porch: 'assets/scenes/sc_ch2_loan_porch.jpg' + ASSET_VER,
+    sc_ch2_market_weigh: 'assets/scenes/sc_ch2_market_weigh.jpg' + ASSET_VER,
+    sc_ch2_bamboo_dog: 'assets/scenes/sc_ch2_bamboo_dog.jpg' + ASSET_VER,
+    sc_ch2_station_coop: 'assets/scenes/sc_ch2_station_coop.jpg' + ASSET_VER,
+    sc_ch2_kitchen_fire: 'assets/scenes/sc_ch2_kitchen_fire.jpg' + ASSET_VER
   };
 
   const PHOTO_GRADE_MAP = {
@@ -74,6 +76,17 @@
     night: { rim: '#93c5fd', rimOp: 0.46, tint: '#0f172a', tintOp: 0.22, shade: '#050811', shadeOp: 0.32, x: 0.9, y: 0 },
     hospital: { rim: '#e0f2fe', rimOp: 0.48, tint: '#38bdf8', tintOp: 0.1, shade: '#0f172a', shadeOp: 0.16, x: 0.5, y: 0 }
   };
+
+  let portraitUidSeq = 0;
+
+  function escAttr(val) {
+    return String(val == null ? '' : val)
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;')
+      .replace(/'/g, '&#39;');
+  }
 
   function normExpr(expr) {
     return EXPRESSIONS.includes(expr) ? expr : 'neutral';
@@ -273,7 +286,7 @@
   function cunMucPortrait(expr, mood) {
     const e = normExpr(expr);
     const m = normMood(mood);
-    const uid = 'cun_muc_' + e + '_' + m;
+    const uid = 'cun_muc_' + e + '_' + m + '_' + (++portraitUidSeq);
     const ml = MOOD_LIGHTING[m];
     const mfx = moodSilhouetteFx(uid, m, m === 'rain');
 
@@ -371,7 +384,7 @@
 
   const HUMAN_SPECS = {
     minh: {
-      label: 'Phạm Quang Minh',
+      label: 'Minh',
       fem: false,
       skinLight: '#f6d6b8', skinMid: '#e8bc96', skinDark: '#cc986f',
       eyeTop: '#1f1612', eyeBot: '#543b2e', brow: '#231c19',
@@ -406,7 +419,7 @@
     },
 
     me_lan: {
-      label: 'Bà Nguyễn Thị Lan',
+      label: 'Mẹ Lan',
       fem: true,
       skinLight: '#f0d4b8', skinMid: '#e1bc98', skinDark: '#c59974',
       eyeTop: '#2c201a', eyeBot: '#5c4235', brow: '#4a4542',
@@ -437,7 +450,7 @@
     },
 
     thao_vy: {
-      label: 'Trần Thảo Vy',
+      label: 'Thảo Vy',
       fem: true,
       skinLight: '#f2ccb0', skinMid: '#e3b28e', skinDark: '#c58b64',
       eyeTop: '#261813', eyeBot: '#5c3c2e', brow: '#261a16',
@@ -474,7 +487,7 @@
     },
 
     khanh_pho: {
-      label: 'Lê Quốc Khánh',
+      label: 'Khánh',
       fem: false,
       skinLight: '#f6d4b5', skinMid: '#e8bc96', skinDark: '#c9946c',
       eyeTop: '#16141d', eyeBot: '#463f5c', brow: '#18161f',
@@ -507,7 +520,7 @@
     },
 
     chu_bay: {
-      label: 'Ông Bảy Hùng',
+      label: 'Chú Bảy',
       fem: false,
       skinLight: '#e3b891', skinMid: '#cf9b71', skinDark: '#ae7950',
       eyeTop: '#211914', eyeBot: '#4f3a2c', brow: '#3a3532',
@@ -542,7 +555,7 @@
     },
 
     co_hai: {
-      label: 'Bà Hai Hạnh',
+      label: 'Cô Hai',
       fem: true,
       skinLight: '#f1cfb2', skinMid: '#e0b592', skinDark: '#bf8e68',
       eyeTop: '#261d19', eyeBot: '#574036', brow: '#4a4340',
@@ -590,7 +603,7 @@
 
     const sp = HUMAN_SPECS[charId] || HUMAN_SPECS.minh;
     const cid = HUMAN_SPECS[charId] ? charId : 'minh';
-    const uid = cid + '_' + e + '_' + m;
+    const uid = cid + '_' + e + '_' + m + '_' + (++portraitUidSeq);
     const neckX = 110 - sp.neckW / 2;
     const exprSvg = buildFaceExpression(uid, e, sp.eyeTop, sp.eyeBot, sp.brow, sp.fem);
     const mfx = moodSilhouetteFx(uid, m, m === 'rain');
@@ -672,7 +685,7 @@
   // ---------------- Scene Layer & CG Blending ----------------
 
   function sceneLayerHtml(bgKey, mood, sceneArtKey) {
-    const m = mood || 'mist';
+    const m = normMood(mood);
     const cgSrc = resolveSceneArtPath(sceneArtKey);
     const key = SCENE_FILES[bgKey] ? bgKey : 'misty_road';
 
@@ -691,10 +704,10 @@
 
     if (cgSrc) {
       const cgFilter = MOOD_FILTERS[m] ? 'filter:' + MOOD_FILTERS[m] + ';' : '';
-      return '<img class="vn-bg-img vn-cg-img scene-' + key + '" src="' + cgSrc + '" alt="' + key + '" style="object-position:center 35%;' + cgFilter + '"/>' +
+      return '<img class="vn-bg-img vn-cg-img scene-' + escAttr(key) + '" src="' + escAttr(cgSrc) + '" alt="' + escAttr(key) + '" style="object-position:center 35%;' + cgFilter + '"/>' +
         '<div class="vn-vignette" style="position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg, rgba(10,16,24,0.44) 0%, rgba(10,16,24,0) 24%, rgba(8,12,18,0.48) 100%);"></div>' +
         atmoTint +
-        '<div class="vn-mood-overlay mood-' + m + '"></div>';
+        '<div class="vn-mood-overlay mood-' + escAttr(m) + '"></div>';
     }
 
     const baseGrade = PHOTO_GRADE_MAP[key] || '';
@@ -702,10 +715,10 @@
     const combinedFilter = [baseGrade, moodGrade].filter(Boolean).join(' ');
     const imgStyle = combinedFilter ? ' style="filter:' + combinedFilter + '"' : '';
 
-    return '<img class="vn-bg-img scene-' + key + '" src="' + SCENE_FILES[key] + '" alt="' + key + '"' + imgStyle + '/>' +
+    return '<img class="vn-bg-img scene-' + escAttr(key) + '" src="' + escAttr(SCENE_FILES[key]) + '" alt="' + escAttr(key) + '"' + imgStyle + '/>' +
       '<div class="vn-vignette" style="position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg, rgba(10,16,24,0.48) 0%, rgba(10,16,24,0) 24%), radial-gradient(ellipse at 50% 45%, transparent 48%, rgba(8,12,18,0.52) 100%);"></div>' +
       atmoTint +
-      '<div class="vn-mood-overlay mood-' + m + '"></div>';
+      '<div class="vn-mood-overlay mood-' + escAttr(m) + '"></div>';
   }
 
   // ---------------- Live <canvas> Particle Weather Engine ----------------
@@ -721,8 +734,87 @@
     width: 1280,
     height: 720,
     resizeObserver: null,
-    resizeBound: false
+    resizeBound: false,
+    visBound: false,
+    reducedMotion: false,
+    motionMq: null,
+    motionHandler: null,
+    glowCache: new Map()
   };
+
+  function getGlowSprite(rgb) {
+    if (atmoState.glowCache.has(rgb)) return atmoState.glowCache.get(rgb);
+    if (typeof document === 'undefined' || typeof document.createElement !== 'function') return null;
+    try {
+      const size = 64;
+      const off = document.createElement('canvas');
+      off.width = size;
+      off.height = size;
+      const octx = off.getContext('2d');
+      if (!octx || typeof octx.createRadialGradient !== 'function') return null;
+      const half = size / 2;
+      const g = octx.createRadialGradient(half, half, 0, half, half, half);
+      g.addColorStop(0, 'rgba(' + rgb + ', 1)');
+      g.addColorStop(1, 'rgba(' + rgb + ', 0)');
+      octx.fillStyle = g;
+      octx.fillRect(0, 0, size, size);
+      atmoState.glowCache.set(rgb, off);
+      return off;
+    } catch (_) {
+      return null;
+    }
+  }
+
+  function drawGlow(ctx, x, y, radius, rgb, alpha) {
+    if (alpha <= 0.002) return;
+    const sprite = getGlowSprite(rgb);
+    if (sprite) {
+      const prev = ctx.globalAlpha;
+      ctx.globalAlpha = Math.max(0, Math.min(1, alpha));
+      ctx.drawImage(sprite, x - radius, y - radius, radius * 2, radius * 2);
+      ctx.globalAlpha = prev;
+    } else {
+      ctx.fillStyle = 'rgba(' + rgb + ', ' + alpha + ')';
+      ctx.beginPath();
+      ctx.arc(x, y, radius * 0.45, 0, Math.PI * 2);
+      ctx.fill();
+    }
+  }
+
+  function isReducedMotion() {
+    if (typeof window === 'undefined' || typeof window.matchMedia !== 'function') return false;
+    try {
+      return window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    } catch (_) {
+      return false;
+    }
+  }
+
+  function isDocHidden() {
+    return typeof document !== 'undefined' && Boolean(document.hidden);
+  }
+
+  function stopRafLoop() {
+    if (atmoState.rafId && typeof cancelAnimationFrame === 'function') {
+      cancelAnimationFrame(atmoState.rafId);
+    }
+    atmoState.rafId = null;
+    atmoState.lastTs = 0;
+  }
+
+  function startRafLoop() {
+    if (atmoState.rafId || !atmoState.canvas || !atmoState.ctx) return;
+    if (atmoState.reducedMotion || isDocHidden()) return;
+    if (typeof requestAnimationFrame === 'function') {
+      atmoState.lastTs = 0;
+      atmoState.rafId = requestAnimationFrame(stepAtmosphere);
+    }
+  }
+
+  function onVisibilityChange() {
+    if (isDocHidden()) stopRafLoop();
+    else startRafLoop();
+  }
 
   function seedParticle(mood, w, h, randomY) {
     const m = mood || 'mist';
@@ -883,39 +975,21 @@
         p.y += p.vy * dt;
         p.x += (p.vx + Math.sin(nowSec * p.freq + p.phase) * 18) * dt;
         const lifeAlpha = p.alpha * Math.max(0, Math.min(1, p.y / (h * 0.85)));
-        const g = ctx.createRadialGradient(p.x, p.y, 0, p.x, p.y, p.r * 3.2);
-        g.addColorStop(0, 'rgba(' + p.rgb + ', ' + lifeAlpha + ')');
-        g.addColorStop(1, 'rgba(' + p.rgb + ', 0)');
-        ctx.fillStyle = g;
-        ctx.beginPath();
-        ctx.arc(p.x, p.y, p.r * 3.2, 0, Math.PI * 2);
-        ctx.fill();
+        drawGlow(ctx, p.x, p.y, p.r * 3.2, p.rgb, lifeAlpha);
 
         if (p.y < -15) ps[i] = seedParticle(atmoState.mood, w, h, false);
       } else if (p.kind === 'frost') {
         p.y += p.vy * dt;
         p.x += (p.vx + Math.sin(nowSec * 1.4 + p.phase) * 10) * dt;
         const twinkle = 0.65 + 0.35 * Math.sin(nowSec * 2.5 + p.phase);
-        const g = ctx.createRadialGradient(p.x, p.y, 0, p.x, p.y, p.r * 2.6);
-        g.addColorStop(0, 'rgba(224, 242, 254, ' + (p.alpha * twinkle) + ')');
-        g.addColorStop(1, 'rgba(186, 230, 253, 0)');
-        ctx.fillStyle = g;
-        ctx.beginPath();
-        ctx.arc(p.x, p.y, p.r * 2.6, 0, Math.PI * 2);
-        ctx.fill();
+        drawGlow(ctx, p.x, p.y, p.r * 2.6, '224,242,254', p.alpha * twinkle);
 
         if (p.y > h + 15) ps[i] = seedParticle('frost_night', w, h, false);
       } else if (p.kind === 'pollen') {
         p.x += (p.vx + Math.cos(nowSec * 0.9 + p.phase) * 8) * dt;
         p.y += (p.vy + Math.sin(nowSec * 1.2 + p.phase) * 8) * dt;
         const glow = 0.55 + 0.45 * Math.sin(nowSec * 2 + p.phase);
-        const g = ctx.createRadialGradient(p.x, p.y, 0, p.x, p.y, p.r * 2.8);
-        g.addColorStop(0, 'rgba(254, 240, 138, ' + (p.alpha * glow) + ')');
-        g.addColorStop(1, 'rgba(251, 191, 36, 0)');
-        ctx.fillStyle = g;
-        ctx.beginPath();
-        ctx.arc(p.x, p.y, p.r * 2.8, 0, Math.PI * 2);
-        ctx.fill();
+        drawGlow(ctx, p.x, p.y, p.r * 2.8, '254,240,138', p.alpha * glow);
 
         if (p.x > w + 20) p.x = -15;
         if (p.y < -15) p.y = h + 10;
@@ -927,13 +1001,7 @@
         ctx.save();
         ctx.translate(p.x, p.y);
         ctx.scale(1, p.ry / p.rx);
-        const g = ctx.createRadialGradient(0, 0, 0, 0, 0, p.rx);
-        g.addColorStop(0, 'rgba(' + p.rgb + ', ' + p.alpha + ')');
-        g.addColorStop(1, 'rgba(' + p.rgb + ', 0)');
-        ctx.fillStyle = g;
-        ctx.beginPath();
-        ctx.arc(0, 0, p.rx, 0, Math.PI * 2);
-        ctx.fill();
+        drawGlow(ctx, 0, 0, p.rx, p.rgb, p.alpha);
         ctx.restore();
       } else {
         p.x += p.vx * dt;
@@ -968,12 +1036,12 @@
   }
 
   function stepAtmosphere(ts) {
-    if (!atmoState.canvas || !atmoState.ctx) {
+    if (!atmoState.canvas || !atmoState.ctx || atmoState.reducedMotion || isDocHidden()) {
       atmoState.rafId = null;
       return;
     }
     if (!atmoState.canvas.isConnected && typeof document !== 'undefined') {
-      atmoState.rafId = null;
+      unmountAtmosphere();
       return;
     }
     const nowSec = ts * 0.001;
@@ -985,6 +1053,35 @@
     }
   }
 
+  function unmountAtmosphere() {
+    stopRafLoop();
+    if (atmoState.resizeObserver) {
+      atmoState.resizeObserver.disconnect();
+      atmoState.resizeObserver = null;
+    }
+    if (atmoState.resizeBound && typeof window !== 'undefined') {
+      window.removeEventListener('resize', syncCanvasResolution);
+      atmoState.resizeBound = false;
+    }
+    if (atmoState.visBound && typeof document !== 'undefined') {
+      document.removeEventListener('visibilitychange', onVisibilityChange);
+      atmoState.visBound = false;
+    }
+    if (atmoState.motionMq && atmoState.motionHandler) {
+      if (typeof atmoState.motionMq.removeEventListener === 'function') {
+        atmoState.motionMq.removeEventListener('change', atmoState.motionHandler);
+      } else if (typeof atmoState.motionMq.removeListener === 'function') {
+        atmoState.motionMq.removeListener(atmoState.motionHandler);
+      }
+      atmoState.motionMq = null;
+      atmoState.motionHandler = null;
+    }
+    atmoState.canvas = null;
+    atmoState.ctx = null;
+    atmoState.particles = [];
+    atmoState.splashes = [];
+  }
+
   function mountAtmosphere(canvasEl) {
     if (!canvasEl || typeof canvasEl.getContext !== 'function') return false;
     const ctx = canvasEl.getContext('2d');
@@ -992,24 +1089,22 @@
 
     if (atmoState.canvas === canvasEl && atmoState.ctx === ctx) {
       syncCanvasResolution();
-      if (!atmoState.rafId && typeof requestAnimationFrame === 'function') {
-        atmoState.rafId = requestAnimationFrame(stepAtmosphere);
+      atmoState.reducedMotion = isReducedMotion();
+      if (atmoState.reducedMotion) {
+        stopRafLoop();
+        drawAtmosphereFrame(0.016, 0);
+      } else {
+        startRafLoop();
       }
       return true;
     }
 
-    if (atmoState.rafId && typeof cancelAnimationFrame === 'function') {
-      cancelAnimationFrame(atmoState.rafId);
-      atmoState.rafId = null;
-    }
-    if (atmoState.resizeObserver) {
-      atmoState.resizeObserver.disconnect();
-      atmoState.resizeObserver = null;
-    }
+    unmountAtmosphere();
 
     atmoState.canvas = canvasEl;
     atmoState.ctx = ctx;
     atmoState.lastTs = 0;
+    atmoState.reducedMotion = isReducedMotion();
     syncCanvasResolution();
     rebuildParticles();
 
@@ -1021,15 +1116,37 @@
       atmoState.resizeBound = true;
     }
 
-    drawAtmosphereFrame(0.016, 0);
-    if (typeof requestAnimationFrame === 'function') {
-      atmoState.rafId = requestAnimationFrame(stepAtmosphere);
+    if (typeof document !== 'undefined' && !atmoState.visBound) {
+      document.addEventListener('visibilitychange', onVisibilityChange);
+      atmoState.visBound = true;
     }
+
+    if (typeof window !== 'undefined' && typeof window.matchMedia === 'function') {
+      try {
+        const mq = window.matchMedia('(prefers-reduced-motion: reduce)');
+        const handler = (ev) => {
+          atmoState.reducedMotion = !!ev.matches;
+          if (atmoState.reducedMotion) {
+            stopRafLoop();
+            if (atmoState.ctx) drawAtmosphereFrame(0.016, 0);
+          } else {
+            startRafLoop();
+          }
+        };
+        if (typeof mq.addEventListener === 'function') mq.addEventListener('change', handler);
+        else if (typeof mq.addListener === 'function') mq.addListener(handler);
+        atmoState.motionMq = mq;
+        atmoState.motionHandler = handler;
+      } catch (_) {}
+    }
+
+    drawAtmosphereFrame(0.016, 0);
+    startRafLoop();
     return true;
   }
 
   function setAtmosphereMood(mood) {
-    const nextMood = mood || 'mist';
+    const nextMood = normMood(mood);
     if (atmoState.mood !== nextMood || atmoState.particles.length === 0) {
       atmoState.mood = nextMood;
       rebuildParticles();
@@ -1076,6 +1193,7 @@
     hasSceneArt,
     sceneBlocking,
     mountAtmosphere,
+    unmountAtmosphere,
     setAtmosphereMood,
     renderAtmosphereEffect
   };

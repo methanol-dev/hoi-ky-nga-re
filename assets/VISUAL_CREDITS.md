@@ -6,15 +6,18 @@ Tài nguyên hình ảnh nền (`story-edition/assets/`) và hệ thống đồ 
 
 | Tệp trong `assets/` | Bối cảnh trong truyện | Tên gốc & Nguồn | Tác giả | Giấy phép |
 | :--- | :--- | :--- | :--- | :--- |
-| `bg_tea_hill_rain.jpg` | Đồi chè trong sương mù / cơn mưa (`tea_hill_rain`) | [File:Tea Plantation in mist.jpg](https://commons.wikimedia.org/wiki/File:Tea_Plantation_in_mist.jpg) (4160×2340) | Biju Mathew | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
-| `bg_frost_bridge.jpg` | Cầu gỗ & thảm cỏ sương muối đêm lạnh (`frost_bridge`) | [File:Dülmen, Wildpark -- 2017 -- 0003.jpg](https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_Wildpark_--_2017_--_0003.jpg) (1395×960) | Dietmar Rabich | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
-| `bg_town_hall.jpg` | Sân đình / Nhà văn hóa mái ngói cổ truyền (`town_hall`) | [File:Đình Làng Đình Bảng.jpeg](https://commons.wikimedia.org/wiki/File:%C4%90%C3%ACnh_L%C3%A0ng_%C4%90%C3%ACnh_B%E1%BA%A3ng.jpeg) (2464×1632) | Truongson78 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| `bg_tea_hill_rain.jpg` | Đồi chè trong sương mù / cơn mưa (`tea_hill_rain`) | [File:Tea Plantation in mist.jpg](https://commons.wikimedia.org/wiki/File:Tea_Plantation_in_mist.jpg) (gốc 4160×2340, tối ưu 1280×720) | Biju Mathew | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| `bg_frost_bridge.jpg` | Cầu gỗ & thảm cỏ sương muối đêm lạnh (`frost_bridge`) | [File:Dülmen, Wildpark -- 2017 -- 0003.jpg](https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_Wildpark_--_2017_--_0003.jpg) (gốc 1395×960, tối ưu 1280×720) | Dietmar Rabich | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| `bg_town_hall.jpg` | Sân đình / Nhà văn hóa mái ngói cổ truyền (`town_hall`) | [File:Đình Làng Đình Bảng.jpeg](https://commons.wikimedia.org/wiki/File:%C4%90%C3%ACnh_L%C3%A0ng_%C4%90%C3%ACnh_B%E1%BA%A3ng.jpeg) (gốc 2464×1632, tối ưu 1280×720) | Truongson78 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 
 ## 2. Ảnh nền & tranh CG sẵn có trong dự án
 
-- `bg_misty_road.jpg`: Minh họa ngã ba đường quê sương sớm (`misty_road`) — tài nguyên gốc của dự án.
-- `bg_country_kitchen.jpg`: Minh họa gian bếp củi nhà bà Lan (`country_kitchen`) — tài nguyên gốc của dự án.
-- `bg_grocery_porch.jpg`: Minh họa hiên tiệm tạp hóa Cô Hai (`grocery_porch`) — tài nguyên gốc của dự án.
+- `bg_misty_road.jpg`: Minh họa ngã ba đường quê sương sớm (`misty_road`, 1280×720) — tài nguyên gốc của dự án.
+- `bg_country_kitchen.jpg`: Minh họa gian bếp củi nhà bà Lan (`country_kitchen`, 1280×720) — tài nguyên gốc của dự án.
+- `bg_grocery_porch.jpg`: Minh họa hiên tiệm tạp hóa Cô Hai (`grocery_porch`, 1280×720) — tài nguyên gốc của dự án.
+- `og-cover.jpg`: Ảnh bìa chia sẻ mạng xã hội Open Graph / Twitter (`1200×630` progressive JPEG) — tài nguyên gốc của dự án.
+- `icon-192.png`: Biểu tượng PWA & apple-touch-icon (`192×192` PNG) — tài nguyên gốc của dự án.
+- `icon-512.png`: Biểu tượng PWA độ phân giải cao (`512×512` PNG) — tài nguyên gốc của dự án.
 - `scenes/sc_ch1_bus_dawn.jpg`: Tranh CG minh họa cảnh Minh đứng dưới đèn đường sương sớm (`ch1_01_night_bus_arrival`) — tài nguyên gốc của dự án.
 - `scenes/sc_ch1_porch_laptop.jpg`: Tranh CG minh họa cảnh Minh ngồi trước laptop bên hiên/phòng cũ (`ch1_02_laptop_and_nda`, `ch1_08_altar_drawer_cliffhanger`, `ch3_03_locked_room_drift`) — tài nguyên gốc của dự án.
 - `scenes/sc_ch1_kitchen_lunch.jpg`: Tranh CG minh họa bữa cơm trưa giữa Mẹ Lan và Minh bên bếp củi (`ch1_03_awkward_lunch`) — tài nguyên gốc của dự án.

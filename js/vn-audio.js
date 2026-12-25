@@ -4,6 +4,7 @@
 
   const MUTE_KEY = 'veque_story_mute_v1';
   const BGM_KEY = 'veque_story_bgm_v1';
+  const ASSET_VER = '?v=20261226a';
 
   const AUDIO_BASE = (() => {
     if (typeof document !== 'undefined' && document.currentScript && document.currentScript.src) {
@@ -57,6 +58,8 @@
   const channels = {};
   const sfxPool = {};
   const blobCache = {};
+  let gestureBound = false;
+  let onFirstGestureRef = null;
 
   function resolvePlayableUrl(src) {
     if (blobCache[src]) return blobCache[src];
@@ -135,12 +138,13 @@
     if (channels[key]) return channels[key];
     const ch = {
       key,
-      src: AUDIO_BASE + (TRACKS[key] || (key + '.mp3')),
+      src: AUDIO_BASE + (TRACKS[key] || (key + '.mp3')) + ASSET_VER,
       audio: null,
       vol: 0,
       target: 0,
       broken: !mp3Supported,
-      playing: false
+      playing: false,
+      readySrc: false
     };
     channels[key] = ch;
     return ch;
@@ -161,6 +165,9 @@
       });
       el.addEventListener('playing', () => {
         ch.playing = true;
+        try { el.volume = clamp(ch.vol, 0, 1); } catch (_) {}
+        el.muted = muted;
+        ensureFadeLoop();
         syncFallbackLayers();
       });
       el.addEventListener('pause', () => {
@@ -172,8 +179,11 @@
         if (ch.broken || !ch.audio) return;
         el.src = url;
         ch.readySrc = true;
+        el.muted = muted;
+        try { el.volume = clamp(ch.vol, 0, 1); } catch (_) {}
         if (ch.target > 0 && userInteracted && !muted && bgmOn) {
           safePlay(el, () => { syncFallbackLayers(); });
+          ensureFadeLoop();
         }
       });
     } catch (_) {
@@ -196,26 +206,44 @@
     }
   }
 
-  function playSfxFile(key, volume) {
+  function playSfxFile(key, volume, opts = {}) {
     if (muted || !mp3Supported || !hasHtmlAudio()) return false;
     const file = TRACKS[key];
     if (!file) return false;
     try {
       let entry = sfxPool[key];
       if (!entry) {
-        entry = { idx: 0, els: [new Audio(), new Audio()], broken: false, ready: false };
+        entry = { idx: 0, els: [new Audio(), new Audio()], broken: false, ready: false, pending: null };
         entry.els.forEach((a) => {
           a.preload = 'auto';
-          a.addEventListener('error', () => { entry.broken = true; });
+          a.addEventListener('error', () => { entry.broken = true; entry.pending = null; });
         });
         sfxPool[key] = entry;
-        resolvePlayableUrl(AUDIO_BASE + file).then((url) => {
+        resolvePlayableUrl(AUDIO_BASE + file + ASSET_VER).then((url) => {
           if (entry.broken) return;
           entry.els.forEach((a) => { a.src = url; });
           entry.ready = true;
+          if (entry.pending) {
+            const p = entry.pending;
+            entry.pending = null;
+            if (!muted && (!p.requireBgm || bgmOn) && (Date.now() - p.at) < 5000) {
+              const el = entry.els[entry.idx % entry.els.length];
+              entry.idx += 1;
+              el.volume = clamp(p.volume, 0, 1);
+              el.muted = muted;
+              try { el.currentTime = 0; } catch (_) {}
+              safePlay(el);
+            }
+          }
         });
       }
-      if (entry.broken || !entry.ready) return false;
+      if (entry.broken) return false;
+      if (!entry.ready) {
+        if (opts.playWhenReady) {
+          entry.pending = { volume: clamp(volume, 0, 1), at: Date.now(), requireBgm: !!opts.requireBgm };
+        }
+        return false;
+      }
       const el = entry.els[entry.idx % entry.els.length];
       entry.idx += 1;
       el.volume = clamp(volume, 0, 1);
@@ -261,6 +289,12 @@
     osc.connect(filt);
     filt.connect(g);
     g.connect(ac.destination);
+
+    osc.onended = () => {
+      try { osc.disconnect(); } catch (_) {}
+      try { filt.disconnect(); } catch (_) {}
+      try { g.disconnect(); } catch (_) {}
+    };
 
     osc.start(t0);
     osc.stop(t0 + dur + 0.03);
@@ -442,6 +476,13 @@
       let activeCount = 0;
       Object.keys(channels).forEach((k) => {
         const ch = channels[k];
+        // Do not advance fade-in while the track is still fetching / not yet playing.
+        if (ch.target > 0 && !ch.broken && (!ch.readySrc || !ch.playing)) {
+          if (ch.audio) ch.audio.muted = muted;
+          if (!ch.audio && userInteracted && !muted && bgmOn) activeCount += 1;
+          else if (ch.readySrc && !ch.playing && userInteracted && !muted && bgmOn) activeCount += 1;
+          return;
+        }
         const diff = ch.target - ch.vol;
         if (Math.abs(diff) <= 0.004) {
           ch.vol = ch.target;
@@ -519,7 +560,7 @@
 
     const prof = MOOD_PROFILES[currentMood];
     if (changed && prof && prof.stinger && bgmOn && !muted && userInteracted) {
-      playSfxFile(prof.stinger, 0.16);
+      playSfxFile(prof.stinger, 0.16, { playWhenReady: true, requireBgm: true });
     }
 
     if (bgmOn && !muted) {
@@ -570,37 +611,64 @@
     return null;
   }
 
+  function removeGestureListeners() {
+    if (!gestureBound || typeof document === 'undefined' || !onFirstGestureRef) return;
+    ['pointerdown', 'keydown', 'click'].forEach((evt) => {
+      document.removeEventListener(evt, onFirstGestureRef, true);
+    });
+    gestureBound = false;
+    onFirstGestureRef = null;
+  }
+
   function initBrowserHooks() {
     if (typeof document === 'undefined') return;
 
-    const onFirstGesture = (e) => {
-      if (userInteracted) return;
+    onFirstGestureRef = (e) => {
+      if (userInteracted) {
+        removeGestureListeners();
+        return;
+      }
       if (e && e.target && e.target.closest && e.target.closest('#btn-bgm, #btn-mute')) return;
       userInteracted = true;
+      removeGestureListeners();
       if (bgmOn && !muted) startBgmLoop();
     };
     ['pointerdown', 'keydown', 'click'].forEach((evt) => {
-      document.addEventListener(evt, onFirstGesture, { passive: true, capture: true });
+      document.addEventListener(evt, onFirstGestureRef, { passive: true, capture: true });
     });
+    gestureBound = true;
 
-    const attachStageObserver = () => {
-      const bgLayer = document.getElementById('vn-bg-layer');
-      if (!bgLayer) return;
+    const syncInitialMood = () => {
       const initial = extractMoodFromStage();
       if (initial) setSceneMood(initial);
-      if (typeof MutationObserver !== 'undefined') {
-        const obs = new MutationObserver(() => {
-          const detected = extractMoodFromStage();
-          if (detected && detected !== currentMood) setSceneMood(detected);
-        });
-        obs.observe(bgLayer, { childList: true });
-      }
     };
 
     if (document.readyState === 'loading') {
-      document.addEventListener('DOMContentLoaded', attachStageObserver, { once: true });
+      document.addEventListener('DOMContentLoaded', syncInitialMood, { once: true });
     } else {
-      attachStageObserver();
+      syncInitialMood();
+    }
+  }
+
+  function dispose() {
+    stopBgmLoop();
+    removeGestureListeners();
+    if (fadeTimer) {
+      clearInterval(fadeTimer);
+      fadeTimer = null;
+    }
+    if (typeof URL !== 'undefined' && typeof URL.revokeObjectURL === 'function') {
+      Object.keys(blobCache).forEach((k) => {
+        const p = blobCache[k];
+        if (p && typeof p.then === 'function') {
+          p.then((u) => {
+            if (typeof u === 'string' && u.startsWith('blob:')) {
+              try { URL.revokeObjectURL(u); } catch (_) {}
+            }
+          });
+        }
+        delete blobCache[k];
+      });
     }
   }
 
@@ -617,6 +685,7 @@
     sfxChoice,
     sfxButterfly,
     sfxEnding,
-    stopBgmLoop
+    stopBgmLoop,
+    dispose
   };
 })(typeof window !== 'undefined' ? window : globalThis);

@@ -2,8 +2,8 @@
   "name": "Bỏ Phố Về Quê: Hồi Ký Ngã Rẽ",
   "short_name": "Hồi Ký Ngã Rẽ",
   "description": "Game cốt truyện Visual Novel Việt Nam gồm 5 chương, 52 cảnh phân nhánh, 171 lựa chọn, 30 dấu ấn cánh bướm và 18 kết thúc khác biệt.",
-  "start_url": "/",
-  "scope": "/",
+  "start_url": "./",
+  "scope": "./",
   "display": "standalone",
   "orientation": "any",
   "lang": "vi",
@@ -13,25 +13,25 @@
   "categories": ["games", "entertainment"],
   "icons": [
     {
-      "src": "favicon.svg",
+      "src": "favicon.svg?v=20261226a",
       "sizes": "any",
       "type": "image/svg+xml",
       "purpose": "any"
     },
     {
-      "src": "assets/icon-192.png",
+      "src": "assets/icon-192.png?v=20261226a",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "assets/icon-512.png",
+      "src": "assets/icon-512.png?v=20261226a",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "assets/icon-512.png",
+      "src": "assets/icon-512.png?v=20261226a",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "maskable"

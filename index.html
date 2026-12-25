@@ -11,10 +11,10 @@
   <meta name="theme-color" content="#11161d" />
 
   <link rel="canonical" href="https://bophoveque.methanol.io.vn/" />
-  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
-  <link rel="apple-touch-icon" href="assets/icon-192.png" />
-  <link rel="manifest" href="manifest.webmanifest" />
-  <link rel="preload" as="image" href="assets/bg_misty_road.jpg" fetchpriority="high" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg?v=20261226a" />
+  <link rel="apple-touch-icon" href="assets/icon-192.png?v=20261226a" />
+  <link rel="manifest" href="manifest.webmanifest?v=20261226a" />
+  <link rel="preload" as="image" href="assets/scenes/sc_ch1_bus_dawn.jpg?v=20261226a" fetchpriority="high" />
 
   <!-- Open Graph / Facebook / Zalo -->
   <meta property="og:type" content="website" />
@@ -72,7 +72,7 @@
   }
   </script>
 
-  <link rel="stylesheet" href="css/story.css?v=20261208a" />
+  <link rel="stylesheet" href="css/story.css?v=20261226a" />
 </head>
 <body>
   <header id="vn-header">
@@ -86,11 +86,11 @@
         <button type="button" class="vn-btn" data-act="openButterfly" id="btn-butterfly" title="Hiệu ứng cánh bướm">🦋 Dấu ấn (0)</button>
         <button type="button" class="vn-btn accent" data-act="openTree" id="btn-tree" title="Cây 18 Kết thúc">🌳 Kết cục (0/18)</button>
         <button type="button" class="vn-btn" data-act="openSaves" title="Lưu / Tải & Chơi lại">💾 Lưu</button>
-        <button type="button" class="vn-btn icon-only" data-act="toggleBgm" id="btn-bgm" aria-pressed="false" title="Nhạc nền êm dịu">🎵</button>
-        <button type="button" class="vn-btn icon-only" data-act="toggleMute" id="btn-mute" aria-pressed="false" title="Bật/tắt âm thanh">🔊</button>
+        <button type="button" class="vn-btn icon-only" data-act="toggleBgm" id="btn-bgm" aria-pressed="false" aria-label="Bật hoặc tắt nhạc nền êm dịu" title="Nhạc nền êm dịu">🎵</button>
+        <button type="button" class="vn-btn icon-only" data-act="toggleMute" id="btn-mute" aria-pressed="false" aria-label="Bật hoặc tắt âm thanh" title="Bật/tắt âm thanh">🔊</button>
       </div>
     </div>
-    <div id="vn-stats-bar" class="vn-stats-bar" aria-label="Chỉ số tâm lý và đời sống"></div>
+    <div id="vn-stats-bar" class="vn-stats-bar" role="region" aria-label="Chỉ số tâm lý và đời sống"></div>
   </header>
 
   <main id="vn-main">
@@ -149,10 +149,10 @@
 
       <div id="vn-cast" class="vn-cast"></div>
 
-      <section id="vn-dialogue-dock" class="vn-dialogue-dock" aria-live="polite">
+      <section id="vn-dialogue-dock" class="vn-dialogue-dock">
         <div id="vn-speaker-row" class="vn-speaker-row"></div>
         <div id="vn-stage-note" class="vn-stage-note hidden"></div>
-        <p id="vn-beat-text" class="vn-beat-text"></p>
+        <p id="vn-beat-text" class="vn-beat-text" aria-live="polite"></p>
 
         <div id="vn-ending-card" class="vn-ending-card hidden"></div>
         <div id="vn-choices" class="vn-choices hidden" role="group" aria-label="Các lựa chọn ngã rẽ"></div>
@@ -174,10 +174,10 @@
     </div>
   </div>
 
-  <script src="js/story-data.js?v=20261208a"></script>
-  <script src="js/vn-engine.js?v=20261208a"></script>
-  <script src="js/vn-art.js?v=20261208a"></script>
-  <script src="js/vn-audio.js?v=20261208a"></script>
-  <script src="js/vn-ui.js?v=20261208a"></script>
+  <script src="js/story-data.js?v=20261226a"></script>
+  <script src="js/vn-engine.js?v=20261226a"></script>
+  <script src="js/vn-art.js?v=20261226a"></script>
+  <script src="js/vn-audio.js?v=20261226a"></script>
+  <script src="js/vn-ui.js?v=20261226a"></script>
 </body>
 </html>

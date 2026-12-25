@@ -2924,7 +2924,7 @@
       "location": "Phòng ngủ cũ của Minh — 23:50 đêm. Bức tường vôi ẩm loang vết ố mưa, trên tường vẫn còn tấm lịch cũ và giá sách thời học sinh.",
       "atmosphere": "Tiếng mưa rơi đều bên ngoài cửa chớp gỗ, tiếng quạt laptop chạy khẽ, màn hình điện thoại bỗng sáng lóa lên tên Khánh.",
       "bg": "country_kitchen",
-      "mood": "night_hearth",
+      "mood": "night",
       "characters": [
         "minh",
         "khanh_pho"
@@ -3668,7 +3668,7 @@
         {
           "type": "narration",
           "text": "Cún Mực đã nằm sẵn trên tấm bao tải khô dưới hiên bếp nhà bà Lan, nghe tiếng gió giật từ phía hàng rào cũ thì ngóc đầu nhìn Minh như muốn báo ngoài kia vừa có kẻ chặt phá rào.",
-          "condition": "cun_muc_adopted == true && hasChoice('ch2_04')",
+          "condition": "cun_muc_adopted == true && (hasChoice('ch2_04_a_adopt') || hasChoice('ch2_04_a_calm'))",
           "group": "cg_1"
         },
         {
@@ -4370,8 +4370,8 @@
       "title": "Bàn Tiệc Ven Hồ Huyện",
       "location": "Phòng VIP quán cá lăng ven hồ huyện — 19:30 tối. Đèn vàng ấm áp, mặt hồ ngoài cửa kính đen thẫm, trên bàn bày toàn món đặc sản đắt tiền và chai rượu ngoại mở sẵn.",
       "atmosphere": "Tiếng cụng ly lanh canh, tiếng nhạc nhẹ phát từ loa quán, mùi cá nướng riềng mẻ quyện mùi nước hoa đắt tiền của Khánh.",
-      "bg": "country_kitchen",
-      "mood": "night_hearth",
+      "bg": "town_hall",
+      "mood": "dusk",
       "characters": [
         "minh",
         "khanh_pho",
@@ -5580,6 +5580,7 @@
       "mood": "dusk",
       "characters": [
         "minh",
+        "me_lan",
         "co_hai",
         "thao_vy",
         "chu_bay"
@@ -5805,7 +5806,7 @@
       "title": "Ánh Đèn Pin Trên Sườn Dốc Lạnh",
       "location": "Sườn đồi vườn nhà bà Lan — 17:45 chiều. Trời sập tối rất nhanh, màn sương muối trắng đục phủ kín ngọn cỏ và cành bưởi.",
       "atmosphere": "Tiếng gió bấc hú qua tán cây, tiếng lá khô xào xạc, tiếng gọi nhau thất thanh vang vọng giữa khoảng đồi vắng.",
-      "bg": "frost_bridge",
+      "bg": "tea_hill_rain",
       "mood": "frost_night",
       "characters": [
         "minh",
@@ -5918,7 +5919,7 @@
       "title": "Tấm Vé Trở Lại Ánh Đèn",
       "location": "Quán cà phê kính sát đường quốc lộ ngoài thị trấn — 20:30 tối. Bên ngoài cửa kính mưa bụi bay qua ánh đèn đường cao áp trắng lạnh; bên trong điều hòa bật ấm sực đối lập hoàn toàn với cái rét Xóm Đồi.",
       "atmosphere": "Tiếng máy pha cà phê xì hơi, tiếng nhạc indie thành phố khe khẽ, mùi hạt cà phê rang trộn mùi nước hoa gỗ tuyết tùng.",
-      "bg": "town_hall",
+      "bg": "misty_road",
       "mood": "night",
       "characters": [
         "minh",
@@ -7416,7 +7417,7 @@
       "location": "Phòng ngủ cũ của Minh — 25 tháng Chạp, 14:30 chiều. Bàn học gỗ cũ kê sát khung cửa sổ nhìn thẳng ra sườn vườn bưởi đang lác đác chồi non sau sương.",
       "atmosphere": "Tiếng chẻ lạt gói bánh ngoài sân nhà hàng xóm, tiếng gió trưa hanh khô thổi qua khe cửa gỗ.",
       "bg": "country_kitchen",
-      "mood": "night_hearth",
+      "mood": "golden_dawn",
       "characters": [
         "minh",
         "cun_muc"
@@ -8304,7 +8305,7 @@
         {
           "tier": 2,
           "endingId": "end_09",
-          "condition": "rural_escapism_loop == true && coop_digital_built == false && accepted_city_return == false && doc_lap <= 25 && tinh_than <= 25"
+          "condition": "rural_escapism_loop == true && coop_digital_built == false && accepted_city_return == false && doc_lap <= 80 && tinh_than <= 25"
         },
         {
           "tier": 2,
@@ -8374,7 +8375,7 @@
         {
           "tier": 5,
           "endingId": "end_09",
-          "condition": "doc_lap < 35 && tinh_than < 35"
+          "condition": "doc_lap < 40 && tinh_than < 40"
         },
         {
           "tier": 5,

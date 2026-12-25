@@ -12,6 +12,41 @@
   let lastTriggerEl = null;
   let lastSceneKey = '';
 
+  function esc(val) {
+    return String(val == null ? '' : val)
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;')
+      .replace(/'/g, '&#39;');
+  }
+
+  function safeColor(val, fallback = '#2f6b47') {
+    return typeof val === 'string' && /^#[0-9a-fA-F]{3,8}$/.test(val) ? val : fallback;
+  }
+
+  function setBackgroundInert(isOpen) {
+    ['vn-header', 'vn-main'].forEach((id) => {
+      const el = $(id);
+      if (!el) return;
+      if (isOpen) {
+        el.setAttribute('aria-hidden', 'true');
+        el.inert = true;
+      } else {
+        el.removeAttribute('aria-hidden');
+        el.inert = false;
+      }
+    });
+  }
+
+  function getModalFocusables() {
+    const dlg = document.querySelector('#vn-modal .vn-dialog');
+    if (!dlg) return [];
+    return Array.from(
+      dlg.querySelectorAll('button:not(:disabled), [href], input:not(:disabled), select:not(:disabled), textarea:not(:disabled), [tabindex]:not([tabindex="-1"])')
+    ).filter((el) => el.offsetParent !== null || el === document.activeElement);
+  }
+
   function showToast(msg, tone = 'neutral') {
     const host = $('vn-toasts');
     if (!host) return;
@@ -20,7 +55,7 @@
     el.className = 'vn-toast ' + tone;
     el.textContent = msg;
     host.appendChild(el);
-    setTimeout(() => { if (el.isConnected) el.remove(); }, 2400);
+    setTimeout(() => { if (el.isConnected) el.remove(); }, 2800);
   }
 
   function renderStatsBar() {
@@ -29,12 +64,12 @@
     if (!host) return;
     host.innerHTML = Object.keys(D.statsMeta).map((k) => {
       const m = D.statsMeta[k];
-      const v = s.stats[k];
+      const v = Math.max(0, Math.min(100, Number(s.stats[k]) || 0));
       const cls = v <= 25 ? 'low' : v <= 45 ? 'mid' : '';
-      return '<div class="vn-stat-chip" title="' + m.label + ': ' + v + '/100 — ' + m.desc + '">' +
-        '<div class="vn-stat-head"><span class="vn-stat-name"><span class="vn-stat-ico">' + m.icon + '</span> <span class="vn-stat-lbl">' + m.label + '</span></span>' +
+      return '<div class="vn-stat-chip" title="' + esc(m.label) + ': ' + v + '/100 — ' + esc(m.desc) + '">' +
+        '<div class="vn-stat-head"><span class="vn-stat-name"><span class="vn-stat-ico" aria-hidden="true">' + esc(m.icon) + '</span> <span class="vn-stat-lbl">' + esc(m.label) + '</span></span>' +
         '<span class="vn-stat-val">' + v + '</span></div>' +
-        '<div class="vn-stat-track"><div class="vn-stat-fill ' + cls + '" style="width:' + v + '%"></div></div>' +
+        '<div class="vn-stat-track" role="progressbar" aria-label="' + esc(m.label) + '" aria-valuemin="0" aria-valuemax="100" aria-valuenow="' + v + '"><div class="vn-stat-fill ' + cls + '" style="width:' + v + '%"></div></div>' +
       '</div>';
     }).join('');
   }
@@ -76,7 +111,7 @@
   function renderStageAndDialogue() {
     const s = E.getState();
     const nd = D.nodes[s.nodeId];
-    const ending = s.endingId ? D.endings[s.endingId] : null;
+    const ending = (s.phase === 'ending' && s.endingId) ? D.endings[s.endingId] : null;
     const cur = E.getCurrentBeat();
     const beat = cur.beat || { type: 'narration', text: '' };
 
@@ -134,9 +169,9 @@
         const isSpk = !!slot.isSpk;
         const slotState = isSpk ? ' speaking' : (beat.speaker ? ' dim' : '');
         const expr = isSpk && beat.expression ? beat.expression : 'neutral';
-        return '<div class="vn-actor-slot ' + slot.posClass + ' ' + slot.depthClass + slotState + '" data-char="' + cid + '">' +
+        return '<div class="vn-actor-slot ' + esc(slot.posClass) + ' ' + esc(slot.depthClass) + slotState + '" data-char="' + esc(cid) + '">' +
           Art.characterPortraitHtml(cid, expr, moodKey) +
-          '<span class="vn-actor-tag">' + (ch ? ch.name : cid) + '</span>' +
+          '<span class="vn-actor-tag">' + esc(ch ? ch.name : cid) + '</span>' +
         '</div>';
       }).join('');
     }
@@ -146,10 +181,10 @@
     if (beat.type === 'dialogue' && beat.speaker) {
       const c = D.characters[beat.speaker];
       const exprLabel = Art.EXPR_LABELS[beat.expression] || '';
-      spkRow.innerHTML = '<span class="vn-spk-badge" style="background:' + (c ? c.color : '#2f6b47') + '">' + (c ? c.name : beat.speaker) + '</span>' +
-        (exprLabel ? '<span class="vn-expr-badge">· ' + exprLabel + '</span>' : '');
+      spkRow.innerHTML = '<span class="vn-spk-badge" style="background:' + safeColor(c ? c.color : '') + '">' + esc(c ? c.name : beat.speaker) + '</span>' +
+        (exprLabel ? '<span class="vn-expr-badge">· ' + esc(exprLabel) + '</span>' : '');
     } else if (beat.type === 'inner_voice') {
-      spkRow.innerHTML = '<span class="vn-spk-badge inner">Tiếng Nói Nội Tâm · ' + (beat.voice || '') + '</span>';
+      spkRow.innerHTML = '<span class="vn-spk-badge inner">Tiếng Nói Nội Tâm · ' + esc(beat.voice || '') + '</span>';
     } else {
       spkRow.innerHTML = '<span class="vn-spk-badge narrator">Dẫn truyện</span>';
     }
@@ -176,9 +211,9 @@
 
     if (showChoices) {
       choicesHost.innerHTML = avail.map((c, idx) =>
-        '<button type="button" class="vn-choice-btn" data-act="choose" data-arg="' + c.id + '">' +
+        '<button type="button" class="vn-choice-btn" data-act="choose" data-arg="' + esc(c.id) + '">' +
           '<span class="vn-choice-num">' + (idx + 1) + '</span>' +
-          '<span>' + c.label + '</span>' +
+          '<span>' + esc(c.label) + '</span>' +
         '</button>'
       ).join('');
       choicesHost.classList.remove('hidden');
@@ -192,9 +227,9 @@
       const count = Object.keys(m.unlockedEndings || {}).length;
       const totalEndings = Object.keys(D.endings || {}).length;
       endCard.innerHTML =
-        '<div class="vn-ending-kicker">Kết thúc · ' + ending.groupLabel + ' (' + count + '/' + totalEndings + ' đã mở khóa)</div>' +
-        '<h2>' + ending.title + '</h2>' +
-        '<p class="vn-ending-theme">"' + ending.theme + '"</p>' +
+        '<div class="vn-ending-kicker">Kết thúc · ' + esc(ending.groupLabel) + ' (' + count + '/' + totalEndings + ' đã mở khóa)</div>' +
+        '<h2>' + esc(ending.title) + '</h2>' +
+        '<p class="vn-ending-theme">"' + esc(ending.theme) + '"</p>' +
         '<div class="vn-ending-btns">' +
           '<button type="button" class="vn-btn primary" data-act="openTree">🌳 Xem Cây ' + totalEndings + ' Kết Thúc</button>' +
           '<button type="button" class="vn-btn" data-act="newGame">🔄 Chơi Lại Vòng Mới</button>' +
@@ -218,6 +253,7 @@
     const body = $('vn-modal-body');
     if (!modalMode) {
       mEl.classList.remove('open');
+      setBackgroundInert(false);
       return;
     }
     const s = E.getState();
@@ -235,28 +271,28 @@
       ];
       const allNids = Object.keys(D.nodes);
       body.innerHTML =
-        '<div class="vn-modal-hdr"><h2 id="vn-modal-title">🌳 Cây Kết Thúc & Hành Trình (' + Object.keys(unlocked).length + '/' + totalEndings + ')</h2>' +
+        '<div class="vn-modal-hdr"><h2 id="vn-modal-title">🌳 Cây Kết Thúc &amp; Hành Trình (' + Object.keys(unlocked).length + '/' + totalEndings + ')</h2>' +
         '<button type="button" class="vn-mbtn" data-act="closeModal">Đóng</button></div>' +
         groups.map((g) => {
           const groupEndings = Object.values(D.endings).filter((e) => e.group === g.key);
-          const cards = groupEndings.map((e) => {
+          const cards = groupEndings.map((e, idx) => {
             const isOpen = !!unlocked[e.id];
             return '<div class="tree-card ' + (isOpen ? 'unlocked' : 'locked') + '">' +
-              '<b>' + (isOpen ? '✅ ' + e.title : '🔒 Kết cục ẩn (' + e.id + ')') + '</b>' +
-              '<small>' + (isOpen ? e.summary : 'Gợi ý: thử các nhánh lựa chọn khác trong 5 chương để mở khóa.') + '</small>' +
+              '<b>' + (isOpen ? '✅ ' + esc(e.title) : '🔒 Kết cục ẩn #' + (idx + 1)) + '</b>' +
+              '<small>' + (isOpen ? esc(e.summary) : 'Gợi ý: thử các nhánh lựa chọn khác trong 5 chương để mở khóa.') + '</small>' +
             '</div>';
           }).join('');
-          return '<div class="tree-group"><h3>' + g.label + ' (' + groupEndings.length + ' kết cục)</h3><div class="tree-grid">' + cards + '</div></div>';
+          return '<div class="tree-group"><h3>' + esc(g.label) + ' (' + groupEndings.length + ' kết cục)</h3><div class="tree-grid">' + cards + '</div></div>';
         }).join('') +
         '<div class="tree-group"><h3>📍 Các Cảnh Đã Khám Phá (' + Object.keys(discovered).length + '/' + allNids.length + ')</h3>' +
-        '<div class="node-dots">' + allNids.map((nid) => '<span class="node-dot ' + (discovered[nid] ? 'seen' : '') + '" title="' + D.nodes[nid].title + '">' + nid.slice(0, 6) + '</span>').join('') + '</div></div>';
+        '<div class="node-dots">' + allNids.map((nid) => '<span class="node-dot ' + (discovered[nid] ? 'seen' : '') + '" title="' + esc(D.nodes[nid].title) + '">' + esc(nid.slice(0, 6)) + '</span>').join('') + '</div></div>';
     } else if (modalMode === 'history') {
       const items = (s.log || []).slice().reverse();
       body.innerHTML =
         '<div class="vn-modal-hdr"><h2 id="vn-modal-title">📜 Nhật Ký Lời Thoại Gần Nhất</h2>' +
         '<button type="button" class="vn-mbtn" data-act="closeModal">Đóng</button></div>' +
         '<div class="hist-list">' + (items.length
-          ? items.map((it) => '<div class="hist-item ' + (it.type === 'choice' ? 'choice' : '') + '"><span class="hist-who">Chương ' + it.act + ' · ' + it.who + '</span>' + it.text + '</div>').join('')
+          ? items.map((it) => '<div class="hist-item ' + (it.type === 'choice' ? 'choice' : '') + '"><span class="hist-who">Chương ' + esc(it.act) + ' · ' + esc(it.who) + '</span>' + esc(it.text) + '</div>').join('')
           : '<p>Chưa có lời thoại nào.</p>') + '</div>';
     } else if (modalMode === 'butterfly') {
       body.innerHTML =
@@ -264,21 +300,21 @@
         '<button type="button" class="vn-mbtn" data-act="closeModal">Đóng</button></div>' +
         '<p style="font-size:13px;color:#5b5142;margin-bottom:10px">Những quyết định then chốt của Minh đang âm thầm làm biến đổi các chương sau và kết cục cuối cùng.</p>' +
         '<div class="bf-list">' + (s.butterflyLog.length
-          ? s.butterflyLog.map((b) => '<div class="bf-item"><b>🦋 ' + b.label + '</b></div>').join('')
+          ? s.butterflyLog.map((b) => '<div class="bf-item"><b>🦋 ' + esc(b.label) + '</b></div>').join('')
           : '<div class="bf-item">Chưa có ngã rẽ cánh bướm nào kích hoạt trong lượt này.</div>') + '</div>';
     } else if (modalMode === 'saves') {
       const slots = (m.slots || {});
       body.innerHTML =
-        '<div class="vn-modal-hdr"><h2 id="vn-modal-title">💾 Lưu / Tải & Bắt Đầu Lại</h2>' +
+        '<div class="vn-modal-hdr"><h2 id="vn-modal-title">💾 Lưu / Tải &amp; Bắt Đầu Lại</h2>' +
         '<button type="button" class="vn-mbtn" data-act="closeModal">Đóng</button></div>' +
         '<div class="save-list">' + ['slot1', 'slot2', 'slot3'].map((sid, i) => {
           const sl = slots[sid];
           return '<div class="save-row"><div><b>Ô lưu ' + (i + 1) + '</b><br/><small>' +
-            (sl ? ('Chương ' + sl.act + ' · ' + sl.title) : 'Trống') + '</small></div>' +
+            (sl ? ('Chương ' + esc(sl.act) + ' · ' + esc(sl.title)) : 'Trống') + '</small></div>' +
             '<div class="save-acts">' +
-              '<button type="button" class="vn-mbtn primary" data-act="saveSlot" data-arg="' + sid + '">Lưu vào đây</button>' +
-              '<button type="button" class="vn-mbtn" data-act="loadSlot" data-arg="' + sid + '" ' + (sl ? '' : 'disabled') + '>Tải lại</button>' +
-              '<button type="button" class="vn-mbtn danger" data-act="deleteSlot" data-arg="' + sid + '" ' + (sl ? '' : 'disabled') + '>Xóa</button>' +
+              '<button type="button" class="vn-mbtn primary" data-act="saveSlot" data-arg="' + esc(sid) + '">Lưu vào đây</button>' +
+              '<button type="button" class="vn-mbtn" data-act="loadSlot" data-arg="' + esc(sid) + '" ' + (sl ? '' : 'disabled') + '>Tải lại</button>' +
+              '<button type="button" class="vn-mbtn danger" data-act="deleteSlot" data-arg="' + esc(sid) + '" ' + (sl ? '' : 'disabled') + '>Xóa</button>' +
             '</div></div>';
         }).join('') + '</div>' +
         '<div style="margin-top:14px;display:flex;justify-content:flex-end;gap:8px">' +
@@ -287,8 +323,11 @@
     }
 
     mEl.classList.add('open');
+    setBackgroundInert(true);
+    const focusables = getModalFocusables();
     const dlg = mEl.querySelector('.vn-dialog');
-    if (dlg) dlg.focus();
+    if (focusables.length) focusables[0].focus();
+    else if (dlg) dlg.focus();
   }
 
   function render() {
@@ -343,7 +382,11 @@
       return;
     }
     if (act === 'skipRead') {
+      const beforePhase = E.getState().phase;
       E.skipRead();
+      if (Audio && beforePhase !== 'ending' && E.getState().phase === 'ending') {
+        Audio.sfxEnding();
+      }
       render();
       return;
     }
@@ -352,17 +395,30 @@
     if (act === 'openButterfly') { lastTriggerEl = triggerEl || null; modalMode = 'butterfly'; renderModal(); return; }
     if (act === 'openSaves') { lastTriggerEl = triggerEl || null; modalMode = 'saves'; renderModal(); return; }
     if (act === 'closeModal') { closeModal(); return; }
-    if (act === 'saveSlot') { E.saveToSlot(arg); showToast('💾 Đã lưu tiến trình!'); renderModal(); return; }
+    if (act === 'saveSlot') {
+      const r = E.saveToSlot(arg);
+      if (r && r.ok) showToast('💾 Đã lưu tiến trình!', 'good');
+      else showToast((r && r.reason) || 'Không thể lưu tiến trình!', 'bad');
+      renderModal();
+      return;
+    }
     if (act === 'loadSlot') {
       const r = E.loadFromSlot(arg);
       if (r.ok) {
         closeModal();
         showToast('📂 Đã tải lại điểm lưu!');
         render();
+      } else {
+        showToast((r && r.reason) || 'Không thể tải ô lưu!', 'bad');
       }
       return;
     }
-    if (act === 'deleteSlot') { E.deleteSlot(arg); renderModal(); return; }
+    if (act === 'deleteSlot') {
+      const r = E.deleteSlot(arg);
+      if (r && !r.ok) showToast(r.reason || 'Không thể xóa ô lưu!', 'bad');
+      renderModal();
+      return;
+    }
     if (act === 'newGame') { E.newGame(); closeModal(); showToast('✨ Bắt đầu hành trình mới'); render(); return; }
     if (act === 'toggleMute') { if (Audio) Audio.toggleMute(); renderHeaderTools(); return; }
     if (act === 'toggleBgm') { if (Audio) Audio.toggleBgm(); renderHeaderTools(); return; }
@@ -379,12 +435,39 @@
   });
 
   document.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape' && modalMode) {
-      closeModal();
+    if (modalMode) {
+      if (e.key === 'Escape') {
+        e.preventDefault();
+        closeModal();
+        return;
+      }
+      if (e.key === 'Tab') {
+        const focusables = getModalFocusables();
+        if (!focusables.length) {
+          e.preventDefault();
+          return;
+        }
+        const first = focusables[0];
+        const last = focusables[focusables.length - 1];
+        const active = document.activeElement;
+        const dlg = document.querySelector('#vn-modal .vn-dialog');
+        if (e.shiftKey) {
+          if (active === first || active === dlg || !dlg.contains(active)) {
+            e.preventDefault();
+            last.focus();
+          }
+        } else {
+          if (active === last || !dlg.contains(active)) {
+            e.preventDefault();
+            first.focus();
+          }
+        }
+      }
       return;
     }
-    if (modalMode) return;
+    if (e.ctrlKey || e.altKey || e.metaKey) return;
     if (e.key === ' ' || e.key === 'Enter') {
+      if (e.repeat) return;
       const activeTag = document.activeElement && document.activeElement.tagName;
       if (activeTag === 'BUTTON' || activeTag === 'A') return;
       if (!$('btn-next').disabled) {
@@ -392,7 +475,7 @@
         handleAction('advanceBeat');
       }
     }
-    if (/^[1-9]$/.test(e.key)) {
+    if (!e.shiftKey && !e.repeat && /^[1-9]$/.test(e.key)) {
       const btns = $('vn-choices').querySelectorAll('.vn-choice-btn');
       const idx = Number(e.key) - 1;
       if (btns[idx]) btns[idx].click();
